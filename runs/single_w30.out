@@ -1,0 +1,176 @@
+params: {"n_stages": 1, "channel_w_mm": 3.0, "loop_angle_deg": 45.0, "arc_radius_mm": 4.5, "leg_mm": 6.0, "stage_pitch_mm": 24.0, "alternate": true, "wall_mm": 1.6, "channel_depth_mm": 4.0, "floor_mm": 2.0, "rim_mm": 7.0, "lead_mm": 12.0, "port_d_mm": 4.2, "port_well_d_mm": 6.0, "bolt_hole_d_mm": 3.1, "bolt_pitch_max_mm": 45.0, "quad_segs": 12}
+lattice 967 x 152 cells, 38422 fluid, h 0.1000 mm
+Re 25.0 forward: U 0.0147, tau 0.5528, 38422 fluid cells
+  step 10000: dp 3.1030e-03
+  step 20000: dp 3.6051e-03
+  step 30000: dp 3.0727e-03
+  step 40000: dp 2.8994e-03
+  step 50000: dp 2.9004e-03
+  step 60000: dp 2.9146e-03
+  step 70000: dp 2.9180e-03
+  step 80000: dp 2.9176e-03
+  forward: dp 2.9172e-03 after 82000 steps in 130 s, converged, mass balance 1.0000, u_max 0.022
+Re 25.0 reverse: U 0.0147, tau 0.5528, 38422 fluid cells
+  step 10000: dp 4.0142e-03
+  step 20000: dp 3.6280e-03
+  step 30000: dp 2.9400e-03
+  step 40000: dp 2.8681e-03
+  step 50000: dp 2.9064e-03
+  step 60000: dp 2.9178e-03
+  step 70000: dp 2.9166e-03
+  step 80000: dp 2.9155e-03
+  reverse: dp 2.9155e-03 after 80000 steps in 122 s, converged, mass balance 1.0000, u_max 0.022
+Re 25.0: Di 0.9994  Di_valve 0.9961
+Re 50.0 forward: U 0.0208, tau 0.5374, 38422 fluid cells
+  step 10000: dp 3.6309e-03
+  step 20000: dp 4.3213e-03
+  step 30000: dp 3.1811e-03
+  step 40000: dp 2.8386e-03
+  step 50000: dp 2.9008e-03
+  step 60000: dp 2.9599e-03
+  step 70000: dp 2.9679e-03
+  step 80000: dp 2.9631e-03
+  step 90000: dp 2.9611e-03
+  forward: dp 2.9614e-03 after 98000 steps in 158 s, converged, mass balance 1.0000, u_max 0.031
+Re 50.0 reverse: U 0.0208, tau 0.5374, 38422 fluid cells
+  step 10000: dp 5.2948e-03
+  step 20000: dp 4.4616e-03
+  step 30000: dp 2.8630e-03
+  step 40000: dp 2.7911e-03
+  step 50000: dp 2.9521e-03
+  step 60000: dp 2.9767e-03
+  step 70000: dp 2.9622e-03
+  step 80000: dp 2.9580e-03
+  step 90000: dp 2.9591e-03
+  reverse: dp 2.9597e-03 after 95000 steps in 150 s, converged, mass balance 1.0000, u_max 0.031
+Re 50.0: Di 0.9994  Di_valve 0.9964
+Re 100.0 forward: U 0.0294, tau 0.5264, 38422 fluid cells
+  step 10000: dp 4.3152e-03
+  step 20000: dp 5.0988e-03
+  step 30000: dp 3.0582e-03
+  step 40000: dp 2.6065e-03
+  step 50000: dp 2.8781e-03
+  step 60000: dp 3.0341e-03
+  step 70000: dp 3.0402e-03
+  step 80000: dp 3.0231e-03
+  step 90000: dp 3.0200e-03
+  step 100000: dp 3.0222e-03
+  step 110000: dp 3.0231e-03
+  forward: dp 3.0224e-03 after 116000 steps in 127 s, converged, mass balance 1.0000, u_max 0.044
+Re 100.0 reverse: U 0.0294, tau 0.5264, 38422 fluid cells
+  step 10000: dp 7.1685e-03
+  step 20000: dp 5.8137e-03
+  step 30000: dp 2.6852e-03
+  step 40000: dp 2.5895e-03
+  step 50000: dp 3.0273e-03
+  step 60000: dp 3.0875e-03
+  step 70000: dp 3.0323e-03
+  step 80000: dp 3.0170e-03
+  step 90000: dp 3.0228e-03
+  step 100000: dp 3.0257e-03
+  step 110000: dp 3.0253e-03
+  reverse: dp 3.0251e-03 after 115000 steps in 188 s, converged, mass balance 1.0000, u_max 0.044
+Re 100.0: Di 1.0009  Di_valve 1.0049
+Re 200.0 forward: U 0.0415, tau 0.5187, 38422 fluid cells
+  step 10000: dp 4.9958e-03
+  step 20000: dp 5.6180e-03
+  step 30000: dp 2.5725e-03
+  step 40000: dp 2.3724e-03
+  step 50000: dp 3.1013e-03
+  step 60000: dp 3.3329e-03
+  step 70000: dp 3.2207e-03
+  step 80000: dp 3.1071e-03
+  step 90000: dp 3.0662e-03
+  step 100000: dp 3.0616e-03
+  step 110000: dp 3.0669e-03
+  step 120000: dp 3.0738e-03
+  step 130000: dp 3.0790e-03
+  step 140000: dp 3.0815e-03
+  step 150000: dp 3.0817e-03
+  step 160000: dp 3.0810e-03
+  step 170000: dp 3.0803e-03
+  step 180000: dp 3.0799e-03
+  forward: dp 3.0797e-03 after 183000 steps in 304 s, converged, mass balance 1.0000, u_max 0.063
+Re 200.0 reverse: U 0.0415, tau 0.5187, 38422 fluid cells
+  step 10000: dp 9.6769e-03
+  step 20000: dp 8.3123e-03
+  step 30000: dp 2.9314e-03
+  step 40000: dp 1.9729e-03
+  step 50000: dp 2.5904e-03
+  step 60000: dp 3.0900e-03
+  step 70000: dp 3.2828e-03
+  step 80000: dp 3.2313e-03
+  step 90000: dp 3.0927e-03
+  step 100000: dp 3.0223e-03
+  step 110000: dp 3.0428e-03
+  step 120000: dp 3.0872e-03
+  step 130000: dp 3.1050e-03
+  step 140000: dp 3.0964e-03
+  step 150000: dp 3.0834e-03
+  step 160000: dp 3.0793e-03
+  step 170000: dp 3.0824e-03
+  step 180000: dp 3.0861e-03
+  step 190000: dp 3.0870e-03
+  step 200000: dp 3.0859e-03
+  step 210000: dp 3.0849e-03
+  step 220000: dp 3.0847e-03
+  step 230000: dp 3.0850e-03
+  reverse: dp 3.0854e-03 after 234000 steps in 230 s, converged, mass balance 1.0000, u_max 0.063
+Re 200.0: Di 1.0019  Di_valve 1.0095
+Re 300.0 forward: U 0.0500, tau 0.5150, 38422 fluid cells
+  step 10000: dp 5.3531e-03
+  step 20000: dp 6.1582e-03
+  step 30000: dp 2.7999e-03
+  step 40000: dp 2.5819e-03
+  step 50000: dp 3.2458e-03
+  step 60000: dp 3.2599e-03
+  step 70000: dp 3.0177e-03
+  step 80000: dp 2.9228e-03
+  step 90000: dp 2.9527e-03
+  step 100000: dp 2.9942e-03
+  step 110000: dp 3.0094e-03
+  step 120000: dp 3.0079e-03
+  step 130000: dp 3.0028e-03
+  step 140000: dp 2.9995e-03
+  step 150000: dp 2.9987e-03
+  step 160000: dp 2.9992e-03
+  step 170000: dp 2.9998e-03
+  forward: dp 3.0003e-03 after 178000 steps in 213 s, converged, mass balance 1.0000, u_max 0.076
+Re 300.0 reverse: U 0.0500, tau 0.5150, 38422 fluid cells
+  step 10000: dp 1.1107e-02
+  step 20000: dp 1.0085e-02
+  step 30000: dp 4.1508e-03
+  step 40000: dp 2.7059e-03
+  step 50000: dp 2.4136e-03
+  step 60000: dp 2.2828e-03
+  step 70000: dp 2.5817e-03
+  step 80000: dp 3.0135e-03
+  step 90000: dp 3.2284e-03
+  step 100000: dp 3.2040e-03
+  step 110000: dp 3.0817e-03
+  step 120000: dp 2.9798e-03
+  step 130000: dp 2.9425e-03
+  step 140000: dp 2.9572e-03
+  step 150000: dp 2.9900e-03
+  step 160000: dp 3.0139e-03
+  step 170000: dp 3.0204e-03
+  step 180000: dp 3.0146e-03
+  step 190000: dp 3.0059e-03
+  step 200000: dp 3.0005e-03
+  step 210000: dp 2.9996e-03
+  step 220000: dp 3.0016e-03
+  step 230000: dp 3.0038e-03
+  step 240000: dp 3.0050e-03
+  step 250000: dp 3.0050e-03
+  step 260000: dp 3.0044e-03
+  step 270000: dp 3.0038e-03
+  step 280000: dp 3.0036e-03
+  reverse: dp 3.0042e-03 after 286000 steps in 313 s, converged, mass balance 1.0000, u_max 0.076
+Re 300.0: Di 1.0013  Di_valve 1.0065
+Re      Di      Di_valve  fwd_conv rev_conv  steps(f/r)   s(f/r)
+25     0.9994  0.9961    True     True     82000/80000  130/122
+50     0.9994  0.9964    True     True     98000/95000  158/150
+100    1.0009  1.0049    True     True     116000/115000  127/188
+200    1.0019  1.0095    True     True     183000/234000  304/230
+300    1.0013  1.0065    True     True     178000/286000  213/313
+total 1943.6 s; results in single_w30

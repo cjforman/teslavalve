@@ -1,0 +1,65 @@
+11:56:35 guard: nothing running in ms-dev?
+11:56:45 export ubuntu:24.04 rootfs (119 MB) to D:\WSL\fsck-tmp\rootfs.tar
+total 78804
+drwxrwxrwx 1 chris chris     4096 Oct 31 11:56 .
+drwxrwxrwx 1 chris chris     4096 Oct 31 11:56 ..
+-rwxrwxrwx 1 chris chris 80693760 Oct 31 11:56 rootfs.tar
+11:56:53 ms-dev root UUID: [a3a907d9-e55c-41f6-989f-17128f196279]
+11:56:53 import throwaway distro fsck-tmp
+The operation completed successfully. 
+FSCK_TMP_OK
+e2fsck 1.47.0 (5-Feb-2023)
+6.18.54.1-microsoft-standard-WSL2
+MNT_C_OK
+11:56:57 shut WSL down so the image is released (fsck-tmp restarts on the next call)
+11:57:08 attach D:\WSL\ms-dev\ext4.vhdx bare
+The operation completed successfully. 
+11:57:16 ms-dev image is at: [/dev/sdc]
+== lsblk
+sda  722.9M 
+sdb     97M /usr/lib/linux-tools/6.18.54.1-microsoft-standard-WSL2
+            /usr/src/linux-headers-6.18.54.1-microsoft-standard-WSL2
+sdc      1T 
+sdd      1T /mnt/wslg/distro
+            /
+== blkid /dev/sdc
+/dev/sdc: UUID="a3a907d9-e55c-41f6-989f-17128f196279" BLOCK_SIZE="4096" TYPE="ext4"
+== dumpe2fs
+Last mounted on:          /distro
+Filesystem UUID:          a3a907d9-e55c-41f6-989f-17128f196279
+Filesystem state:         clean with errors
+Errors behavior:          Continue
+Block count:              268435456
+Mount count:              126
+Last checked:             Fri Oct  9 00:29:46 2026
+Lifetime writes:          401 GB
+11:57:17 e2fsck -f -y /dev/sdc
+e2fsck 1.47.0 (5-Feb-2023)
+Pass 1: Checking inodes, blocks, and sizes
+Pass 2: Checking directory structure
+Pass 3: Checking directory connectivity
+Pass 4: Checking reference counts
+Pass 5: Checking group summary information
+/dev/sdc: 2988081/67108864 files (0.1% non-contiguous), 51942389/268435456 blocks
+11:57:46 e2fsck exit 0 after 0 min
+11:57:46 second pass (should be clean)
+Pass 2: Checking directory structure
+Pass 3: Checking directory connectivity
+Pass 4: Checking reference counts
+Pass 5: Checking group summary information
+/dev/sdc: 2988081/67108864 files (0.1% non-contiguous), 51942389/268435456 blocks
+11:58:15 detach
+The operation completed successfully. 
+11:58:16 remove the throwaway distro
+The operation completed successfully. 
+11:58:17 boot ms-dev and check
+BOOT_OK
+(rw
+dmesg ext4 complaints: 0
+[   67.231215] Buffer I/O error on dev sdd, logical block 134184960, lost sync page write
+[   67.233210] JBD2: I/O error when updating journal superblock for sdd-8.
+docker: active
+CONTAINER_OK
+11:58:33 DONE
+
+[exited with code 0]

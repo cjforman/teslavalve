@@ -1,0 +1,16 @@
+19:44:27 lattice 925 x 182, 35200 fluid cells, h 0.15 mm; Re 200.0: U 0.0347, tau 0.5104
+19:44:27 forward: running
+19:44:42     step 20000: dp 3.9432e-03 (spread in block 1.4e+00)
+19:45:11     step 40000: dp 3.0501e-03 (spread in block 3.2e-01)
+19:45:30     step 60000: dp 3.0078e-03 (spread in block 2.4e-02)
+19:45:53     step 80000: dp 3.0091e-03 (spread in block 3.5e-03)
+19:46:19     step 100000: dp 3.0093e-03 (spread in block 4.8e-04)
+19:46:19 forward: dp 3.0093e-03, 100000 steps in 111 s, converged, u_max 0.052 -> D:\Source\TeslaValve\runs\movie\field_forward.npz
+19:46:19 reverse: running
+19:46:45     step 20000: dp 3.9704e-03 (spread in block 1.4e+00)
+19:47:08     step 40000: dp 3.0932e-03 (spread in block 3.1e-01)
+19:47:33     step 60000: dp 3.0388e-03 (spread in block 1.6e-02)
+19:47:57     step 80000: dp 3.0397e-03 (spread in block 1.6e-03)
+19:48:19     step 100000: dp 3.0396e-03 (spread in block 1.6e-04)
+19:48:19 reverse: dp 3.0396e-03, 100000 steps in 120 s, converged, u_max 0.052 -> D:\Source\TeslaValve\runs\movie\field_reverse.npz
+exit 0

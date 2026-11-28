@@ -1,0 +1,22 @@
+{
+ "pod_id": "ewxiqskrh3o67x",
+ "name": "teslavalve-sweep",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "cloud": "SECURE",
+ "data_center": "EU-RO-1",
+ "price_usd_per_h": 0.89,
+ "cap_usd": 30,
+ "created_utc": "2026-10-30T03:34:41Z",
+ "image": "runpod/pytorch:1.0.2-cu1281-torch280-ubuntu2404",
+ "ssh_key": "~/.ssh/runpod_burst",
+ "state": "TERMINATED 2026-10-30T14:20Z (user: yes); get-pod 404, list-pods empty. Stopped 14:04Z after SWEEP DONE 14:02Z; results pulled and checksummed.",
+ "pod_w40_us_per_step": 94,
+ "pod_updates_per_s": 1490000000.0,
+ "billed_usd": 8.49,
+ "uptime_s": 37723,
+ "designs": {
+  "screen": 201,
+  "refine": 100,
+  "final": 10
+ }
+}

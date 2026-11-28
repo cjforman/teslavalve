@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.stl
+*.gcode
+*.3mf
+runs/**/*.npz
+runs/**/*.npy
+.claude/worktrees/
+
+# OpenFOAM cases: keep the small result, setup and log summaries; meshes and fields are
+# regenerable with tools/of3d.py (2.3 GB otherwise)
+runs/of3d/**/*.msh
+runs/of3d/**/constant/
+runs/of3d/**/processor*/
+runs/of3d/**/[0-9]*/
+runs/of3d/**/log.*
+runs/of3d/**/container.log

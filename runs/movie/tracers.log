@@ -1,0 +1,18 @@
+19:53:14 forward: advecting 5000 tracers for 360 frames at 30 fps (mean speed 16.1 mm/s)
+19:53:16   frame 0: 12 alive, 0 visible, seeded 12, exited 0, stuck-removed 0
+19:53:17   frame 60: 732 alive, 527 visible, seeded 732, exited 0, stuck-removed 0
+19:53:19   frame 120: 1452 alive, 1253 visible, seeded 1452, exited 0, stuck-removed 0
+19:53:21   frame 180: 2172 alive, 1921 visible, seeded 2172, exited 0, stuck-removed 0
+19:53:24   frame 240: 2516 alive, 2156 visible, seeded 2892, exited 376, stuck-removed 0
+19:53:27   frame 300: 2583 alive, 2187 visible, seeded 3612, exited 1029, stuck-removed 0
+19:53:30   frame 359: 2633 alive, 2228 visible, seeded 4320, exited 1687, stuck-removed 0
+19:53:31 forward: 15.8 s, max alive 2635, seeded 4320, exited 1687, stuck removed 0, refused steps 0, slides 16140, pool-full skips 0, LEAKS 0 -> D:\Source\TeslaValve\runs\movie\frames_forward.npz
+19:53:31 reverse: advecting 5000 tracers for 360 frames at 30 fps (mean speed 16.1 mm/s)
+19:53:32   frame 0: 12 alive, 0 visible, seeded 12, exited 0, stuck-removed 0
+19:53:33   frame 60: 732 alive, 526 visible, seeded 732, exited 0, stuck-removed 0
+19:53:35   frame 120: 1452 alive, 1253 visible, seeded 1452, exited 0, stuck-removed 0
+19:53:37   frame 180: 2172 alive, 1922 visible, seeded 2172, exited 0, stuck-removed 0
+19:53:40   frame 240: 2523 alive, 2173 visible, seeded 2892, exited 369, stuck-removed 0
+19:53:43   frame 300: 2587 alive, 2202 visible, seeded 3612, exited 1025, stuck-removed 0
+19:53:45   frame 359: 2648 alive, 2250 visible, seeded 4320, exited 1672, stuck-removed 0
+19:53:47 reverse: 14.0 s, max alive 2648, seeded 4320, exited 1672, stuck removed 0, refused steps 0, slides 5980, pool-full skips 0, LEAKS 0 -> D:\Source\TeslaValve\runs\movie\frames_reverse.npz

@@ -1,0 +1,36 @@
+params: {"n_stages": 4, "channel_w_mm": 3.0, "loop_angle_deg": 45.0, "arc_radius_mm": 4.5, "leg_mm": 6.0, "stage_pitch_mm": 24.0, "alternate": true, "wall_mm": 1.6, "channel_depth_mm": 4.0, "floor_mm": 2.0, "rim_mm": 7.0, "lead_mm": 12.0, "port_d_mm": 4.2, "port_well_d_mm": 6.0, "bolt_hole_d_mm": 3.1, "bolt_pitch_max_mm": 45.0, "quad_segs": 12, "throat_w_mm": 0.0, "offset_mm": 0.0}
+lattice 1850 x 360 cells, 140771 fluid, h 0.0750 mm
+Re 400.0 forward: U 0.0490, tau 0.5147, 140771 fluid cells
+  step 20000: dp 7.7425e-03 (spread in block 2.3e+00)
+  step 40000: dp 3.2266e-03 (spread in block 2.1e+00)
+  step 60000: dp 3.1436e-03 (spread in block 7.9e-01)
+  step 80000: dp 3.1278e-03 (spread in block 3.7e-01)
+  step 100000: dp 3.0873e-03 (spread in block 3.1e-01)
+  step 120000: dp 3.0875e-03 (spread in block 2.8e-01)
+  forward: dp 3.0875e-03 after 120000 steps in 724 s, converged (spread 2.8e-01), mass balance 1.0014, u_max 0.074
+Re 400.0 reverse: U 0.0490, tau 0.5147, 140771 fluid cells
+  step 20000: dp 7.6004e-03 (spread in block 2.3e+00)
+  step 40000: dp 3.4944e-03 (spread in block 1.7e+00)
+  step 60000: dp 3.2244e-03 (spread in block 6.0e-01)
+  step 80000: dp 3.1796e-03 (spread in block 7.3e-01)
+  step 100000: dp 3.1154e-03 (spread in block 1.3e+00)
+  step 120000: dp 3.3921e-03 (spread in block 1.7e+00)
+  step 140000: dp 3.3454e-03 (spread in block 2.1e+00)
+  step 160000: dp 3.3591e-03 (spread in block 2.3e+00)
+  step 180000: dp 3.6848e-03 (spread in block 2.3e+00)
+  step 200000: dp 3.4190e-03 (spread in block 2.6e+00)
+  step 220000: dp 3.4625e-03 (spread in block 2.7e+00)
+  step 240000: dp 3.7559e-03 (spread in block 2.5e+00)
+  step 260000: dp 3.4442e-03 (spread in block 2.7e+00)
+  step 280000: dp 3.4758e-03 (spread in block 2.7e+00)
+  step 300000: dp 3.7730e-03 (spread in block 2.5e+00)
+  step 320000: dp 3.4608e-03 (spread in block 2.7e+00)
+  step 340000: dp 3.4675e-03 (spread in block 2.7e+00)
+  step 360000: dp 3.7769e-03 (spread in block 2.5e+00)
+  step 380000: dp 3.4758e-03 (spread in block 2.7e+00)
+  step 400000: dp 3.4548e-03 (spread in block 2.8e+00)
+  reverse: dp 3.4548e-03 after 400000 steps in 1896 s, NOT converged (spread 2.8e+00), mass balance 0.9415, u_max 0.088
+Re 400.0: Di 1.1190  Di_valve 1.1767
+Re      Di      Di_valve  fwd_conv rev_conv  steps(f/r)   s(f/r)
+400    1.1190  1.1767    True     False    120000/400000  724/1896
+total 2619.8 s; results in runs/p3_base_re400

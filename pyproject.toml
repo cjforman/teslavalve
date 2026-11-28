@@ -1,0 +1,9 @@
+[project]
+name = "teslavalve"
+version = "0.1.0"
+description = "Tesla valve rectifier: parameterised geometry, 2D LBM diodicity, print pipeline glue"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

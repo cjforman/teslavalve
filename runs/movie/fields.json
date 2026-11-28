@@ -1,0 +1,67 @@
+{
+ "Re": 200.0,
+ "w_lat": 20,
+ "ext_w": 5.0,
+ "u_mean": 0.03465834966066909,
+ "tau": 0.5103975048982007,
+ "params": {
+  "n_stages": 4,
+  "channel_w_mm": 3.0,
+  "loop_angle_deg": 45.0,
+  "arc_radius_mm": 4.5,
+  "leg_mm": 6.0,
+  "stage_pitch_mm": 24.0,
+  "alternate": true,
+  "wall_mm": 1.6,
+  "channel_depth_mm": 4.0,
+  "floor_mm": 2.0,
+  "rim_mm": 7.0,
+  "lead_mm": 12.0,
+  "port_d_mm": 4.2,
+  "port_well_d_mm": 6.0,
+  "bolt_hole_d_mm": 3.1,
+  "bolt_pitch_max_mm": 45.0,
+  "quad_segs": 12,
+  "throat_w_mm": 0.0,
+  "offset_mm": 0.0
+ },
+ "lattice": {
+  "h_mm": 0.15,
+  "inlet_x": 0,
+  "outlet_x": 924,
+  "plane_in": 20,
+  "plane_out": 904,
+  "valve_x": [
+   160,
+   764
+  ],
+  "nx": 925,
+  "ny": 182,
+  "origin": [
+   -5.000428330018908,
+   6.771409587316656
+  ],
+  "fluid_cells": 35200
+ },
+ "runs": {
+  "forward": {
+   "dp": 0.003009318979375609,
+   "steps": 100000,
+   "seconds": 111.3,
+   "converged": true,
+   "mass_balance": 0.999998316957219,
+   "u_max": 0.05234898841660137,
+   "file": "D:\\Source\\TeslaValve\\runs\\movie\\field_forward.npz"
+  },
+  "reverse": {
+   "dp": 0.0030396191543609853,
+   "steps": 100000,
+   "seconds": 119.8,
+   "converged": true,
+   "mass_balance": 1.0000009223160855,
+   "u_max": 0.05234944798549625,
+   "file": "D:\\Source\\TeslaValve\\runs\\movie\\field_reverse.npz"
+  }
+ },
+ "Di": 1.010068781406371
+}

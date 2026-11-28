@@ -1,0 +1,67 @@
+{
+ "Re": 400.0,
+ "w_lat": 40,
+ "ext_w": 5.0,
+ "u_mean": 0.04901430813958718,
+ "tau": 0.5147042924418761,
+ "params": {
+  "n_stages": 4,
+  "channel_w_mm": 3.0,
+  "loop_angle_deg": 45.0,
+  "arc_radius_mm": 4.5,
+  "leg_mm": 6.0,
+  "stage_pitch_mm": 24.0,
+  "alternate": true,
+  "wall_mm": 1.6,
+  "channel_depth_mm": 4.0,
+  "floor_mm": 2.0,
+  "rim_mm": 7.0,
+  "lead_mm": 12.0,
+  "port_d_mm": 4.2,
+  "port_well_d_mm": 6.0,
+  "bolt_hole_d_mm": 3.1,
+  "bolt_pitch_max_mm": 45.0,
+  "quad_segs": 12,
+  "throat_w_mm": 0.0,
+  "offset_mm": 0.0
+ },
+ "lattice": {
+  "h_mm": 0.075,
+  "inlet_x": 0,
+  "outlet_x": 1849,
+  "plane_in": 40,
+  "plane_out": 1809,
+  "valve_x": [
+   320,
+   1529
+  ],
+  "nx": 1850,
+  "ny": 360,
+  "origin": [
+   -5.000428330018908,
+   6.921409587316656
+  ],
+  "fluid_cells": 140771
+ },
+ "runs": {
+  "forward": {
+   "dp": 0.003087521958231097,
+   "steps": 120000,
+   "seconds": 607.7,
+   "converged": true,
+   "mass_balance": 1.0014231490040106,
+   "u_max": 0.07399125475197675,
+   "file": "runs/movie_base_re400\\field_forward.npz"
+  },
+  "reverse": {
+   "dp": 0.003454782776894441,
+   "steps": 400000,
+   "seconds": 2017.8,
+   "converged": false,
+   "mass_balance": 0.9415389090648574,
+   "u_max": 0.08824641873898116,
+   "file": "runs/movie_base_re400\\field_reverse.npz"
+  }
+ },
+ "Di": 1.1189500264716352
+}

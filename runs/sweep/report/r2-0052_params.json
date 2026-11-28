@@ -1,0 +1,21 @@
+{
+ "n_stages": 2,
+ "channel_w_mm": 2.0050660614894746,
+ "loop_angle_deg": 50.41843466759626,
+ "arc_radius_mm": 3.6883019953750344,
+ "leg_mm": 0.2167559890649641,
+ "stage_pitch_mm": 21.85651437247041,
+ "alternate": true,
+ "wall_mm": 1.6,
+ "channel_depth_mm": 4.0,
+ "floor_mm": 2.0,
+ "rim_mm": 7.0,
+ "lead_mm": 12.0,
+ "port_d_mm": 4.2,
+ "port_well_d_mm": 6.0,
+ "bolt_hole_d_mm": 3.1,
+ "bolt_pitch_max_mm": 45.0,
+ "quad_segs": 12,
+ "throat_w_mm": 2.0,
+ "offset_mm": 1.9943742539055975
+}

@@ -1,0 +1,22 @@
+{
+ "Re": 200.0,
+ "direction": "fwd",
+ "time_dir": "612",
+ "dp": 0.022956096574327442,
+ "p_plane_in": 0.023830762339318523,
+ "p_plane_out": 0.0008746657649910813,
+ "cells_plane_in": 560,
+ "cells_plane_out": 560,
+ "dp_history": {
+  "612": 0.022956096574327442
+ },
+ "grad_measured_leadin": 0.3775690510663382,
+ "grad_duct_analytic": 0.37479472889014775,
+ "residuals": {
+  "last_time": "612s",
+  "Ux": 2.9178911e-08,
+  "p": 4.828438e-07,
+  "converged_message": true
+ },
+ "u_mean": 0.09409783125043109
+}

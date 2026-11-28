@@ -1,0 +1,18 @@
+name: teslavalve
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - numpy
+  - scipy
+  - numba=0.68      # the CUDA kernel uses numba's built-in cuda target; keep the pod on the version tested here
+  - shapely
+  - trimesh
+  - mapbox_earcut
+  - matplotlib
+  - pytest
+  # optional, for Phase 3:
+  #   optuna                        refine stage of the sweep (falls back to perturbation search without it)
+  #   cuda-version=12.8 cuda-nvvm cuda-nvrtc cuda-cudart cuda-cudart-dev   the CUDA kernel (teslavalve/lbm_cuda.py);
+  #                                 installed here in the clone env `tv-cuda`, see docs/PHASE2_REPORT.md

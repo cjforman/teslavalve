@@ -1,0 +1,46 @@
+{
+ "fps": 30,
+ "frames": 360,
+ "n_pool": 5000,
+ "rate_per_frame": 12.0,
+ "cross_s": 8.0,
+ "radius_mm": 0.3,
+ "substeps": 6,
+ "plate_mm": [
+  128.72706540132003,
+  40.84281917463331,
+  6.0
+ ],
+ "directions": {
+  "forward": {
+   "file": "D:\\Source\\TeslaValve\\runs\\movie\\frames_forward.npz",
+   "seeded": 4320,
+   "exited": 1687,
+   "removed_stuck": 0,
+   "refused_steps": 0,
+   "slid_steps": 16140,
+   "pool_full_skips": 0,
+   "max_alive": 2635,
+   "scale_mm_per_s_per_lattice_u": 464.2714766486768,
+   "mean_speed_mm_s": 16.090883175165004,
+   "seconds": 15.8,
+   "positions_recorded": 647878,
+   "outside_channel_polygon": 0
+  },
+  "reverse": {
+   "file": "D:\\Source\\TeslaValve\\runs\\movie\\frames_reverse.npz",
+   "seeded": 4320,
+   "exited": 1672,
+   "removed_stuck": 0,
+   "refused_steps": 0,
+   "slid_steps": 5980,
+   "pool_full_skips": 0,
+   "max_alive": 2648,
+   "scale_mm_per_s_per_lattice_u": 464.2714766486768,
+   "mean_speed_mm_s": 16.090883175165004,
+   "seconds": 14.0,
+   "positions_recorded": 648902,
+   "outside_channel_polygon": 0
+  }
+ }
+}

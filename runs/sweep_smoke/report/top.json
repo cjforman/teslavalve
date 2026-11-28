@@ -1,0 +1,176 @@
+[
+ {
+  "design": {
+   "n_stages": 3,
+   "channel_w_mm": 2.4646450487871245,
+   "loop_angle_deg": 57.21574387899227,
+   "arc_ratio": 2.3725652061729376,
+   "leg_ratio": 1.2957697450977945,
+   "gap_ratio": 4.327268988056062,
+   "throat_ratio": 0.9077504413209179,
+   "offset_ratio": 0.33483323885520244,
+   "alternate": false
+  },
+  "status": "ok",
+  "score": 1.0250697799524935,
+  "results": [
+   {
+    "Re": 200.0,
+    "w_lat": 10,
+    "u_mean": 0.03501987942396113,
+    "tau": 0.5052529819135941,
+    "nu": 0.001750993971198045,
+    "grid_re": 20.0,
+    "magic": 0.007879472870391202,
+    "fluid_cells": 8370,
+    "forward": {
+     "dp": 0.002849630266979946,
+     "steps": 30000,
+     "seconds": 27.2,
+     "converged": false,
+     "unsteady_amplitude": 0.727887972926675,
+     "q_in": 0.3547305411924636,
+     "q_out": 0.35444925925988746,
+     "mass_balance": 0.9992070546515939,
+     "u_max": 0.052754664965604124,
+     "mach": 0.09137376005670017
+    },
+    "reverse": {
+     "dp": 0.002892292198367451,
+     "steps": 30000,
+     "seconds": 25.9,
+     "converged": false,
+     "unsteady_amplitude": 0.7011232928882156,
+     "q_in": 0.35475240574641564,
+     "q_out": 0.3544991834674978,
+     "mass_balance": 0.9992861999670304,
+     "u_max": 0.0527740067173502,
+     "mach": 0.09140726095343175
+    },
+    "Di": 1.0149710409388366,
+    "Di_valve": 1.0250697799524935,
+    "dp_straight_runs": 0.0011479028697571668,
+    "dp_star_forward": 4.647177039390897,
+    "dp_star_reverse": 4.716750117097639
+   }
+  ],
+  "seconds": 53.4,
+  "params": {
+   "n_stages": 3,
+   "channel_w_mm": 2.4646450487871245,
+   "loop_angle_deg": 57.21574387899227,
+   "arc_radius_mm": 5.847531088318734,
+   "leg_mm": 3.193612486623434,
+   "stage_pitch_mm": 24.57602735773132,
+   "alternate": false,
+   "wall_mm": 1.6,
+   "channel_depth_mm": 4.0,
+   "floor_mm": 2.0,
+   "rim_mm": 7.0,
+   "lead_mm": 12.0,
+   "port_d_mm": 4.2,
+   "port_well_d_mm": 6.0,
+   "bolt_hole_d_mm": 3.1,
+   "bolt_pitch_max_mm": 45.0,
+   "quad_segs": 12,
+   "throat_w_mm": 2.2372826307359275,
+   "offset_mm": 0.8252450843138314
+  },
+  "plate_mm": [
+   107.1,
+   29.9
+  ],
+  "min_wall_mm": 14.12,
+  "fluid_cells": 8370,
+  "Di": 1.0149710409388366,
+  "converged": false,
+  "id": "s7-0001"
+ },
+ {
+  "design": {
+   "n_stages": 4,
+   "channel_w_mm": 3.0,
+   "loop_angle_deg": 45.0,
+   "arc_ratio": 1.5,
+   "leg_ratio": 2.0,
+   "gap_ratio": 3.757359312880715,
+   "throat_ratio": 1.0,
+   "offset_ratio": 0.0,
+   "alternate": true
+  },
+  "status": "ok",
+  "score": 1.0142148490765492,
+  "results": [
+   {
+    "Re": 200.0,
+    "w_lat": 10,
+    "u_mean": 0.034677099107353296,
+    "tau": 0.505201564866103,
+    "nu": 0.0017338549553676714,
+    "grid_re": 20.0,
+    "magic": 0.007802347299154522,
+    "fluid_cells": 8816,
+    "forward": {
+     "dp": 0.0031301567454646473,
+     "steps": 30000,
+     "seconds": 22.8,
+     "converged": false,
+     "unsteady_amplitude": 0.6277350165061425,
+     "q_in": 0.35150758655694825,
+     "q_out": 0.35174643158749114,
+     "mass_balance": 1.0006794875549698,
+     "u_max": 0.05226896644399164,
+     "mach": 0.09053250554010626
+    },
+    "reverse": {
+     "dp": 0.003160395578015362,
+     "steps": 30000,
+     "seconds": 23.2,
+     "converged": false,
+     "unsteady_amplitude": 0.6486922444306399,
+     "q_in": 0.3515395751048924,
+     "q_out": 0.3516187237190281,
+     "mass_balance": 1.0002251485173812,
+     "u_max": 0.05230384572543704,
+     "mach": 0.09059291822770119
+    },
+    "Di": 1.0096604850841826,
+    "Di_valve": 1.0142148490765492,
+    "dp_straight_runs": 0.001002886002886007,
+    "dp_star_forward": 5.2060766990568,
+    "dp_star_reverse": 5.256369925355149
+   }
+  ],
+  "seconds": 50.3,
+  "params": {
+   "n_stages": 4,
+   "channel_w_mm": 3.0,
+   "loop_angle_deg": 45.0,
+   "arc_radius_mm": 4.5,
+   "leg_mm": 6.0,
+   "stage_pitch_mm": 24.0,
+   "alternate": true,
+   "wall_mm": 1.6,
+   "channel_depth_mm": 4.0,
+   "floor_mm": 2.0,
+   "rim_mm": 7.0,
+   "lead_mm": 12.0,
+   "port_d_mm": 4.2,
+   "port_well_d_mm": 6.0,
+   "bolt_hole_d_mm": 3.1,
+   "bolt_pitch_max_mm": 45.0,
+   "quad_segs": 12,
+   "throat_w_mm": 0.0,
+   "offset_mm": 0.0
+  },
+  "plate_mm": [
+   128.7,
+   40.8
+  ],
+  "min_wall_mm": 6.0,
+  "fluid_cells": 8816,
+  "Di": 1.0096604850841826,
+  "converged": false,
+  "id": "baseline"
+ }
+]

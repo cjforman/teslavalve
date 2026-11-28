@@ -1,0 +1,106 @@
+params: {"n_stages": 4, "channel_w_mm": 3.0, "loop_angle_deg": 45.0, "arc_radius_mm": 4.5, "leg_mm": 6.0, "stage_pitch_mm": 24.0, "alternate": true, "wall_mm": 1.6, "channel_depth_mm": 4.0, "floor_mm": 2.0, "rim_mm": 7.0, "lead_mm": 12.0, "port_d_mm": 4.2, "port_well_d_mm": 6.0, "bolt_hole_d_mm": 3.1, "bolt_pitch_max_mm": 45.0, "quad_segs": 12}
+lattice 1687 x 272 cells, 88255 fluid, h 0.1000 mm
+Re 25.0 forward: U 0.0111, tau 0.5400, 88255 fluid cells
+  step 10000: dp 2.3968e-03
+  step 20000: dp 2.9858e-03
+  step 30000: dp 2.2299e-03
+  step 40000: dp 2.8425e-03
+  step 50000: dp 2.6453e-03
+  step 60000: dp 2.6865e-03
+  step 70000: dp 2.6984e-03
+  step 80000: dp 2.6848e-03
+  step 90000: dp 2.6918e-03
+  forward: dp 2.6890e-03 after 98000 steps in 427 s, converged, mass balance 0.9998, u_max 0.017
+Re 25.0 reverse: U 0.0111, tau 0.5400, 88255 fluid cells
+  step 10000: dp 1.8182e-03
+  step 20000: dp 3.1768e-03
+  step 30000: dp 2.1859e-03
+  step 40000: dp 2.7900e-03
+  step 50000: dp 2.6742e-03
+  step 60000: dp 2.6668e-03
+  step 70000: dp 2.6969e-03
+  step 80000: dp 2.6823e-03
+  step 90000: dp 2.6864e-03
+  reverse: dp 2.6852e-03 after 96000 steps in 466 s, converged, mass balance 0.9998, u_max 0.017
+Re 25.0: Di 0.9986  Di_valve 0.9971
+Re 50.0 forward: U 0.0157, tau 0.5283, 88255 fluid cells
+  step 10000: dp 2.0681e-03
+  step 20000: dp 3.5850e-03
+  step 30000: dp 1.8836e-03
+  step 40000: dp 3.1241e-03
+  step 50000: dp 2.7441e-03
+  step 60000: dp 2.7517e-03
+  step 70000: dp 2.8292e-03
+  step 80000: dp 2.7671e-03
+  step 90000: dp 2.7911e-03
+  step 100000: dp 2.7864e-03
+  step 110000: dp 2.7838e-03
+  step 120000: dp 2.7865e-03
+  forward: dp 2.7861e-03 after 122000 steps in 652 s, converged, mass balance 1.0001, u_max 0.024
+Re 50.0 reverse: U 0.0157, tau 0.5283, 88255 fluid cells
+  step 10000: dp 1.0991e-03
+  step 20000: dp 3.8832e-03
+  step 30000: dp 1.7896e-03
+  step 40000: dp 2.9904e-03
+  step 50000: dp 2.8179e-03
+  step 60000: dp 2.7140e-03
+  step 70000: dp 2.8214e-03
+  step 80000: dp 2.7744e-03
+  step 90000: dp 2.7794e-03
+  step 100000: dp 2.7850e-03
+  step 110000: dp 2.7798e-03
+  reverse: dp 2.7821e-03 after 118000 steps in 637 s, converged, mass balance 1.0001, u_max 0.024
+Re 50.0: Di 0.9986  Di_valve 0.9971
+Re 100.0 forward: U 0.0222, tau 0.5200, 88255 fluid cells
+  step 10000: dp 1.9019e-03
+  step 20000: dp 4.5756e-03
+  step 30000: dp 1.6573e-03
+  step 40000: dp 3.5602e-03
+  step 50000: dp 2.9734e-03
+  step 60000: dp 2.8176e-03
+  step 70000: dp 3.0269e-03
+  step 80000: dp 2.8745e-03
+  step 90000: dp 2.9275e-03
+  step 100000: dp 2.9258e-03
+  step 110000: dp 2.9150e-03
+  step 120000: dp 2.9245e-03
+  forward: dp 2.9200e-03 after 129000 steps in 397 s, converged, mass balance 0.9998, u_max 0.034
+Re 100.0 reverse: U 0.0222, tau 0.5200, 88255 fluid cells
+  step 10000: dp 3.3510e-04
+  step 20000: dp 5.0740e-03
+  step 30000: dp 1.5135e-03
+  step 40000: dp 3.4654e-03
+  step 50000: dp 3.1463e-03
+  step 60000: dp 2.8349e-03
+  step 70000: dp 3.0262e-03
+  step 80000: dp 2.9219e-03
+  step 90000: dp 2.9179e-03
+  step 100000: dp 2.9370e-03
+  step 110000: dp 2.9247e-03
+  step 120000: dp 2.9293e-03
+  step 130000: dp 2.9306e-03
+  step 140000: dp 2.9294e-03
+  reverse: dp 2.9297e-03 after 142000 steps in 423 s, converged, mass balance 0.9999, u_max 0.034
+Re 100.0: Di 1.0034  Di_valve 1.0065
+Re 200.0 forward: U 0.0314, tau 0.5141, 88255 fluid cells
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\Source\TeslaValve\teslavalve\__main__.py", line 5, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "D:\Source\TeslaValve\teslavalve\cli.py", line 122, in main
+    return a.fn(a)
+           ^^^^^^^
+  File "D:\Source\TeslaValve\teslavalve\cli.py", line 85, in cmd_diodicity
+    summary = sweep(geo, a.re, a.w_lat, a.u, a.ext, out_dir=out, log=log, figures=not a.no_figures,
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Source\TeslaValve\teslavalve\diodicity.py", line 134, in sweep
+    r = diodicity_at(geo, Re, w_lat, u_mean, ext_w, lat=lat, info=info, log=log, **solver_kw)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Source\TeslaValve\teslavalve\diodicity.py", line 104, in diodicity_at
+    r = run_flow(lat, a, b, p_in, p_out, u_mean, tau, log=log, **solver_kw)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Source\TeslaValve\teslavalve\lbm.py", line 263, in run_flow
+    raise FloatingPointError(f"solver diverged at step {steps}")
+FloatingPointError: solver diverged at step 6000

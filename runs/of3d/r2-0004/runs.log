@@ -1,0 +1,35 @@
+=== 00:49:22 Re 400 fwd
+case runs/of3d/r2-0004\Re400_fwd: U 0.1882 m/s on 240 end_a faces, developed-duct gradient 0.7496 m/s^2
+03:22:31 container solve: rc 0 in 9187 s (log D:\Source\TeslaValve\runs\of3d\r2-0004\Re400_fwd\log.solve)
+Time = 2499s
+Time = 2500s
+End
+Re400_fwd: dp 0.0470862 m2/s2 at t=2500 (history 2500:0.047086); lead-in gradient 0.75495 vs duct 0.74959; residuals {'last_time': '2500s', 'Ux': 3.4688579e-08, 'p': 9.8830044e-08, 'converged_message': False}
+RUN_DONE Re 400 fwd 03:22:35
+=== 03:22:36 Re 400 rev
+case runs/of3d/r2-0004\Re400_rev: U 0.1882 m/s on 240 end_b faces, developed-duct gradient 0.7496 m/s^2
+06:39:06 container solve: rc 0 in 11787 s (log D:\Source\TeslaValve\runs\of3d\r2-0004\Re400_rev\log.solve)
+Time = 2499s
+Time = 2500s
+End
+Re400_rev: dp 0.0466842 m2/s2 at t=2500 (history 2500:0.046684); lead-in gradient 0.75479 vs duct 0.74959; residuals {'last_time': '2500s', 'Ux': 1.7988143e-07, 'p': 1.1009218e-06, 'converged_message': False}
+RUN_DONE Re 400 rev 06:39:10
+=== 06:39:10 Re 200 fwd
+case runs/of3d/r2-0004\Re200_fwd: U 0.0941 m/s on 240 end_a faces, developed-duct gradient 0.3748 m/s^2
+09:53:49 container solve: rc 0 in 11675 s (log D:\Source\TeslaValve\runs\of3d\r2-0004\Re200_fwd\log.solve)
+Time = 611s
+Time = 612s
+End
+Re200_fwd: dp 0.0229561 m2/s2 at t=612 (history 612:0.022956); lead-in gradient 0.37757 vs duct 0.37479; residuals {'last_time': '612s', 'Ux': 2.9178911e-08, 'p': 4.828438e-07, 'converged_message': True}
+RUN_DONE Re 200 fwd 09:53:53
+=== 09:53:53 Re 200 rev
+case runs/of3d/r2-0004\Re200_rev: U 0.0941 m/s on 240 end_b faces, developed-duct gradient 0.3748 m/s^2
+11:46:50 container solve: rc 0 in 6773 s (log D:\Source\TeslaValve\runs\of3d\r2-0004\Re200_rev\log.solve)
+Time = 2499s
+Time = 2500s
+End
+Re200_rev: dp 0.022892 m2/s2 at t=2500 (history 2000:0.022892, 2250:0.022892, 2500:0.022892); lead-in gradient 0.37747 vs duct 0.37479; residuals {'last_time': '2500s', 'Ux': 7.1075037e-09, 'p': 1.8460661e-06, 'converged_message': False}
+RUN_DONE Re 200 rev 11:46:56
+Re 200: dp fwd 0.022956 rev 0.022892 straight 0.013775  Di 0.9972  Di_valve 0.9930  (lead-in gradient / duct: 1.007 / 1.007)
+Re 400: dp fwd 0.047086 rev 0.046684 straight 0.027549  Di 0.9915  Di_valve 0.9794  (lead-in gradient / duct: 1.007 / 1.007)
+OF3D_ALL_DONE 11:46:58

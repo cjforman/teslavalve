@@ -1,0 +1,4108 @@
+10:35:52 lattice 1850 x 360, 140771 fluid cells, h 0.075 mm; Re 400.0: U 0.0490, tau 0.5147
+10:35:53 forward: running
+10:37:44     step 20000: dp 7.7425e-03 (spread in block 2.3e+00)
+10:39:29     step 40000: dp 3.2266e-03 (spread in block 2.1e+00)
+10:41:13     step 60000: dp 3.1436e-03 (spread in block 7.9e-01)
+10:42:51     step 80000: dp 3.1278e-03 (spread in block 3.7e-01)
+10:44:27     step 100000: dp 3.0873e-03 (spread in block 3.1e-01)
+10:46:02     step 120000: dp 3.0875e-03 (spread in block 2.8e-01)
+10:46:02 forward: dp 3.0875e-03, 120000 steps in 608 s, converged, u_max 0.074 -> runs/movie_base_re400\field_forward.npz
+10:46:02 reverse: running
+10:47:38     step 20000: dp 7.6004e-03 (spread in block 2.3e+00)
+10:49:13     step 40000: dp 3.4944e-03 (spread in block 1.7e+00)
+10:51:01     step 60000: dp 3.2244e-03 (spread in block 6.0e-01)
+10:52:58     step 80000: dp 3.1796e-03 (spread in block 7.3e-01)
+10:54:57     step 100000: dp 3.1154e-03 (spread in block 1.3e+00)
+10:56:40     step 120000: dp 3.3921e-03 (spread in block 1.7e+00)
+10:58:20     step 140000: dp 3.3454e-03 (spread in block 2.1e+00)
+11:00:00     step 160000: dp 3.3591e-03 (spread in block 2.3e+00)
+11:01:39     step 180000: dp 3.6848e-03 (spread in block 2.3e+00)
+11:03:15     step 200000: dp 3.4190e-03 (spread in block 2.6e+00)
+11:04:52     step 220000: dp 3.4625e-03 (spread in block 2.7e+00)
+11:06:30     step 240000: dp 3.7559e-03 (spread in block 2.5e+00)
+11:08:05     step 260000: dp 3.4442e-03 (spread in block 2.7e+00)
+11:09:41     step 280000: dp 3.4758e-03 (spread in block 2.7e+00)
+11:11:21     step 300000: dp 3.7730e-03 (spread in block 2.5e+00)
+11:12:59     step 320000: dp 3.4608e-03 (spread in block 2.7e+00)
+11:14:38     step 340000: dp 3.4675e-03 (spread in block 2.7e+00)
+11:16:20     step 360000: dp 3.7769e-03 (spread in block 2.5e+00)
+11:18:01     step 380000: dp 3.4758e-03 (spread in block 2.7e+00)
+11:19:40     step 400000: dp 3.4548e-03 (spread in block 2.8e+00)
+11:19:41 reverse: dp 3.4548e-03, 400000 steps in 2018 s, NOT converged, u_max 0.088 -> runs/movie_base_re400\field_reverse.npz
+11:19:41 forward: advecting 5000 tracers for 360 frames at 30 fps (mean speed 16.1 mm/s)
+11:19:43   frame 0: 12 alive, 0 visible, seeded 12, exited 0, stuck-removed 0
+11:19:44   frame 60: 732 alive, 524 visible, seeded 732, exited 0, stuck-removed 0
+11:19:44   frame 120: 1452 alive, 1251 visible, seeded 1452, exited 0, stuck-removed 0
+11:19:45   frame 180: 2169 alive, 1891 visible, seeded 2172, exited 3, stuck-removed 0
+11:19:46   frame 240: 2707 alive, 2093 visible, seeded 2892, exited 185, stuck-removed 0
+11:19:47   frame 300: 3113 alive, 2095 visible, seeded 3612, exited 499, stuck-removed 0
+11:19:49   frame 359: 3482 alive, 2105 visible, seeded 4320, exited 838, stuck-removed 0
+11:19:50 forward: 7.2 s, max alive 3482, seeded 4320, exited 838, stuck removed 0, refused steps 0, slides 484358, pool-full skips 0, LEAKS 0 -> runs/movie_base_re400\frames_forward.npz
+11:19:50 reverse: advecting 5000 tracers for 360 frames at 30 fps (mean speed 16.1 mm/s)
+11:19:52   frame 0: 12 alive, 0 visible, seeded 12, exited 0, stuck-removed 0
+11:19:52   frame 60: 732 alive, 515 visible, seeded 732, exited 0, stuck-removed 0
+11:19:53   frame 120: 1452 alive, 1245 visible, seeded 1452, exited 0, stuck-removed 0
+11:19:53   frame 180: 2172 alive, 1919 visible, seeded 2172, exited 0, stuck-removed 0
+11:19:54   frame 240: 2632 alive, 2173 visible, seeded 2892, exited 260, stuck-removed 0
+11:19:55   frame 300: 2789 alive, 2187 visible, seeded 3612, exited 823, stuck-removed 0
+11:19:56   frame 359: 2865 alive, 2245 visible, seeded 4320, exited 1455, stuck-removed 0
+11:19:57 reverse: 6.5 s, max alive 2865, seeded 4320, exited 1455, stuck removed 0, refused steps 0, slides 166740, pool-full skips 0, LEAKS 0 -> runs/movie_base_re400\frames_reverse.npz
+11:19:57 running: "C:\Program Files\Blender Foundation\Blender 4.3\blender.exe" -b --factory-startup -P D:\Source\TeslaValve\tools\tracer_blender.py -- --stl D:/OneDrive/work/Org/Forman/3DParts\tesla_valve\tesla_valve.stl --lid D:/OneDrive/work/Org/Forman/3DParts\tesla_valve\tesla_valve_lid.stl --forward runs/movie_base_re400\frames_forward.npz --reverse runs/movie_base_re400\frames_reverse.npz --fields runs/movie_base_re400\fields.json --out D:/OneDrive/work/Org/Forman/3DParts/tesla_valve/tesla_valve_flow_re400.mp4 --png-dir runs/movie_base_re400 --title-frames 45 --samples 16 --resolution 1920x1080
+[tracer_blender] 5000 tracers, 360 frames per direction, 810 frames total (27.0 s at 30 fps), plate 128.7 x 40.8 mm, camera 247 mm
+Blender 4.3.2 (hash 32f5fdce0a0a built 2024-12-17 03:35:23)
+Timer 'STL Import' took 6.09 ms
+Timer 'STL Import' took 2.44 ms
+Fra:1 Mem:172.81M (Peak 210.40M) | Time:00:03.64 | Rendering 1 / 16 samples
+Fra:1 Mem:172.81M (Peak 210.40M) | Time:00:05.64 | Rendering 16 / 16 samples
+Append frame 1
+Time: 00:05.85 (Saving: 00:00.06)
+
+Fra:2 Mem:172.81M (Peak 210.40M) | Time:00:00.21 | Rendering 1 / 16 samples
+Fra:2 Mem:172.81M (Peak 210.40M) | Time:00:02.14 | Rendering 16 / 16 samples
+Append frame 2
+Time: 00:02.31 (Saving: 00:00.04)
+
+Fra:3 Mem:172.81M (Peak 210.40M) | Time:00:00.18 | Rendering 1 / 16 samples
+Fra:3 Mem:172.81M (Peak 210.40M) | Time:00:02.13 | Rendering 16 / 16 samples
+Append frame 3
+Time: 00:02.33 (Saving: 00:00.06)
+
+Fra:4 Mem:172.81M (Peak 210.40M) | Time:00:00.20 | Rendering 1 / 16 samples
+Fra:4 Mem:172.81M (Peak 210.40M) | Time:00:02.13 | Rendering 16 / 16 samples
+Append frame 4
+Time: 00:02.29 (Saving: 00:00.04)
+
+Fra:5 Mem:172.81M (Peak 210.40M) | Time:00:00.19 | Rendering 1 / 16 samples
+Fra:5 Mem:172.81M (Peak 210.40M) | Time:00:02.13 | Rendering 16 / 16 samples
+Append frame 5
+Time: 00:02.31 (Saving: 00:00.05)
+
+Fra:6 Mem:172.81M (Peak 210.40M) | Time:00:00.22 | Rendering 1 / 16 samples
+Fra:6 Mem:172.81M (Peak 210.40M) | Time:00:02.16 | Rendering 16 / 16 samples
+Append frame 6
+Time: 00:02.34 (Saving: 00:00.06)
+
+Fra:7 Mem:172.81M (Peak 210.40M) | Time:00:00.20 | Rendering 1 / 16 samples
+Fra:7 Mem:172.81M (Peak 210.40M) | Time:00:02.16 | Rendering 16 / 16 samples
+Append frame 7
+Time: 00:02.34 (Saving: 00:00.05)
+
+Fra:8 Mem:172.81M (Peak 210.40M) | Time:00:00.20 | Rendering 1 / 16 samples
+Fra:8 Mem:172.81M (Peak 210.40M) | Time:00:02.14 | Rendering 16 / 16 samples
+Append frame 8
+Time: 00:02.32 (Saving: 00:00.05)
+
+Fra:9 Mem:172.81M (Peak 210.40M) | Time:00:00.19 | Rendering 1 / 16 samples
+Fra:9 Mem:172.81M (Peak 210.40M) | Time:00:02.14 | Rendering 16 / 16 samples
+Append frame 9
+Time: 00:02.31 (Saving: 00:00.05)
+
+Fra:10 Mem:172.81M (Peak 210.40M) | Time:00:00.18 | Rendering 1 / 16 samples
+Fra:10 Mem:172.81M (Peak 210.40M) | Time:00:02.13 | Rendering 16 / 16 samples
+Append frame 10
+Time: 00:02.30 (Saving: 00:00.04)
+
+Fra:11 Mem:172.81M (Peak 210.40M) | Time:00:00.18 | Rendering 1 / 16 samples
+Fra:11 Mem:172.81M (Peak 210.40M) | Time:00:02.12 | Rendering 16 / 16 samples
+Append frame 11
+Time: 00:02.30 (Saving: 00:00.06)
+
+Fra:12 Mem:172.81M (Peak 210.40M) | Time:00:00.22 | Rendering 1 / 16 samples
+Fra:12 Mem:172.81M (Peak 210.40M) | Time:00:02.16 | Rendering 16 / 16 samples
+Append frame 12
+Time: 00:02.34 (Saving: 00:00.05)
+
+Fra:13 Mem:172.81M (Peak 210.40M) | Time:00:00.19 | Rendering 1 / 16 samples
+Fra:13 Mem:172.81M (Peak 210.40M) | Time:00:02.13 | Rendering 16 / 16 samples
+Append frame 13
+Time: 00:02.32 (Saving: 00:00.06)
+
+Fra:14 Mem:172.81M (Peak 210.40M) | Time:00:00.20 | Rendering 1 / 16 samples
+Fra:14 Mem:172.81M (Peak 210.40M) | Time:00:02.15 | Rendering 16 / 16 samples
+Append frame 14
+Time: 00:02.34 (Saving: 00:00.06)
+
+Fra:15 Mem:172.81M (Peak 210.40M) | Time:00:00.21 | Rendering 1 / 16 samples
+Fra:15 Mem:172.81M (Peak 210.40M) | Time:00:02.16 | Rendering 16 / 16 samples
+Append frame 15
+Time: 00:02.37 (Saving: 00:00.06)
+
+Fra:16 Mem:172.81M (Peak 210.40M) | Time:00:00.21 | Rendering 1 / 16 samples
+Fra:16 Mem:172.81M (Peak 210.40M) | Time:00:02.17 | Rendering 16 / 16 samples
+Append frame 16
+Time: 00:02.44 (Saving: 00:00.08)
+
+Fra:17 Mem:172.81M (Peak 210.40M) | Time:00:00.26 | Rendering 1 / 16 samples
+Fra:17 Mem:172.81M (Peak 210.40M) | Time:00:02.23 | Rendering 16 / 16 samples
+Append frame 17
+Time: 00:02.55 (Saving: 00:00.11)
+
+Fra:18 Mem:172.81M (Peak 210.40M) | Time:00:00.38 | Rendering 1 / 16 samples
+Fra:18 Mem:172.81M (Peak 210.40M) | Time:00:02.35 | Rendering 16 / 16 samples
+Append frame 18
+Time: 00:02.59 (Saving: 00:00.07)
+
+Fra:19 Mem:172.81M (Peak 210.40M) | Time:00:00.26 | Rendering 1 / 16 samples
+Fra:19 Mem:172.81M (Peak 210.40M) | Time:00:02.21 | Rendering 16 / 16 samples
+Append frame 19
+Time: 00:02.42 (Saving: 00:00.07)
+
+Fra:20 Mem:172.81M (Peak 210.40M) | Time:00:00.22 | Rendering 1 / 16 samples
+Fra:20 Mem:172.81M (Peak 210.40M) | Time:00:02.18 | Rendering 16 / 16 samples
+Append frame 20
+Time: 00:02.38 (Saving: 00:00.07)
+
+Fra:21 Mem:172.81M (Peak 210.40M) | Time:00:00.23 | Rendering 1 / 16 samples
+Fra:21 Mem:172.81M (Peak 210.40M) | Time:00:02.18 | Rendering 16 / 16 samples
+Append frame 21
+Time: 00:02.41 (Saving: 00:00.07)
+
+Fra:22 Mem:172.81M (Peak 210.40M) | Time:00:00.26 | Rendering 1 / 16 samples
+Fra:22 Mem:172.81M (Peak 210.40M) | Time:00:02.22 | Rendering 16 / 16 samples
+Append frame 22
+Time: 00:02.46 (Saving: 00:00.08)
+
+Fra:23 Mem:172.81M (Peak 210.40M) | Time:00:00.30 | Rendering 1 / 16 samples
+Fra:23 Mem:172.81M (Peak 210.40M) | Time:00:02.37 | Rendering 16 / 16 samples
+Append frame 23
+Time: 00:02.68 (Saving: 00:00.12)
+
+Fra:24 Mem:172.81M (Peak 210.40M) | Time:00:00.38 | Rendering 1 / 16 samples
+Fra:24 Mem:172.81M (Peak 210.40M) | Time:00:02.36 | Rendering 16 / 16 samples
+Append frame 24
+Time: 00:02.62 (Saving: 00:00.09)
+
+Fra:25 Mem:172.81M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:25 Mem:172.81M (Peak 210.40M) | Time:00:02.27 | Rendering 16 / 16 samples
+Append frame 25
+Time: 00:02.52 (Saving: 00:00.08)
+
+Fra:26 Mem:172.81M (Peak 210.40M) | Time:00:00.23 | Rendering 1 / 16 samples
+Fra:26 Mem:172.81M (Peak 210.40M) | Time:00:02.20 | Rendering 16 / 16 samples
+Append frame 26
+Time: 00:02.44 (Saving: 00:00.08)
+
+Fra:27 Mem:172.81M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:27 Mem:172.81M (Peak 210.40M) | Time:00:02.24 | Rendering 16 / 16 samples
+Append frame 27
+Time: 00:02.48 (Saving: 00:00.08)
+
+Fra:28 Mem:172.81M (Peak 210.40M) | Time:00:00.24 | Rendering 1 / 16 samples
+Fra:28 Mem:172.81M (Peak 210.40M) | Time:00:02.21 | Rendering 16 / 16 samples
+Append frame 28
+Time: 00:02.51 (Saving: 00:00.10)
+
+Fra:29 Mem:172.81M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:29 Mem:172.81M (Peak 210.40M) | Time:00:02.31 | Rendering 16 / 16 samples
+Append frame 29
+Time: 00:02.58 (Saving: 00:00.09)
+
+Fra:30 Mem:172.81M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:30 Mem:172.81M (Peak 210.40M) | Time:00:02.29 | Rendering 16 / 16 samples
+Append frame 30
+Time: 00:02.61 (Saving: 00:00.11)
+
+Fra:31 Mem:172.81M (Peak 210.40M) | Time:00:00.34 | Rendering 1 / 16 samples
+Fra:31 Mem:172.81M (Peak 210.40M) | Time:00:02.33 | Rendering 16 / 16 samples
+Append frame 31
+Time: 00:02.57 (Saving: 00:00.08)
+
+Fra:32 Mem:172.81M (Peak 210.40M) | Time:00:00.30 | Rendering 1 / 16 samples
+Fra:32 Mem:172.81M (Peak 210.40M) | Time:00:02.42 | Rendering 16 / 16 samples
+Append frame 32
+Time: 00:02.75 (Saving: 00:00.11)
+
+Fra:33 Mem:172.81M (Peak 210.40M) | Time:00:00.38 | Rendering 1 / 16 samples
+Fra:33 Mem:172.81M (Peak 210.40M) | Time:00:02.35 | Rendering 16 / 16 samples
+Append frame 33
+Time: 00:02.59 (Saving: 00:00.08)
+
+Fra:34 Mem:172.81M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:34 Mem:172.81M (Peak 210.40M) | Time:00:02.24 | Rendering 16 / 16 samples
+Append frame 34
+Time: 00:02.46 (Saving: 00:00.07)
+
+Fra:35 Mem:172.81M (Peak 210.40M) | Time:00:00.25 | Rendering 1 / 16 samples
+Fra:35 Mem:172.81M (Peak 210.40M) | Time:00:02.22 | Rendering 16 / 16 samples
+Append frame 35
+Time: 00:02.42 (Saving: 00:00.07)
+
+Fra:36 Mem:172.81M (Peak 210.40M) | Time:00:00.23 | Rendering 1 / 16 samples
+Fra:36 Mem:172.81M (Peak 210.40M) | Time:00:02.19 | Rendering 16 / 16 samples
+Append frame 36
+Time: 00:02.40 (Saving: 00:00.07)
+
+Fra:37 Mem:172.81M (Peak 210.40M) | Time:00:00.24 | Rendering 1 / 16 samples
+Fra:37 Mem:172.81M (Peak 210.40M) | Time:00:02.21 | Rendering 16 / 16 samples
+Append frame 37
+Time: 00:02.44 (Saving: 00:00.08)
+
+Fra:38 Mem:172.81M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:38 Mem:172.81M (Peak 210.40M) | Time:00:02.25 | Rendering 16 / 16 samples
+Append frame 38
+Time: 00:02.50 (Saving: 00:00.08)
+
+Fra:39 Mem:172.81M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:39 Mem:172.81M (Peak 210.40M) | Time:00:02.24 | Rendering 16 / 16 samples
+Append frame 39
+Time: 00:02.47 (Saving: 00:00.08)
+
+Fra:40 Mem:172.81M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:40 Mem:172.81M (Peak 210.40M) | Time:00:02.26 | Rendering 16 / 16 samples
+Append frame 40
+Time: 00:02.52 (Saving: 00:00.09)
+
+Fra:41 Mem:172.81M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:41 Mem:172.81M (Peak 210.40M) | Time:00:02.24 | Rendering 16 / 16 samples
+Append frame 41
+Time: 00:02.46 (Saving: 00:00.07)
+
+Fra:42 Mem:172.81M (Peak 210.40M) | Time:00:00.25 | Rendering 1 / 16 samples
+Fra:42 Mem:172.81M (Peak 210.40M) | Time:00:02.22 | Rendering 16 / 16 samples
+Append frame 42
+Time: 00:02.43 (Saving: 00:00.07)
+
+Fra:43 Mem:172.81M (Peak 210.40M) | Time:00:00.25 | Rendering 1 / 16 samples
+Fra:43 Mem:172.81M (Peak 210.40M) | Time:00:02.21 | Rendering 16 / 16 samples
+Append frame 43
+Time: 00:02.42 (Saving: 00:00.06)
+
+Fra:44 Mem:172.81M (Peak 210.40M) | Time:00:00.22 | Rendering 1 / 16 samples
+Fra:44 Mem:172.81M (Peak 210.40M) | Time:00:02.18 | Rendering 16 / 16 samples
+Append frame 44
+Time: 00:02.38 (Saving: 00:00.06)
+
+Fra:45 Mem:172.81M (Peak 210.40M) | Time:00:00.22 | Rendering 1 / 16 samples
+Fra:45 Mem:172.81M (Peak 210.40M) | Time:00:02.18 | Rendering 16 / 16 samples
+Append frame 45
+Time: 00:02.38 (Saving: 00:00.06)
+
+Fra:46 Mem:171.57M (Peak 210.40M) | Time:00:00.44 | Rendering 1 / 16 samples
+Fra:46 Mem:171.57M (Peak 210.40M) | Time:00:02.06 | Rendering 16 / 16 samples
+Append frame 46
+Time: 00:02.28 (Saving: 00:00.08)
+
+Fra:47 Mem:171.57M (Peak 210.40M) | Time:00:00.46 | Rendering 1 / 16 samples
+Fra:47 Mem:171.57M (Peak 210.40M) | Time:00:02.06 | Rendering 16 / 16 samples
+Append frame 47
+Time: 00:02.27 (Saving: 00:00.08)
+
+Fra:48 Mem:171.57M (Peak 210.40M) | Time:00:00.44 | Rendering 1 / 16 samples
+Fra:48 Mem:171.57M (Peak 210.40M) | Time:00:02.04 | Rendering 16 / 16 samples
+Append frame 48
+Time: 00:02.23 (Saving: 00:00.07)
+
+Fra:49 Mem:171.57M (Peak 210.40M) | Time:00:00.38 | Rendering 1 / 16 samples
+Fra:49 Mem:171.57M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 49
+Time: 00:02.18 (Saving: 00:00.07)
+
+Fra:50 Mem:171.57M (Peak 210.40M) | Time:00:00.36 | Rendering 1 / 16 samples
+Fra:50 Mem:171.57M (Peak 210.40M) | Time:00:01.96 | Rendering 16 / 16 samples
+Append frame 50
+Time: 00:02.16 (Saving: 00:00.08)
+
+Fra:51 Mem:171.57M (Peak 210.40M) | Time:00:00.44 | Rendering 1 / 16 samples
+Fra:51 Mem:171.57M (Peak 210.40M) | Time:00:02.04 | Rendering 16 / 16 samples
+Append frame 51
+Time: 00:02.25 (Saving: 00:00.08)
+
+Fra:52 Mem:171.57M (Peak 210.40M) | Time:00:00.38 | Rendering 1 / 16 samples
+Fra:52 Mem:171.57M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 52
+Time: 00:02.21 (Saving: 00:00.08)
+
+Fra:53 Mem:171.57M (Peak 210.40M) | Time:00:00.42 | Rendering 1 / 16 samples
+Fra:53 Mem:171.57M (Peak 210.40M) | Time:00:02.04 | Rendering 16 / 16 samples
+Append frame 53
+Time: 00:02.28 (Saving: 00:00.09)
+
+Fra:54 Mem:171.57M (Peak 210.40M) | Time:00:00.50 | Rendering 1 / 16 samples
+Fra:54 Mem:171.57M (Peak 210.40M) | Time:00:02.10 | Rendering 16 / 16 samples
+Append frame 54
+Time: 00:02.29 (Saving: 00:00.07)
+
+Fra:55 Mem:171.57M (Peak 210.40M) | Time:00:00.42 | Rendering 1 / 16 samples
+Fra:55 Mem:171.57M (Peak 210.40M) | Time:00:02.03 | Rendering 16 / 16 samples
+Append frame 55
+Time: 00:02.30 (Saving: 00:00.11)
+
+Fra:56 Mem:171.57M (Peak 210.40M) | Time:00:00.63 | Rendering 1 / 16 samples
+Fra:56 Mem:171.57M (Peak 210.40M) | Time:00:02.26 | Rendering 16 / 16 samples
+Append frame 56
+Time: 00:02.51 (Saving: 00:00.10)
+
+Fra:57 Mem:171.57M (Peak 210.40M) | Time:00:00.49 | Rendering 1 / 16 samples
+Fra:57 Mem:171.57M (Peak 210.40M) | Time:00:02.09 | Rendering 16 / 16 samples
+Append frame 57
+Time: 00:02.29 (Saving: 00:00.07)
+
+Fra:58 Mem:171.57M (Peak 210.40M) | Time:00:00.39 | Rendering 1 / 16 samples
+Fra:58 Mem:171.57M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 58
+Time: 00:02.19 (Saving: 00:00.07)
+
+Fra:59 Mem:171.57M (Peak 210.40M) | Time:00:00.42 | Rendering 1 / 16 samples
+Fra:59 Mem:171.57M (Peak 210.40M) | Time:00:02.03 | Rendering 16 / 16 samples
+Append frame 59
+Time: 00:02.26 (Saving: 00:00.10)
+
+Fra:60 Mem:171.57M (Peak 210.40M) | Time:00:00.44 | Rendering 1 / 16 samples
+Fra:60 Mem:171.57M (Peak 210.40M) | Time:00:02.05 | Rendering 16 / 16 samples
+Append frame 60
+Time: 00:02.27 (Saving: 00:00.08)
+
+Fra:61 Mem:171.57M (Peak 210.40M) | Time:00:00.42 | Rendering 1 / 16 samples
+Fra:61 Mem:171.57M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 61
+Time: 00:02.24 (Saving: 00:00.08)
+
+Fra:62 Mem:171.57M (Peak 210.40M) | Time:00:00.44 | Rendering 1 / 16 samples
+Fra:62 Mem:171.57M (Peak 210.40M) | Time:00:02.04 | Rendering 16 / 16 samples
+Append frame 62
+Time: 00:02.25 (Saving: 00:00.08)
+
+Fra:63 Mem:171.57M (Peak 210.40M) | Time:00:00.39 | Rendering 1 / 16 samples
+Fra:63 Mem:171.57M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 63
+Time: 00:02.19 (Saving: 00:00.07)
+
+Fra:64 Mem:171.57M (Peak 210.40M) | Time:00:00.42 | Rendering 1 / 16 samples
+Fra:64 Mem:171.57M (Peak 210.40M) | Time:00:02.03 | Rendering 16 / 16 samples
+Append frame 64
+Time: 00:02.26 (Saving: 00:00.09)
+
+Fra:65 Mem:171.57M (Peak 210.40M) | Time:00:00.42 | Rendering 1 / 16 samples
+Fra:65 Mem:171.57M (Peak 210.40M) | Time:00:02.03 | Rendering 16 / 16 samples
+Append frame 65
+Time: 00:02.29 (Saving: 00:00.10)
+
+Fra:66 Mem:171.57M (Peak 210.40M) | Time:00:00.55 | Rendering 1 / 16 samples
+Fra:66 Mem:171.57M (Peak 210.40M) | Time:00:02.15 | Rendering 16 / 16 samples
+Append frame 66
+Time: 00:02.34 (Saving: 00:00.07)
+
+Fra:67 Mem:171.57M (Peak 210.40M) | Time:00:00.36 | Rendering 1 / 16 samples
+Fra:67 Mem:171.57M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 67
+Time: 00:02.18 (Saving: 00:00.08)
+
+Fra:68 Mem:171.57M (Peak 210.40M) | Time:00:00.41 | Rendering 1 / 16 samples
+Fra:68 Mem:171.57M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 68
+Time: 00:02.20 (Saving: 00:00.07)
+
+Fra:69 Mem:171.57M (Peak 210.40M) | Time:00:00.37 | Rendering 1 / 16 samples
+Fra:69 Mem:171.57M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 69
+Time: 00:02.18 (Saving: 00:00.08)
+
+Fra:70 Mem:171.57M (Peak 210.40M) | Time:00:00.40 | Rendering 1 / 16 samples
+Fra:70 Mem:171.57M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 70
+Time: 00:02.19 (Saving: 00:00.07)
+
+Fra:71 Mem:171.57M (Peak 210.40M) | Time:00:00.39 | Rendering 1 / 16 samples
+Fra:71 Mem:171.57M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 71
+Time: 00:02.19 (Saving: 00:00.07)
+
+Fra:72 Mem:171.57M (Peak 210.40M) | Time:00:00.38 | Rendering 1 / 16 samples
+Fra:72 Mem:171.57M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 72
+Time: 00:02.17 (Saving: 00:00.07)
+
+Fra:73 Mem:171.57M (Peak 210.40M) | Time:00:00.36 | Rendering 1 / 16 samples
+Fra:73 Mem:171.57M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 73
+Time: 00:02.24 (Saving: 00:00.10)
+
+Fra:74 Mem:171.57M (Peak 210.40M) | Time:00:00.44 | Rendering 1 / 16 samples
+Fra:74 Mem:171.57M (Peak 210.40M) | Time:00:02.04 | Rendering 16 / 16 samples
+Append frame 74
+Time: 00:02.22 (Saving: 00:00.07)
+
+Fra:75 Mem:171.57M (Peak 210.40M) | Time:00:00.37 | Rendering 1 / 16 samples
+Fra:75 Mem:171.57M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 75
+Time: 00:02.18 (Saving: 00:00.08)
+
+Fra:76 Mem:171.57M (Peak 210.40M) | Time:00:00.41 | Rendering 1 / 16 samples
+Fra:76 Mem:171.57M (Peak 210.40M) | Time:00:02.03 | Rendering 16 / 16 samples
+Append frame 76
+Time: 00:02.22 (Saving: 00:00.07)
+
+Fra:77 Mem:171.57M (Peak 210.40M) | Time:00:00.38 | Rendering 1 / 16 samples
+Fra:77 Mem:171.57M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 77
+Time: 00:02.30 (Saving: 00:00.11)
+
+Fra:78 Mem:171.57M (Peak 210.40M) | Time:00:00.67 | Rendering 1 / 16 samples
+Fra:78 Mem:171.57M (Peak 210.40M) | Time:00:02.30 | Rendering 16 / 16 samples
+Append frame 78
+Time: 00:02.58 (Saving: 00:00.10)
+
+Fra:79 Mem:171.57M (Peak 210.40M) | Time:00:00.57 | Rendering 1 / 16 samples
+Fra:79 Mem:171.57M (Peak 210.40M) | Time:00:02.19 | Rendering 16 / 16 samples
+Append frame 79
+Time: 00:02.46 (Saving: 00:00.11)
+
+Fra:80 Mem:171.57M (Peak 210.40M) | Time:00:00.56 | Rendering 1 / 16 samples
+Fra:80 Mem:171.57M (Peak 210.40M) | Time:00:02.17 | Rendering 16 / 16 samples
+Append frame 80
+Time: 00:02.39 (Saving: 00:00.08)
+
+Fra:81 Mem:171.57M (Peak 210.40M) | Time:00:00.43 | Rendering 1 / 16 samples
+Fra:81 Mem:171.57M (Peak 210.40M) | Time:00:02.05 | Rendering 16 / 16 samples
+Append frame 81
+Time: 00:02.29 (Saving: 00:00.09)
+
+Fra:82 Mem:171.57M (Peak 210.40M) | Time:00:00.61 | Rendering 1 / 16 samples
+Fra:82 Mem:171.57M (Peak 210.40M) | Time:00:02.23 | Rendering 16 / 16 samples
+Append frame 82
+Time: 00:02.46 (Saving: 00:00.09)
+
+Fra:83 Mem:171.57M (Peak 210.40M) | Time:00:00.48 | Rendering 1 / 16 samples
+Fra:83 Mem:171.57M (Peak 210.40M) | Time:00:02.10 | Rendering 16 / 16 samples
+Append frame 83
+Time: 00:02.34 (Saving: 00:00.09)
+
+Fra:84 Mem:171.57M (Peak 210.40M) | Time:00:00.55 | Rendering 1 / 16 samples
+Fra:84 Mem:171.57M (Peak 210.40M) | Time:00:02.16 | Rendering 16 / 16 samples
+Append frame 84
+Time: 00:02.41 (Saving: 00:00.09)
+
+Fra:85 Mem:171.57M (Peak 210.40M) | Time:00:00.50 | Rendering 1 / 16 samples
+Fra:85 Mem:171.57M (Peak 210.40M) | Time:00:02.12 | Rendering 16 / 16 samples
+Append frame 85
+Time: 00:02.42 (Saving: 00:00.10)
+
+Fra:86 Mem:171.57M (Peak 210.40M) | Time:00:00.61 | Rendering 1 / 16 samples
+Fra:86 Mem:171.57M (Peak 210.40M) | Time:00:02.23 | Rendering 16 / 16 samples
+Append frame 86
+Time: 00:02.56 (Saving: 00:00.13)
+
+Fra:87 Mem:171.57M (Peak 210.40M) | Time:00:00.68 | Rendering 1 / 16 samples
+Fra:87 Mem:171.57M (Peak 210.40M) | Time:00:02.30 | Rendering 16 / 16 samples
+Append frame 87
+Time: 00:02.52 (Saving: 00:00.08)
+
+Fra:88 Mem:171.57M (Peak 210.40M) | Time:00:00.52 | Rendering 1 / 16 samples
+Fra:88 Mem:171.57M (Peak 210.40M) | Time:00:02.14 | Rendering 16 / 16 samples
+Append frame 88
+Time: 00:02.38 (Saving: 00:00.09)
+
+Fra:89 Mem:171.57M (Peak 210.40M) | Time:00:00.52 | Rendering 1 / 16 samples
+Fra:89 Mem:171.57M (Peak 210.40M) | Time:00:02.14 | Rendering 16 / 16 samples
+Append frame 89
+Time: 00:02.37 (Saving: 00:00.09)
+
+Fra:90 Mem:171.57M (Peak 210.40M) | Time:00:00.45 | Rendering 1 / 16 samples
+Fra:90 Mem:171.57M (Peak 210.40M) | Time:00:02.06 | Rendering 16 / 16 samples
+Append frame 90
+Time: 00:02.25 (Saving: 00:00.07)
+
+Fra:91 Mem:171.57M (Peak 210.40M) | Time:00:00.38 | Rendering 1 / 16 samples
+Fra:91 Mem:171.57M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 91
+Time: 00:02.20 (Saving: 00:00.08)
+
+Fra:92 Mem:171.57M (Peak 210.40M) | Time:00:00.46 | Rendering 1 / 16 samples
+Fra:92 Mem:171.57M (Peak 210.40M) | Time:00:02.08 | Rendering 16 / 16 samples
+Append frame 92
+Time: 00:02.30 (Saving: 00:00.09)
+
+Fra:93 Mem:171.57M (Peak 210.40M) | Time:00:00.48 | Rendering 1 / 16 samples
+Fra:93 Mem:171.57M (Peak 210.40M) | Time:00:02.10 | Rendering 16 / 16 samples
+Append frame 93
+Time: 00:02.29 (Saving: 00:00.07)
+
+Fra:94 Mem:171.57M (Peak 210.40M) | Time:00:00.36 | Rendering 1 / 16 samples
+Fra:94 Mem:171.57M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 94
+Time: 00:02.16 (Saving: 00:00.07)
+
+Fra:95 Mem:171.57M (Peak 210.40M) | Time:00:00.39 | Rendering 1 / 16 samples
+Fra:95 Mem:171.57M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 95
+Time: 00:02.28 (Saving: 00:00.12)
+
+Fra:96 Mem:171.57M (Peak 210.40M) | Time:00:00.42 | Rendering 1 / 16 samples
+Fra:96 Mem:171.57M (Peak 210.40M) | Time:00:02.03 | Rendering 16 / 16 samples
+Append frame 96
+Time: 00:02.26 (Saving: 00:00.08)
+
+Fra:97 Mem:171.57M (Peak 210.40M) | Time:00:00.44 | Rendering 1 / 16 samples
+Fra:97 Mem:171.57M (Peak 210.40M) | Time:00:02.05 | Rendering 16 / 16 samples
+Append frame 97
+Time: 00:02.28 (Saving: 00:00.08)
+
+Fra:98 Mem:171.57M (Peak 210.40M) | Time:00:00.43 | Rendering 1 / 16 samples
+Fra:98 Mem:171.57M (Peak 210.40M) | Time:00:02.05 | Rendering 16 / 16 samples
+Append frame 98
+Time: 00:02.25 (Saving: 00:00.08)
+
+Fra:99 Mem:171.57M (Peak 210.40M) | Time:00:00.43 | Rendering 1 / 16 samples
+Fra:99 Mem:171.57M (Peak 210.40M) | Time:00:02.04 | Rendering 16 / 16 samples
+Append frame 99
+Time: 00:02.22 (Saving: 00:00.07)
+
+Fra:100 Mem:171.57M (Peak 210.40M) | Time:00:00.40 | Rendering 1 / 16 samples
+Fra:100 Mem:171.57M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 100
+Time: 00:02.22 (Saving: 00:00.08)
+
+Fra:101 Mem:171.57M (Peak 210.40M) | Time:00:00.39 | Rendering 1 / 16 samples
+Fra:101 Mem:171.57M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 101
+Time: 00:02.18 (Saving: 00:00.06)
+
+Fra:102 Mem:171.57M (Peak 210.40M) | Time:00:00.34 | Rendering 1 / 16 samples
+Fra:102 Mem:171.57M (Peak 210.40M) | Time:00:01.94 | Rendering 16 / 16 samples
+Append frame 102
+Time: 00:02.13 (Saving: 00:00.06)
+
+Fra:103 Mem:171.57M (Peak 210.40M) | Time:00:00.35 | Rendering 1 / 16 samples
+Fra:103 Mem:171.57M (Peak 210.40M) | Time:00:01.95 | Rendering 16 / 16 samples
+Append frame 103
+Time: 00:02.15 (Saving: 00:00.07)
+
+Fra:104 Mem:171.57M (Peak 210.40M) | Time:00:00.42 | Rendering 1 / 16 samples
+Fra:104 Mem:171.57M (Peak 210.40M) | Time:00:02.04 | Rendering 16 / 16 samples
+Append frame 104
+Time: 00:02.25 (Saving: 00:00.08)
+
+Fra:105 Mem:171.57M (Peak 210.40M) | Time:00:00.45 | Rendering 1 / 16 samples
+Fra:105 Mem:171.57M (Peak 210.40M) | Time:00:02.06 | Rendering 16 / 16 samples
+Append frame 105
+Time: 00:02.28 (Saving: 00:00.08)
+
+Fra:106 Mem:171.57M (Peak 210.40M) | Time:00:00.45 | Rendering 1 / 16 samples
+Fra:106 Mem:171.57M (Peak 210.40M) | Time:00:02.06 | Rendering 16 / 16 samples
+Append frame 106
+Time: 00:02.27 (Saving: 00:00.08)
+
+Fra:107 Mem:171.57M (Peak 210.40M) | Time:00:00.42 | Rendering 1 / 16 samples
+Fra:107 Mem:171.57M (Peak 210.40M) | Time:00:02.05 | Rendering 16 / 16 samples
+Append frame 107
+Time: 00:02.33 (Saving: 00:00.11)
+
+Fra:108 Mem:171.57M (Peak 210.40M) | Time:00:00.75 | Rendering 1 / 16 samples
+Fra:108 Mem:171.57M (Peak 210.40M) | Time:00:02.40 | Rendering 16 / 16 samples
+Append frame 108
+Time: 00:02.64 (Saving: 00:00.09)
+
+Fra:109 Mem:171.57M (Peak 210.40M) | Time:00:00.44 | Rendering 1 / 16 samples
+Fra:109 Mem:171.57M (Peak 210.40M) | Time:00:02.06 | Rendering 16 / 16 samples
+Append frame 109
+Time: 00:02.29 (Saving: 00:00.08)
+
+Fra:110 Mem:171.57M (Peak 210.40M) | Time:00:00.45 | Rendering 1 / 16 samples
+Fra:110 Mem:171.57M (Peak 210.40M) | Time:00:02.07 | Rendering 16 / 16 samples
+Append frame 110
+Time: 00:02.29 (Saving: 00:00.09)
+
+Fra:111 Mem:171.57M (Peak 210.40M) | Time:00:00.44 | Rendering 1 / 16 samples
+Fra:111 Mem:171.57M (Peak 210.40M) | Time:00:02.05 | Rendering 16 / 16 samples
+Append frame 111
+Time: 00:02.25 (Saving: 00:00.07)
+
+Fra:112 Mem:171.57M (Peak 210.40M) | Time:00:00.39 | Rendering 1 / 16 samples
+Fra:112 Mem:171.57M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 112
+Time: 00:02.21 (Saving: 00:00.08)
+
+Fra:113 Mem:171.57M (Peak 210.40M) | Time:00:00.40 | Rendering 1 / 16 samples
+Fra:113 Mem:171.57M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 113
+Time: 00:02.25 (Saving: 00:00.08)
+
+Fra:114 Mem:171.57M (Peak 210.40M) | Time:00:00.42 | Rendering 1 / 16 samples
+Fra:114 Mem:171.57M (Peak 210.40M) | Time:00:02.05 | Rendering 16 / 16 samples
+Append frame 114
+Time: 00:02.38 (Saving: 00:00.12)
+
+Fra:115 Mem:171.57M (Peak 210.40M) | Time:00:00.46 | Rendering 1 / 16 samples
+Fra:115 Mem:171.57M (Peak 210.40M) | Time:00:02.07 | Rendering 16 / 16 samples
+Append frame 115
+Time: 00:02.28 (Saving: 00:00.08)
+
+Fra:116 Mem:171.57M (Peak 210.40M) | Time:00:00.44 | Rendering 1 / 16 samples
+Fra:116 Mem:171.57M (Peak 210.40M) | Time:00:02.05 | Rendering 16 / 16 samples
+Append frame 116
+Time: 00:02.23 (Saving: 00:00.06)
+
+Fra:117 Mem:171.57M (Peak 210.40M) | Time:00:00.35 | Rendering 1 / 16 samples
+Fra:117 Mem:171.57M (Peak 210.40M) | Time:00:01.95 | Rendering 16 / 16 samples
+Append frame 117
+Time: 00:02.13 (Saving: 00:00.06)
+
+Fra:118 Mem:171.57M (Peak 210.40M) | Time:00:00.37 | Rendering 1 / 16 samples
+Fra:118 Mem:171.57M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 118
+Time: 00:02.17 (Saving: 00:00.07)
+
+Fra:119 Mem:171.57M (Peak 210.40M) | Time:00:00.39 | Rendering 1 / 16 samples
+Fra:119 Mem:171.57M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 119
+Time: 00:02.19 (Saving: 00:00.07)
+
+Fra:120 Mem:171.57M (Peak 210.40M) | Time:00:00.36 | Rendering 1 / 16 samples
+Fra:120 Mem:171.57M (Peak 210.40M) | Time:00:01.96 | Rendering 16 / 16 samples
+Append frame 120
+Time: 00:02.14 (Saving: 00:00.07)
+
+Fra:121 Mem:171.57M (Peak 210.40M) | Time:00:00.37 | Rendering 1 / 16 samples
+Fra:121 Mem:171.57M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 121
+Time: 00:02.18 (Saving: 00:00.07)
+
+Fra:122 Mem:171.57M (Peak 210.40M) | Time:00:00.38 | Rendering 1 / 16 samples
+Fra:122 Mem:171.57M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 122
+Time: 00:02.20 (Saving: 00:00.08)
+
+Fra:123 Mem:171.57M (Peak 210.40M) | Time:00:00.43 | Rendering 1 / 16 samples
+Fra:123 Mem:171.57M (Peak 210.40M) | Time:00:02.05 | Rendering 16 / 16 samples
+Append frame 123
+Time: 00:02.25 (Saving: 00:00.07)
+
+Fra:124 Mem:171.57M (Peak 210.40M) | Time:00:00.39 | Rendering 1 / 16 samples
+Fra:124 Mem:171.57M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 124
+Time: 00:02.18 (Saving: 00:00.07)
+
+Fra:125 Mem:171.57M (Peak 210.40M) | Time:00:00.37 | Rendering 1 / 16 samples
+Fra:125 Mem:171.57M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 125
+Time: 00:02.16 (Saving: 00:00.07)
+
+Fra:126 Mem:171.57M (Peak 210.40M) | Time:00:00.36 | Rendering 1 / 16 samples
+Fra:126 Mem:171.57M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 126
+Time: 00:02.18 (Saving: 00:00.08)
+
+Fra:127 Mem:171.57M (Peak 210.40M) | Time:00:00.43 | Rendering 1 / 16 samples
+Fra:127 Mem:171.57M (Peak 210.40M) | Time:00:02.04 | Rendering 16 / 16 samples
+Append frame 127
+Time: 00:02.25 (Saving: 00:00.08)
+
+Fra:128 Mem:171.57M (Peak 210.40M) | Time:00:00.39 | Rendering 1 / 16 samples
+Fra:128 Mem:171.57M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 128
+Time: 00:02.21 (Saving: 00:00.08)
+
+Fra:129 Mem:171.57M (Peak 210.40M) | Time:00:00.39 | Rendering 1 / 16 samples
+Fra:129 Mem:171.57M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 129
+Time: 00:02.19 (Saving: 00:00.06)
+
+Fra:130 Mem:171.57M (Peak 210.40M) | Time:00:00.31 | Rendering 1 / 16 samples
+Fra:130 Mem:171.57M (Peak 210.40M) | Time:00:01.94 | Rendering 16 / 16 samples
+Append frame 130
+Time: 00:02.11 (Saving: 00:00.06)
+
+Fra:131 Mem:171.57M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:131 Mem:171.57M (Peak 210.40M) | Time:00:01.94 | Rendering 16 / 16 samples
+Append frame 131
+Time: 00:02.11 (Saving: 00:00.06)
+
+Fra:132 Mem:171.57M (Peak 210.40M) | Time:00:00.34 | Rendering 1 / 16 samples
+Fra:132 Mem:171.57M (Peak 210.40M) | Time:00:01.96 | Rendering 16 / 16 samples
+Append frame 132
+Time: 00:02.14 (Saving: 00:00.06)
+
+Fra:133 Mem:171.57M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:133 Mem:171.57M (Peak 210.40M) | Time:00:01.92 | Rendering 16 / 16 samples
+Append frame 133
+Time: 00:02.09 (Saving: 00:00.05)
+
+Fra:134 Mem:171.57M (Peak 210.40M) | Time:00:00.30 | Rendering 1 / 16 samples
+Fra:134 Mem:171.57M (Peak 210.40M) | Time:00:01.93 | Rendering 16 / 16 samples
+Append frame 134
+Time: 00:02.14 (Saving: 00:00.08)
+
+Fra:135 Mem:171.57M (Peak 210.40M) | Time:00:00.41 | Rendering 1 / 16 samples
+Fra:135 Mem:171.57M (Peak 210.40M) | Time:00:02.05 | Rendering 16 / 16 samples
+Append frame 135
+Time: 00:02.32 (Saving: 00:00.10)
+
+Fra:136 Mem:171.57M (Peak 210.40M) | Time:00:00.46 | Rendering 1 / 16 samples
+Fra:136 Mem:171.57M (Peak 210.40M) | Time:00:02.10 | Rendering 16 / 16 samples
+Append frame 136
+Time: 00:02.29 (Saving: 00:00.07)
+
+Fra:137 Mem:171.57M (Peak 210.40M) | Time:00:00.36 | Rendering 1 / 16 samples
+Fra:137 Mem:171.57M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 137
+Time: 00:02.22 (Saving: 00:00.08)
+
+Fra:138 Mem:171.57M (Peak 210.40M) | Time:00:00.43 | Rendering 1 / 16 samples
+Fra:138 Mem:171.57M (Peak 210.40M) | Time:00:02.07 | Rendering 16 / 16 samples
+Append frame 138
+Time: 00:02.25 (Saving: 00:00.06)
+
+Fra:139 Mem:171.57M (Peak 210.40M) | Time:00:00.34 | Rendering 1 / 16 samples
+Fra:139 Mem:171.57M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 139
+Time: 00:02.17 (Saving: 00:00.07)
+
+Fra:140 Mem:171.57M (Peak 210.40M) | Time:00:00.37 | Rendering 1 / 16 samples
+Fra:140 Mem:171.57M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 140
+Time: 00:02.17 (Saving: 00:00.07)
+
+Fra:141 Mem:171.57M (Peak 210.40M) | Time:00:00.34 | Rendering 1 / 16 samples
+Fra:141 Mem:171.57M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 141
+Time: 00:02.17 (Saving: 00:00.08)
+
+Fra:142 Mem:171.57M (Peak 210.40M) | Time:00:00.38 | Rendering 1 / 16 samples
+Fra:142 Mem:171.57M (Peak 210.40M) | Time:00:02.03 | Rendering 16 / 16 samples
+Append frame 142
+Time: 00:02.21 (Saving: 00:00.07)
+
+Fra:143 Mem:171.57M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:143 Mem:171.57M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 143
+Time: 00:02.14 (Saving: 00:00.05)
+
+Fra:144 Mem:171.57M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:144 Mem:171.57M (Peak 210.40M) | Time:00:01.92 | Rendering 16 / 16 samples
+Append frame 144
+Time: 00:02.07 (Saving: 00:00.05)
+
+Fra:145 Mem:171.57M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:145 Mem:171.57M (Peak 210.40M) | Time:00:01.94 | Rendering 16 / 16 samples
+Append frame 145
+Time: 00:02.09 (Saving: 00:00.05)
+
+Fra:146 Mem:171.57M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:146 Mem:171.57M (Peak 210.40M) | Time:00:01.91 | Rendering 16 / 16 samples
+Append frame 146
+Time: 00:02.07 (Saving: 00:00.05)
+
+Fra:147 Mem:171.57M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:147 Mem:171.57M (Peak 210.40M) | Time:00:01.93 | Rendering 16 / 16 samples
+Append frame 147
+Time: 00:02.10 (Saving: 00:00.06)
+
+Fra:148 Mem:171.57M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:148 Mem:171.57M (Peak 210.40M) | Time:00:01.96 | Rendering 16 / 16 samples
+Append frame 148
+Time: 00:02.15 (Saving: 00:00.07)
+
+Fra:149 Mem:171.57M (Peak 210.40M) | Time:00:00.34 | Rendering 1 / 16 samples
+Fra:149 Mem:171.57M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 149
+Time: 00:02.19 (Saving: 00:00.06)
+
+Fra:150 Mem:171.57M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:150 Mem:171.57M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 150
+Time: 00:02.17 (Saving: 00:00.06)
+
+Fra:151 Mem:171.57M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:151 Mem:171.57M (Peak 210.40M) | Time:00:01.95 | Rendering 16 / 16 samples
+Append frame 151
+Time: 00:02.13 (Saving: 00:00.06)
+
+Fra:152 Mem:171.57M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:152 Mem:171.57M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 152
+Time: 00:02.18 (Saving: 00:00.07)
+
+Fra:153 Mem:171.57M (Peak 210.40M) | Time:00:00.48 | Rendering 1 / 16 samples
+Fra:153 Mem:171.57M (Peak 210.40M) | Time:00:02.16 | Rendering 16 / 16 samples
+Append frame 153
+Time: 00:02.53 (Saving: 00:00.13)
+
+Fra:154 Mem:171.57M (Peak 210.40M) | Time:00:00.52 | Rendering 1 / 16 samples
+Fra:154 Mem:171.57M (Peak 210.40M) | Time:00:02.17 | Rendering 16 / 16 samples
+Append frame 154
+Time: 00:02.40 (Saving: 00:00.08)
+
+Fra:155 Mem:171.57M (Peak 210.40M) | Time:00:00.54 | Rendering 1 / 16 samples
+Fra:155 Mem:171.57M (Peak 210.40M) | Time:00:02.21 | Rendering 16 / 16 samples
+Append frame 155
+Time: 00:02.43 (Saving: 00:00.08)
+
+Fra:156 Mem:171.57M (Peak 210.40M) | Time:00:00.44 | Rendering 1 / 16 samples
+Fra:156 Mem:171.57M (Peak 210.40M) | Time:00:02.09 | Rendering 16 / 16 samples
+Append frame 156
+Time: 00:02.31 (Saving: 00:00.09)
+
+Fra:157 Mem:171.57M (Peak 210.40M) | Time:00:00.43 | Rendering 1 / 16 samples
+Fra:157 Mem:171.57M (Peak 210.40M) | Time:00:02.07 | Rendering 16 / 16 samples
+Append frame 157
+Time: 00:02.29 (Saving: 00:00.08)
+
+Fra:158 Mem:171.57M (Peak 210.40M) | Time:00:00.45 | Rendering 1 / 16 samples
+Fra:158 Mem:171.57M (Peak 210.40M) | Time:00:02.11 | Rendering 16 / 16 samples
+Append frame 158
+Time: 00:02.39 (Saving: 00:00.09)
+
+Fra:159 Mem:171.57M (Peak 210.40M) | Time:00:00.71 | Rendering 1 / 16 samples
+Fra:159 Mem:171.57M (Peak 210.40M) | Time:00:02.36 | Rendering 16 / 16 samples
+Append frame 159
+Time: 00:02.70 (Saving: 00:00.13)
+
+Fra:160 Mem:171.57M (Peak 210.40M) | Time:00:00.67 | Rendering 1 / 16 samples
+Fra:160 Mem:171.57M (Peak 210.40M) | Time:00:02.32 | Rendering 16 / 16 samples
+Append frame 160
+Time: 00:02.55 (Saving: 00:00.09)
+
+Fra:161 Mem:171.57M (Peak 210.40M) | Time:00:00.47 | Rendering 1 / 16 samples
+Fra:161 Mem:171.57M (Peak 210.40M) | Time:00:02.12 | Rendering 16 / 16 samples
+Append frame 161
+Time: 00:02.35 (Saving: 00:00.08)
+
+Fra:162 Mem:171.57M (Peak 210.40M) | Time:00:00.42 | Rendering 1 / 16 samples
+Fra:162 Mem:171.57M (Peak 210.40M) | Time:00:02.07 | Rendering 16 / 16 samples
+Append frame 162
+Time: 00:02.31 (Saving: 00:00.09)
+
+Fra:163 Mem:171.57M (Peak 210.40M) | Time:00:00.45 | Rendering 1 / 16 samples
+Fra:163 Mem:171.57M (Peak 210.40M) | Time:00:02.10 | Rendering 16 / 16 samples
+Append frame 163
+Time: 00:02.30 (Saving: 00:00.07)
+
+Fra:164 Mem:171.57M (Peak 210.40M) | Time:00:00.41 | Rendering 1 / 16 samples
+Fra:164 Mem:171.57M (Peak 210.40M) | Time:00:02.06 | Rendering 16 / 16 samples
+Append frame 164
+Time: 00:02.29 (Saving: 00:00.08)
+
+Fra:165 Mem:171.57M (Peak 210.40M) | Time:00:00.46 | Rendering 1 / 16 samples
+Fra:165 Mem:171.57M (Peak 210.40M) | Time:00:02.11 | Rendering 16 / 16 samples
+Append frame 165
+Time: 00:02.33 (Saving: 00:00.08)
+
+Fra:166 Mem:171.57M (Peak 210.40M) | Time:00:00.40 | Rendering 1 / 16 samples
+Fra:166 Mem:171.57M (Peak 210.40M) | Time:00:02.06 | Rendering 16 / 16 samples
+Append frame 166
+Time: 00:02.29 (Saving: 00:00.08)
+
+Fra:167 Mem:171.57M (Peak 210.40M) | Time:00:00.42 | Rendering 1 / 16 samples
+Fra:167 Mem:171.57M (Peak 210.40M) | Time:00:02.09 | Rendering 16 / 16 samples
+Append frame 167
+Time: 00:02.36 (Saving: 00:00.09)
+
+Fra:168 Mem:171.57M (Peak 210.40M) | Time:00:00.77 | Rendering 1 / 16 samples
+Fra:168 Mem:171.57M (Peak 210.40M) | Time:00:02.40 | Rendering 16 / 16 samples
+Append frame 168
+Time: 00:02.64 (Saving: 00:00.08)
+
+Fra:169 Mem:171.57M (Peak 210.40M) | Time:00:00.46 | Rendering 1 / 16 samples
+Fra:169 Mem:171.57M (Peak 210.40M) | Time:00:02.12 | Rendering 16 / 16 samples
+Append frame 169
+Time: 00:02.33 (Saving: 00:00.07)
+
+Fra:170 Mem:171.57M (Peak 210.40M) | Time:00:00.42 | Rendering 1 / 16 samples
+Fra:170 Mem:171.57M (Peak 210.40M) | Time:00:02.08 | Rendering 16 / 16 samples
+Append frame 170
+Time: 00:02.29 (Saving: 00:00.08)
+
+Fra:171 Mem:171.57M (Peak 210.40M) | Time:00:00.46 | Rendering 1 / 16 samples
+Fra:171 Mem:171.57M (Peak 210.40M) | Time:00:02.11 | Rendering 16 / 16 samples
+Append frame 171
+Time: 00:02.33 (Saving: 00:00.08)
+
+Fra:172 Mem:171.57M (Peak 210.40M) | Time:00:00.42 | Rendering 1 / 16 samples
+Fra:172 Mem:171.57M (Peak 210.40M) | Time:00:02.07 | Rendering 16 / 16 samples
+Append frame 172
+Time: 00:02.30 (Saving: 00:00.08)
+
+Fra:173 Mem:171.57M (Peak 210.40M) | Time:00:00.52 | Rendering 1 / 16 samples
+Fra:173 Mem:171.57M (Peak 210.40M) | Time:00:02.18 | Rendering 16 / 16 samples
+Append frame 173
+Time: 00:02.44 (Saving: 00:00.09)
+
+Fra:174 Mem:171.57M (Peak 210.40M) | Time:00:00.46 | Rendering 1 / 16 samples
+Fra:174 Mem:171.57M (Peak 210.40M) | Time:00:02.12 | Rendering 16 / 16 samples
+Append frame 174
+Time: 00:02.35 (Saving: 00:00.08)
+
+Fra:175 Mem:171.57M (Peak 210.40M) | Time:00:00.39 | Rendering 1 / 16 samples
+Fra:175 Mem:171.57M (Peak 210.40M) | Time:00:02.04 | Rendering 16 / 16 samples
+Append frame 175
+Time: 00:02.29 (Saving: 00:00.09)
+
+Fra:176 Mem:171.57M (Peak 210.40M) | Time:00:00.39 | Rendering 1 / 16 samples
+Fra:176 Mem:171.57M (Peak 210.40M) | Time:00:02.04 | Rendering 16 / 16 samples
+Append frame 176
+Time: 00:02.27 (Saving: 00:00.09)
+
+Fra:177 Mem:171.57M (Peak 210.40M) | Time:00:00.39 | Rendering 1 / 16 samples
+Fra:177 Mem:171.57M (Peak 210.40M) | Time:00:02.05 | Rendering 16 / 16 samples
+Append frame 177
+Time: 00:02.30 (Saving: 00:00.08)
+
+Fra:178 Mem:171.57M (Peak 210.40M) | Time:00:00.41 | Rendering 1 / 16 samples
+Fra:178 Mem:171.57M (Peak 210.40M) | Time:00:02.09 | Rendering 16 / 16 samples
+Append frame 178
+Time: 00:02.36 (Saving: 00:00.09)
+
+Fra:179 Mem:171.57M (Peak 210.40M) | Time:00:00.50 | Rendering 1 / 16 samples
+Fra:179 Mem:171.57M (Peak 210.40M) | Time:00:02.16 | Rendering 16 / 16 samples
+Append frame 179
+Time: 00:02.36 (Saving: 00:00.08)
+
+Fra:180 Mem:171.57M (Peak 210.40M) | Time:00:00.47 | Rendering 1 / 16 samples
+Fra:180 Mem:171.57M (Peak 210.40M) | Time:00:02.18 | Rendering 16 / 16 samples
+Append frame 180
+Time: 00:02.42 (Saving: 00:00.08)
+
+Fra:181 Mem:171.57M (Peak 210.40M) | Time:00:00.41 | Rendering 1 / 16 samples
+Fra:181 Mem:171.57M (Peak 210.40M) | Time:00:02.06 | Rendering 16 / 16 samples
+Append frame 181
+Time: 00:02.27 (Saving: 00:00.06)
+
+Fra:182 Mem:171.57M (Peak 210.40M) | Time:00:00.35 | Rendering 1 / 16 samples
+Fra:182 Mem:171.57M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 182
+Time: 00:02.19 (Saving: 00:00.06)
+
+Fra:183 Mem:171.57M (Peak 210.40M) | Time:00:00.39 | Rendering 1 / 16 samples
+Fra:183 Mem:171.57M (Peak 210.40M) | Time:00:02.05 | Rendering 16 / 16 samples
+Append frame 183
+Time: 00:02.23 (Saving: 00:00.06)
+
+Fra:184 Mem:171.57M (Peak 210.40M) | Time:00:00.35 | Rendering 1 / 16 samples
+Fra:184 Mem:171.57M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 184
+Time: 00:02.20 (Saving: 00:00.06)
+
+Fra:185 Mem:171.57M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:185 Mem:171.57M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 185
+Time: 00:02.13 (Saving: 00:00.06)
+
+Fra:186 Mem:171.57M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:186 Mem:171.57M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 186
+Time: 00:02.17 (Saving: 00:00.07)
+
+Fra:187 Mem:171.57M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:187 Mem:171.57M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 187
+Time: 00:02.19 (Saving: 00:00.06)
+
+Fra:188 Mem:171.57M (Peak 210.40M) | Time:00:00.35 | Rendering 1 / 16 samples
+Fra:188 Mem:171.57M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 188
+Time: 00:02.19 (Saving: 00:00.06)
+
+Fra:189 Mem:171.57M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:189 Mem:171.57M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 189
+Time: 00:02.12 (Saving: 00:00.04)
+
+Fra:190 Mem:171.57M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:190 Mem:171.57M (Peak 210.40M) | Time:00:01.92 | Rendering 16 / 16 samples
+Append frame 190
+Time: 00:02.06 (Saving: 00:00.05)
+
+Fra:191 Mem:171.57M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:191 Mem:171.57M (Peak 210.40M) | Time:00:01.94 | Rendering 16 / 16 samples
+Append frame 191
+Time: 00:02.09 (Saving: 00:00.05)
+
+Fra:192 Mem:171.57M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:192 Mem:171.57M (Peak 210.40M) | Time:00:01.93 | Rendering 16 / 16 samples
+Append frame 192
+Time: 00:02.07 (Saving: 00:00.05)
+
+Fra:193 Mem:171.57M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:193 Mem:171.57M (Peak 210.40M) | Time:00:01.92 | Rendering 16 / 16 samples
+Append frame 193
+Time: 00:02.11 (Saving: 00:00.07)
+
+Fra:194 Mem:171.57M (Peak 210.40M) | Time:00:00.34 | Rendering 1 / 16 samples
+Fra:194 Mem:171.57M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 194
+Time: 00:02.16 (Saving: 00:00.05)
+
+Fra:195 Mem:171.57M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:195 Mem:171.57M (Peak 210.40M) | Time:00:01.96 | Rendering 16 / 16 samples
+Append frame 195
+Time: 00:02.12 (Saving: 00:00.06)
+
+Fra:196 Mem:171.57M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:196 Mem:171.57M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 196
+Time: 00:02.14 (Saving: 00:00.05)
+
+Fra:197 Mem:171.57M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:197 Mem:171.57M (Peak 210.40M) | Time:00:01.95 | Rendering 16 / 16 samples
+Append frame 197
+Time: 00:02.12 (Saving: 00:00.05)
+
+Fra:198 Mem:171.57M (Peak 210.40M) | Time:00:00.30 | Rendering 1 / 16 samples
+Fra:198 Mem:171.57M (Peak 210.40M) | Time:00:01.95 | Rendering 16 / 16 samples
+Append frame 198
+Time: 00:02.13 (Saving: 00:00.05)
+
+Fra:199 Mem:171.57M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:199 Mem:171.57M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 199
+Time: 00:02.17 (Saving: 00:00.06)
+
+Fra:200 Mem:171.57M (Peak 210.40M) | Time:00:00.34 | Rendering 1 / 16 samples
+Fra:200 Mem:171.57M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 200
+Time: 00:02.19 (Saving: 00:00.06)
+
+Fra:201 Mem:171.57M (Peak 210.40M) | Time:00:00.35 | Rendering 1 / 16 samples
+Fra:201 Mem:171.57M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 201
+Time: 00:02.17 (Saving: 00:00.06)
+
+Fra:202 Mem:171.57M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:202 Mem:171.57M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 202
+Time: 00:02.18 (Saving: 00:00.06)
+
+Fra:203 Mem:171.57M (Peak 210.40M) | Time:00:00.34 | Rendering 1 / 16 samples
+Fra:203 Mem:171.57M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 203
+Time: 00:02.21 (Saving: 00:00.06)
+
+Fra:204 Mem:171.57M (Peak 210.40M) | Time:00:00.36 | Rendering 1 / 16 samples
+Fra:204 Mem:171.57M (Peak 210.40M) | Time:00:02.03 | Rendering 16 / 16 samples
+Append frame 204
+Time: 00:02.21 (Saving: 00:00.06)
+
+Fra:205 Mem:171.57M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:205 Mem:171.57M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 205
+Time: 00:02.19 (Saving: 00:00.07)
+
+Fra:206 Mem:171.57M (Peak 210.40M) | Time:00:00.35 | Rendering 1 / 16 samples
+Fra:206 Mem:171.57M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 206
+Time: 00:02.20 (Saving: 00:00.06)
+
+Fra:207 Mem:171.57M (Peak 210.40M) | Time:00:00.35 | Rendering 1 / 16 samples
+Fra:207 Mem:171.57M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 207
+Time: 00:02.20 (Saving: 00:00.06)
+
+Fra:208 Mem:171.57M (Peak 210.40M) | Time:00:00.36 | Rendering 1 / 16 samples
+Fra:208 Mem:171.57M (Peak 210.40M) | Time:00:02.03 | Rendering 16 / 16 samples
+Append frame 208
+Time: 00:02.20 (Saving: 00:00.06)
+
+Fra:209 Mem:171.57M (Peak 210.40M) | Time:00:00.34 | Rendering 1 / 16 samples
+Fra:209 Mem:171.57M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 209
+Time: 00:02.19 (Saving: 00:00.07)
+
+Fra:210 Mem:171.57M (Peak 210.40M) | Time:00:00.35 | Rendering 1 / 16 samples
+Fra:210 Mem:171.57M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 210
+Time: 00:02.15 (Saving: 00:00.06)
+
+Fra:211 Mem:171.57M (Peak 210.40M) | Time:00:00.31 | Rendering 1 / 16 samples
+Fra:211 Mem:171.57M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 211
+Time: 00:02.15 (Saving: 00:00.05)
+
+Fra:212 Mem:171.57M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:212 Mem:171.57M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 212
+Time: 00:02.16 (Saving: 00:00.05)
+
+Fra:213 Mem:171.57M (Peak 210.40M) | Time:00:00.31 | Rendering 1 / 16 samples
+Fra:213 Mem:171.57M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 213
+Time: 00:02.15 (Saving: 00:00.06)
+
+Fra:214 Mem:171.57M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:214 Mem:171.57M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 214
+Time: 00:02.16 (Saving: 00:00.06)
+
+Fra:215 Mem:171.57M (Peak 210.40M) | Time:00:00.34 | Rendering 1 / 16 samples
+Fra:215 Mem:171.57M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 215
+Time: 00:02.15 (Saving: 00:00.05)
+
+Fra:216 Mem:171.57M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:216 Mem:171.57M (Peak 210.40M) | Time:00:01.92 | Rendering 16 / 16 samples
+Append frame 216
+Time: 00:02.06 (Saving: 00:00.05)
+
+Fra:217 Mem:171.57M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:217 Mem:171.57M (Peak 210.40M) | Time:00:01.94 | Rendering 16 / 16 samples
+Append frame 217
+Time: 00:02.10 (Saving: 00:00.06)
+
+Fra:218 Mem:171.57M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:218 Mem:171.57M (Peak 210.40M) | Time:00:01.95 | Rendering 16 / 16 samples
+Append frame 218
+Time: 00:02.09 (Saving: 00:00.05)
+
+Fra:219 Mem:171.57M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:219 Mem:171.57M (Peak 210.40M) | Time:00:01.94 | Rendering 16 / 16 samples
+Append frame 219
+Time: 00:02.10 (Saving: 00:00.05)
+
+Fra:220 Mem:171.57M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:220 Mem:171.57M (Peak 210.40M) | Time:00:01.96 | Rendering 16 / 16 samples
+Append frame 220
+Time: 00:02.11 (Saving: 00:00.05)
+
+Fra:221 Mem:171.57M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:221 Mem:171.57M (Peak 210.40M) | Time:00:01.95 | Rendering 16 / 16 samples
+Append frame 221
+Time: 00:02.11 (Saving: 00:00.05)
+
+Fra:222 Mem:171.57M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:222 Mem:171.57M (Peak 210.40M) | Time:00:01.94 | Rendering 16 / 16 samples
+Append frame 222
+Time: 00:02.09 (Saving: 00:00.05)
+
+Fra:223 Mem:171.57M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:223 Mem:171.57M (Peak 210.40M) | Time:00:01.95 | Rendering 16 / 16 samples
+Append frame 223
+Time: 00:02.10 (Saving: 00:00.05)
+
+Fra:224 Mem:171.57M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:224 Mem:171.57M (Peak 210.40M) | Time:00:01.95 | Rendering 16 / 16 samples
+Append frame 224
+Time: 00:02.11 (Saving: 00:00.06)
+
+Fra:225 Mem:171.57M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:225 Mem:171.57M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 225
+Time: 00:02.14 (Saving: 00:00.06)
+
+Fra:226 Mem:171.57M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:226 Mem:171.57M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 226
+Time: 00:02.13 (Saving: 00:00.05)
+
+Fra:227 Mem:171.57M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:227 Mem:171.57M (Peak 210.40M) | Time:00:01.94 | Rendering 16 / 16 samples
+Append frame 227
+Time: 00:02.09 (Saving: 00:00.05)
+
+Fra:228 Mem:171.57M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:228 Mem:171.57M (Peak 210.40M) | Time:00:01.96 | Rendering 16 / 16 samples
+Append frame 228
+Time: 00:02.10 (Saving: 00:00.05)
+
+Fra:229 Mem:171.57M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:229 Mem:171.57M (Peak 210.40M) | Time:00:01.94 | Rendering 16 / 16 samples
+Append frame 229
+Time: 00:02.09 (Saving: 00:00.05)
+
+Fra:230 Mem:171.57M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:230 Mem:171.57M (Peak 210.40M) | Time:00:01.93 | Rendering 16 / 16 samples
+Append frame 230
+Time: 00:02.07 (Saving: 00:00.05)
+
+Fra:231 Mem:171.57M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:231 Mem:171.57M (Peak 210.40M) | Time:00:01.95 | Rendering 16 / 16 samples
+Append frame 231
+Time: 00:02.09 (Saving: 00:00.05)
+
+Fra:232 Mem:171.57M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:232 Mem:171.57M (Peak 210.40M) | Time:00:01.92 | Rendering 16 / 16 samples
+Append frame 232
+Time: 00:02.07 (Saving: 00:00.05)
+
+Fra:233 Mem:171.57M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:233 Mem:171.57M (Peak 210.40M) | Time:00:01.95 | Rendering 16 / 16 samples
+Append frame 233
+Time: 00:02.10 (Saving: 00:00.04)
+
+Fra:234 Mem:171.57M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:234 Mem:171.57M (Peak 210.40M) | Time:00:01.94 | Rendering 16 / 16 samples
+Append frame 234
+Time: 00:02.10 (Saving: 00:00.05)
+
+Fra:235 Mem:171.57M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:235 Mem:171.57M (Peak 210.40M) | Time:00:01.96 | Rendering 16 / 16 samples
+Append frame 235
+Time: 00:02.13 (Saving: 00:00.05)
+
+Fra:236 Mem:171.57M (Peak 210.40M) | Time:00:00.31 | Rendering 1 / 16 samples
+Fra:236 Mem:171.57M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 236
+Time: 00:02.14 (Saving: 00:00.04)
+
+Fra:237 Mem:171.57M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:237 Mem:171.57M (Peak 210.40M) | Time:00:01.92 | Rendering 16 / 16 samples
+Append frame 237
+Time: 00:02.07 (Saving: 00:00.05)
+
+Fra:238 Mem:171.57M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:238 Mem:171.57M (Peak 210.40M) | Time:00:01.92 | Rendering 16 / 16 samples
+Append frame 238
+Time: 00:02.07 (Saving: 00:00.05)
+
+Fra:239 Mem:171.57M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:239 Mem:171.57M (Peak 210.40M) | Time:00:01.94 | Rendering 16 / 16 samples
+Append frame 239
+Time: 00:02.09 (Saving: 00:00.05)
+
+Fra:240 Mem:171.57M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:240 Mem:171.57M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 240
+Time: 00:02.15 (Saving: 00:00.06)
+
+Fra:241 Mem:171.57M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:241 Mem:171.57M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 241
+Time: 00:02.14 (Saving: 00:00.04)
+
+Fra:242 Mem:171.57M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:242 Mem:171.57M (Peak 210.40M) | Time:00:01.96 | Rendering 16 / 16 samples
+Append frame 242
+Time: 00:02.11 (Saving: 00:00.05)
+
+Fra:243 Mem:171.57M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:243 Mem:171.57M (Peak 210.40M) | Time:00:01.93 | Rendering 16 / 16 samples
+Append frame 243
+Time: 00:02.09 (Saving: 00:00.05)
+
+Fra:244 Mem:171.57M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:244 Mem:171.57M (Peak 210.40M) | Time:00:01.95 | Rendering 16 / 16 samples
+Append frame 244
+Time: 00:02.10 (Saving: 00:00.05)
+
+Fra:245 Mem:171.57M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:245 Mem:171.57M (Peak 210.40M) | Time:00:01.96 | Rendering 16 / 16 samples
+Append frame 245
+Time: 00:02.11 (Saving: 00:00.05)
+
+Fra:246 Mem:171.57M (Peak 210.40M) | Time:00:00.31 | Rendering 1 / 16 samples
+Fra:246 Mem:171.57M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 246
+Time: 00:02.14 (Saving: 00:00.05)
+
+Fra:247 Mem:171.57M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:247 Mem:171.57M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 247
+Time: 00:02.16 (Saving: 00:00.07)
+
+Fra:248 Mem:171.57M (Peak 210.40M) | Time:00:00.36 | Rendering 1 / 16 samples
+Fra:248 Mem:171.57M (Peak 210.40M) | Time:00:02.04 | Rendering 16 / 16 samples
+Append frame 248
+Time: 00:02.23 (Saving: 00:00.07)
+
+Fra:249 Mem:171.57M (Peak 210.40M) | Time:00:00.35 | Rendering 1 / 16 samples
+Fra:249 Mem:171.57M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 249
+Time: 00:02.18 (Saving: 00:00.06)
+
+Fra:250 Mem:171.57M (Peak 210.40M) | Time:00:00.34 | Rendering 1 / 16 samples
+Fra:250 Mem:171.57M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 250
+Time: 00:02.16 (Saving: 00:00.06)
+
+Fra:251 Mem:171.57M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:251 Mem:171.57M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 251
+Time: 00:02.16 (Saving: 00:00.06)
+
+Fra:252 Mem:171.57M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:252 Mem:171.57M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 252
+Time: 00:02.20 (Saving: 00:00.07)
+
+Fra:253 Mem:171.57M (Peak 210.40M) | Time:00:00.37 | Rendering 1 / 16 samples
+Fra:253 Mem:171.57M (Peak 210.40M) | Time:00:02.03 | Rendering 16 / 16 samples
+Append frame 253
+Time: 00:02.21 (Saving: 00:00.06)
+
+Fra:254 Mem:171.57M (Peak 210.40M) | Time:00:00.35 | Rendering 1 / 16 samples
+Fra:254 Mem:171.57M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 254
+Time: 00:02.18 (Saving: 00:00.06)
+
+Fra:255 Mem:171.57M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:255 Mem:171.57M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 255
+Time: 00:02.17 (Saving: 00:00.05)
+
+Fra:256 Mem:171.57M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:256 Mem:171.57M (Peak 210.40M) | Time:00:02.03 | Rendering 16 / 16 samples
+Append frame 256
+Time: 00:02.20 (Saving: 00:00.05)
+
+Fra:257 Mem:171.57M (Peak 210.40M) | Time:00:00.34 | Rendering 1 / 16 samples
+Fra:257 Mem:171.57M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 257
+Time: 00:02.17 (Saving: 00:00.06)
+
+Fra:258 Mem:171.57M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:258 Mem:171.57M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 258
+Time: 00:02.17 (Saving: 00:00.06)
+
+Fra:259 Mem:171.57M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:259 Mem:171.57M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 259
+Time: 00:02.16 (Saving: 00:00.05)
+
+Fra:260 Mem:171.57M (Peak 210.40M) | Time:00:00.31 | Rendering 1 / 16 samples
+Fra:260 Mem:171.57M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 260
+Time: 00:02.15 (Saving: 00:00.05)
+
+Fra:261 Mem:171.57M (Peak 210.40M) | Time:00:00.31 | Rendering 1 / 16 samples
+Fra:261 Mem:171.57M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 261
+Time: 00:02.17 (Saving: 00:00.06)
+
+Fra:262 Mem:171.57M (Peak 210.40M) | Time:00:00.35 | Rendering 1 / 16 samples
+Fra:262 Mem:171.57M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 262
+Time: 00:02.19 (Saving: 00:00.05)
+
+Fra:263 Mem:171.57M (Peak 210.40M) | Time:00:00.31 | Rendering 1 / 16 samples
+Fra:263 Mem:171.57M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 263
+Time: 00:02.16 (Saving: 00:00.06)
+
+Fra:264 Mem:171.57M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:264 Mem:171.57M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 264
+Time: 00:02.19 (Saving: 00:00.06)
+
+Fra:265 Mem:171.57M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:265 Mem:171.57M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 265
+Time: 00:02.19 (Saving: 00:00.06)
+
+Fra:266 Mem:171.57M (Peak 210.40M) | Time:00:00.36 | Rendering 1 / 16 samples
+Fra:266 Mem:171.57M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 266
+Time: 00:02.20 (Saving: 00:00.07)
+
+Fra:267 Mem:171.57M (Peak 210.40M) | Time:00:00.35 | Rendering 1 / 16 samples
+Fra:267 Mem:171.57M (Peak 210.40M) | Time:00:02.04 | Rendering 16 / 16 samples
+Append frame 267
+Time: 00:02.24 (Saving: 00:00.07)
+
+Fra:268 Mem:171.57M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:268 Mem:171.57M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 268
+Time: 00:02.19 (Saving: 00:00.07)
+
+Fra:269 Mem:171.57M (Peak 210.40M) | Time:00:00.40 | Rendering 1 / 16 samples
+Fra:269 Mem:171.57M (Peak 210.40M) | Time:00:02.10 | Rendering 16 / 16 samples
+Append frame 269
+Time: 00:02.28 (Saving: 00:00.06)
+
+Fra:270 Mem:171.57M (Peak 210.40M) | Time:00:00.36 | Rendering 1 / 16 samples
+Fra:270 Mem:171.57M (Peak 210.40M) | Time:00:02.03 | Rendering 16 / 16 samples
+Append frame 270
+Time: 00:02.19 (Saving: 00:00.05)
+
+Fra:271 Mem:171.57M (Peak 210.40M) | Time:00:00.31 | Rendering 1 / 16 samples
+Fra:271 Mem:171.57M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 271
+Time: 00:02.13 (Saving: 00:00.05)
+
+Fra:272 Mem:171.57M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:272 Mem:171.57M (Peak 210.40M) | Time:00:01.93 | Rendering 16 / 16 samples
+Append frame 272
+Time: 00:02.07 (Saving: 00:00.05)
+
+Fra:273 Mem:171.57M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:273 Mem:171.57M (Peak 210.40M) | Time:00:01.94 | Rendering 16 / 16 samples
+Append frame 273
+Time: 00:02.09 (Saving: 00:00.05)
+
+Fra:274 Mem:171.57M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:274 Mem:171.57M (Peak 210.40M) | Time:00:01.94 | Rendering 16 / 16 samples
+Append frame 274
+Time: 00:02.19 (Saving: 00:00.08)
+
+Fra:275 Mem:171.57M (Peak 210.40M) | Time:00:00.37 | Rendering 1 / 16 samples
+Fra:275 Mem:171.57M (Peak 210.40M) | Time:00:02.10 | Rendering 16 / 16 samples
+Append frame 275
+Time: 00:02.33 (Saving: 00:00.09)
+
+Fra:276 Mem:171.57M (Peak 210.40M) | Time:00:00.45 | Rendering 1 / 16 samples
+Fra:276 Mem:171.57M (Peak 210.40M) | Time:00:02.16 | Rendering 16 / 16 samples
+Append frame 276
+Time: 00:02.72 (Saving: 00:00.34)
+
+Fra:277 Mem:171.57M (Peak 210.40M) | Time:00:01.07 | Rendering 1 / 16 samples
+Fra:277 Mem:171.57M (Peak 210.40M) | Time:00:02.75 | Rendering 16 / 16 samples
+Append frame 277
+Time: 00:03.06 (Saving: 00:00.12)
+
+Fra:278 Mem:171.57M (Peak 210.40M) | Time:00:00.54 | Rendering 1 / 16 samples
+Fra:278 Mem:171.57M (Peak 210.40M) | Time:00:02.22 | Rendering 16 / 16 samples
+Append frame 278
+Time: 00:02.46 (Saving: 00:00.08)
+
+Fra:279 Mem:171.57M (Peak 210.40M) | Time:00:00.48 | Rendering 1 / 16 samples
+Fra:279 Mem:171.57M (Peak 210.40M) | Time:00:02.14 | Rendering 16 / 16 samples
+Append frame 279
+Time: 00:02.39 (Saving: 00:00.09)
+
+Fra:280 Mem:171.57M (Peak 210.40M) | Time:00:00.52 | Rendering 1 / 16 samples
+Fra:280 Mem:171.57M (Peak 210.40M) | Time:00:02.20 | Rendering 16 / 16 samples
+Append frame 280
+Time: 00:02.46 (Saving: 00:00.08)
+
+Fra:281 Mem:171.57M (Peak 210.40M) | Time:00:00.56 | Rendering 1 / 16 samples
+Fra:281 Mem:171.57M (Peak 210.40M) | Time:00:02.23 | Rendering 16 / 16 samples
+Append frame 281
+Time: 00:02.42 (Saving: 00:00.06)
+
+Fra:282 Mem:171.57M (Peak 210.40M) | Time:00:00.38 | Rendering 1 / 16 samples
+Fra:282 Mem:171.57M (Peak 210.40M) | Time:00:02.03 | Rendering 16 / 16 samples
+Append frame 282
+Time: 00:02.21 (Saving: 00:00.06)
+
+Fra:283 Mem:171.57M (Peak 210.40M) | Time:00:00.35 | Rendering 1 / 16 samples
+Fra:283 Mem:171.57M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 283
+Time: 00:02.20 (Saving: 00:00.07)
+
+Fra:284 Mem:171.57M (Peak 210.40M) | Time:00:00.40 | Rendering 1 / 16 samples
+Fra:284 Mem:171.57M (Peak 210.40M) | Time:00:02.10 | Rendering 16 / 16 samples
+Append frame 284
+Time: 00:02.31 (Saving: 00:00.07)
+
+Fra:285 Mem:171.57M (Peak 210.40M) | Time:00:00.37 | Rendering 1 / 16 samples
+Fra:285 Mem:171.57M (Peak 210.40M) | Time:00:02.03 | Rendering 16 / 16 samples
+Append frame 285
+Time: 00:02.24 (Saving: 00:00.07)
+
+Fra:286 Mem:171.57M (Peak 210.40M) | Time:00:00.43 | Rendering 1 / 16 samples
+Fra:286 Mem:171.57M (Peak 210.40M) | Time:00:02.09 | Rendering 16 / 16 samples
+Append frame 286
+Time: 00:02.30 (Saving: 00:00.07)
+
+Fra:287 Mem:171.57M (Peak 210.40M) | Time:00:00.37 | Rendering 1 / 16 samples
+Fra:287 Mem:171.57M (Peak 210.40M) | Time:00:02.03 | Rendering 16 / 16 samples
+Append frame 287
+Time: 00:02.23 (Saving: 00:00.07)
+
+Fra:288 Mem:171.57M (Peak 210.40M) | Time:00:00.38 | Rendering 1 / 16 samples
+Fra:288 Mem:171.57M (Peak 210.40M) | Time:00:02.07 | Rendering 16 / 16 samples
+Append frame 288
+Time: 00:02.41 (Saving: 00:00.09)
+
+Fra:289 Mem:171.57M (Peak 210.40M) | Time:00:00.41 | Rendering 1 / 16 samples
+Fra:289 Mem:171.57M (Peak 210.40M) | Time:00:02.07 | Rendering 16 / 16 samples
+Append frame 289
+Time: 00:02.26 (Saving: 00:00.07)
+
+Fra:290 Mem:171.57M (Peak 210.40M) | Time:00:00.34 | Rendering 1 / 16 samples
+Fra:290 Mem:171.57M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 290
+Time: 00:02.16 (Saving: 00:00.06)
+
+Fra:291 Mem:171.57M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:291 Mem:171.57M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 291
+Time: 00:02.14 (Saving: 00:00.05)
+
+Fra:292 Mem:171.57M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:292 Mem:171.57M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 292
+Time: 00:02.16 (Saving: 00:00.06)
+
+Fra:293 Mem:171.57M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:293 Mem:171.57M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 293
+Time: 00:02.17 (Saving: 00:00.06)
+
+Fra:294 Mem:171.57M (Peak 210.40M) | Time:00:00.31 | Rendering 1 / 16 samples
+Fra:294 Mem:171.57M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 294
+Time: 00:02.15 (Saving: 00:00.06)
+
+Fra:295 Mem:171.57M (Peak 210.40M) | Time:00:00.34 | Rendering 1 / 16 samples
+Fra:295 Mem:171.57M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 295
+Time: 00:02.16 (Saving: 00:00.06)
+
+Fra:296 Mem:171.57M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:296 Mem:171.57M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 296
+Time: 00:02.18 (Saving: 00:00.06)
+
+Fra:297 Mem:171.57M (Peak 210.40M) | Time:00:00.35 | Rendering 1 / 16 samples
+Fra:297 Mem:171.57M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 297
+Time: 00:02.20 (Saving: 00:00.06)
+
+Fra:298 Mem:171.57M (Peak 210.40M) | Time:00:00.34 | Rendering 1 / 16 samples
+Fra:298 Mem:171.57M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 298
+Time: 00:02.20 (Saving: 00:00.06)
+
+Fra:299 Mem:171.57M (Peak 210.40M) | Time:00:00.35 | Rendering 1 / 16 samples
+Fra:299 Mem:171.57M (Peak 210.40M) | Time:00:02.03 | Rendering 16 / 16 samples
+Append frame 299
+Time: 00:02.23 (Saving: 00:00.07)
+
+Fra:300 Mem:171.57M (Peak 210.40M) | Time:00:00.37 | Rendering 1 / 16 samples
+Fra:300 Mem:171.57M (Peak 210.40M) | Time:00:02.04 | Rendering 16 / 16 samples
+Append frame 300
+Time: 00:02.24 (Saving: 00:00.07)
+
+Fra:301 Mem:171.57M (Peak 210.40M) | Time:00:00.40 | Rendering 1 / 16 samples
+Fra:301 Mem:171.57M (Peak 210.40M) | Time:00:02.08 | Rendering 16 / 16 samples
+Append frame 301
+Time: 00:02.26 (Saving: 00:00.07)
+
+Fra:302 Mem:171.57M (Peak 210.40M) | Time:00:00.40 | Rendering 1 / 16 samples
+Fra:302 Mem:171.57M (Peak 210.40M) | Time:00:02.09 | Rendering 16 / 16 samples
+Append frame 302
+Time: 00:02.33 (Saving: 00:00.09)
+
+Fra:303 Mem:171.57M (Peak 210.40M) | Time:00:00.48 | Rendering 1 / 16 samples
+Fra:303 Mem:171.57M (Peak 210.40M) | Time:00:02.18 | Rendering 16 / 16 samples
+Append frame 303
+Time: 00:02.43 (Saving: 00:00.09)
+
+Fra:304 Mem:171.58M (Peak 210.40M) | Time:00:00.58 | Rendering 1 / 16 samples
+Fra:304 Mem:171.58M (Peak 210.40M) | Time:00:02.26 | Rendering 16 / 16 samples
+Append frame 304
+Time: 00:02.50 (Saving: 00:00.09)
+
+Fra:305 Mem:171.58M (Peak 210.40M) | Time:00:00.51 | Rendering 1 / 16 samples
+Fra:305 Mem:171.58M (Peak 210.40M) | Time:00:02.20 | Rendering 16 / 16 samples
+Append frame 305
+Time: 00:02.43 (Saving: 00:00.07)
+
+Fra:306 Mem:171.58M (Peak 210.40M) | Time:00:00.44 | Rendering 1 / 16 samples
+Fra:306 Mem:171.58M (Peak 210.40M) | Time:00:02.12 | Rendering 16 / 16 samples
+Append frame 306
+Time: 00:02.31 (Saving: 00:00.07)
+
+Fra:307 Mem:171.58M (Peak 210.40M) | Time:00:00.37 | Rendering 1 / 16 samples
+Fra:307 Mem:171.58M (Peak 210.40M) | Time:00:02.03 | Rendering 16 / 16 samples
+Append frame 307
+Time: 00:02.22 (Saving: 00:00.06)
+
+Fra:308 Mem:171.58M (Peak 210.40M) | Time:00:00.34 | Rendering 1 / 16 samples
+Fra:308 Mem:171.58M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 308
+Time: 00:02.23 (Saving: 00:00.07)
+
+Fra:309 Mem:171.58M (Peak 210.40M) | Time:00:00.43 | Rendering 1 / 16 samples
+Fra:309 Mem:171.58M (Peak 210.40M) | Time:00:02.12 | Rendering 16 / 16 samples
+Append frame 309
+Time: 00:02.38 (Saving: 00:00.09)
+
+Fra:310 Mem:171.58M (Peak 210.40M) | Time:00:00.48 | Rendering 1 / 16 samples
+Fra:310 Mem:171.58M (Peak 210.40M) | Time:00:02.14 | Rendering 16 / 16 samples
+Append frame 310
+Time: 00:02.37 (Saving: 00:00.07)
+
+Fra:311 Mem:171.58M (Peak 210.40M) | Time:00:00.44 | Rendering 1 / 16 samples
+Fra:311 Mem:171.58M (Peak 210.40M) | Time:00:02.14 | Rendering 16 / 16 samples
+Append frame 311
+Time: 00:02.44 (Saving: 00:00.11)
+
+Fra:312 Mem:171.58M (Peak 210.40M) | Time:00:00.71 | Rendering 1 / 16 samples
+Fra:312 Mem:171.58M (Peak 210.40M) | Time:00:02.39 | Rendering 16 / 16 samples
+Append frame 312
+Time: 00:02.68 (Saving: 00:00.10)
+
+Fra:313 Mem:171.58M (Peak 210.40M) | Time:00:00.55 | Rendering 1 / 16 samples
+Fra:313 Mem:171.58M (Peak 210.40M) | Time:00:02.21 | Rendering 16 / 16 samples
+Append frame 313
+Time: 00:02.55 (Saving: 00:00.12)
+
+Fra:314 Mem:171.58M (Peak 210.40M) | Time:00:00.73 | Rendering 1 / 16 samples
+Fra:314 Mem:171.58M (Peak 210.40M) | Time:00:02.43 | Rendering 16 / 16 samples
+Append frame 314
+Time: 00:02.71 (Saving: 00:00.10)
+
+Fra:315 Mem:171.58M (Peak 210.40M) | Time:00:00.57 | Rendering 1 / 16 samples
+Fra:315 Mem:171.58M (Peak 210.40M) | Time:00:02.27 | Rendering 16 / 16 samples
+Append frame 315
+Time: 00:02.52 (Saving: 00:00.09)
+
+Fra:316 Mem:171.58M (Peak 210.40M) | Time:00:00.56 | Rendering 1 / 16 samples
+Fra:316 Mem:171.58M (Peak 210.40M) | Time:00:02.24 | Rendering 16 / 16 samples
+Append frame 316
+Time: 00:02.49 (Saving: 00:00.08)
+
+Fra:317 Mem:171.58M (Peak 210.40M) | Time:00:00.51 | Rendering 1 / 16 samples
+Fra:317 Mem:171.58M (Peak 210.40M) | Time:00:02.18 | Rendering 16 / 16 samples
+Append frame 317
+Time: 00:02.44 (Saving: 00:00.09)
+
+Fra:318 Mem:171.58M (Peak 210.40M) | Time:00:00.49 | Rendering 1 / 16 samples
+Fra:318 Mem:171.58M (Peak 210.40M) | Time:00:02.16 | Rendering 16 / 16 samples
+Append frame 318
+Time: 00:02.39 (Saving: 00:00.08)
+
+Fra:319 Mem:171.58M (Peak 210.40M) | Time:00:00.44 | Rendering 1 / 16 samples
+Fra:319 Mem:171.58M (Peak 210.40M) | Time:00:02.13 | Rendering 16 / 16 samples
+Append frame 319
+Time: 00:02.35 (Saving: 00:00.07)
+
+Fra:320 Mem:171.58M (Peak 210.40M) | Time:00:00.45 | Rendering 1 / 16 samples
+Fra:320 Mem:171.58M (Peak 210.40M) | Time:00:02.15 | Rendering 16 / 16 samples
+Append frame 320
+Time: 00:02.40 (Saving: 00:00.09)
+
+Fra:321 Mem:171.58M (Peak 210.40M) | Time:00:00.57 | Rendering 1 / 16 samples
+Fra:321 Mem:171.58M (Peak 210.40M) | Time:00:02.24 | Rendering 16 / 16 samples
+Append frame 321
+Time: 00:02.52 (Saving: 00:00.10)
+
+Fra:322 Mem:171.58M (Peak 210.40M) | Time:00:00.56 | Rendering 1 / 16 samples
+Fra:322 Mem:171.58M (Peak 210.40M) | Time:00:02.23 | Rendering 16 / 16 samples
+Append frame 322
+Time: 00:02.45 (Saving: 00:00.07)
+
+Fra:323 Mem:171.58M (Peak 210.40M) | Time:00:00.45 | Rendering 1 / 16 samples
+Fra:323 Mem:171.58M (Peak 210.40M) | Time:00:02.11 | Rendering 16 / 16 samples
+Append frame 323
+Time: 00:02.34 (Saving: 00:00.07)
+
+Fra:324 Mem:171.58M (Peak 210.40M) | Time:00:00.44 | Rendering 1 / 16 samples
+Fra:324 Mem:171.58M (Peak 210.40M) | Time:00:02.13 | Rendering 16 / 16 samples
+Append frame 324
+Time: 00:02.35 (Saving: 00:00.07)
+
+Fra:325 Mem:171.58M (Peak 210.40M) | Time:00:00.44 | Rendering 1 / 16 samples
+Fra:325 Mem:171.58M (Peak 210.40M) | Time:00:02.14 | Rendering 16 / 16 samples
+Append frame 325
+Time: 00:02.39 (Saving: 00:00.09)
+
+Fra:326 Mem:171.58M (Peak 210.40M) | Time:00:00.50 | Rendering 1 / 16 samples
+Fra:326 Mem:171.58M (Peak 210.40M) | Time:00:02.20 | Rendering 16 / 16 samples
+Append frame 326
+Time: 00:02.44 (Saving: 00:00.08)
+
+Fra:327 Mem:171.58M (Peak 210.40M) | Time:00:00.47 | Rendering 1 / 16 samples
+Fra:327 Mem:171.58M (Peak 210.40M) | Time:00:02.16 | Rendering 16 / 16 samples
+Append frame 327
+Time: 00:02.38 (Saving: 00:00.07)
+
+Fra:328 Mem:171.58M (Peak 210.40M) | Time:00:00.40 | Rendering 1 / 16 samples
+Fra:328 Mem:171.58M (Peak 210.40M) | Time:00:02.06 | Rendering 16 / 16 samples
+Append frame 328
+Time: 00:02.26 (Saving: 00:00.07)
+
+Fra:329 Mem:171.58M (Peak 210.40M) | Time:00:00.40 | Rendering 1 / 16 samples
+Fra:329 Mem:171.58M (Peak 210.40M) | Time:00:02.07 | Rendering 16 / 16 samples
+Append frame 329
+Time: 00:02.26 (Saving: 00:00.07)
+
+Fra:330 Mem:171.58M (Peak 210.40M) | Time:00:00.39 | Rendering 1 / 16 samples
+Fra:330 Mem:171.58M (Peak 210.40M) | Time:00:02.08 | Rendering 16 / 16 samples
+Append frame 330
+Time: 00:02.27 (Saving: 00:00.07)
+
+Fra:331 Mem:171.58M (Peak 210.40M) | Time:00:00.38 | Rendering 1 / 16 samples
+Fra:331 Mem:171.58M (Peak 210.40M) | Time:00:02.04 | Rendering 16 / 16 samples
+Append frame 331
+Time: 00:02.21 (Saving: 00:00.06)
+
+Fra:332 Mem:171.58M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:332 Mem:171.58M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 332
+Time: 00:02.19 (Saving: 00:00.06)
+
+Fra:333 Mem:171.58M (Peak 210.40M) | Time:00:00.38 | Rendering 1 / 16 samples
+Fra:333 Mem:171.58M (Peak 210.40M) | Time:00:02.05 | Rendering 16 / 16 samples
+Append frame 333
+Time: 00:02.23 (Saving: 00:00.06)
+
+Fra:334 Mem:171.58M (Peak 210.40M) | Time:00:00.36 | Rendering 1 / 16 samples
+Fra:334 Mem:171.58M (Peak 210.40M) | Time:00:02.06 | Rendering 16 / 16 samples
+Append frame 334
+Time: 00:02.26 (Saving: 00:00.08)
+
+Fra:335 Mem:171.58M (Peak 210.40M) | Time:00:00.40 | Rendering 1 / 16 samples
+Fra:335 Mem:171.58M (Peak 210.40M) | Time:00:02.07 | Rendering 16 / 16 samples
+Append frame 335
+Time: 00:02.23 (Saving: 00:00.05)
+
+Fra:336 Mem:171.58M (Peak 210.40M) | Time:00:00.31 | Rendering 1 / 16 samples
+Fra:336 Mem:171.58M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 336
+Time: 00:02.14 (Saving: 00:00.05)
+
+Fra:337 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:337 Mem:171.58M (Peak 210.40M) | Time:00:01.95 | Rendering 16 / 16 samples
+Append frame 337
+Time: 00:02.11 (Saving: 00:00.05)
+
+Fra:338 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:338 Mem:171.58M (Peak 210.40M) | Time:00:01.94 | Rendering 16 / 16 samples
+Append frame 338
+Time: 00:02.09 (Saving: 00:00.05)
+
+Fra:339 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:339 Mem:171.58M (Peak 210.40M) | Time:00:01.94 | Rendering 16 / 16 samples
+Append frame 339
+Time: 00:02.08 (Saving: 00:00.05)
+
+Fra:340 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:340 Mem:171.58M (Peak 210.40M) | Time:00:01.96 | Rendering 16 / 16 samples
+Append frame 340
+Time: 00:02.12 (Saving: 00:00.05)
+
+Fra:341 Mem:171.58M (Peak 210.40M) | Time:00:00.31 | Rendering 1 / 16 samples
+Fra:341 Mem:171.58M (Peak 210.40M) | Time:00:01.96 | Rendering 16 / 16 samples
+Append frame 341
+Time: 00:02.13 (Saving: 00:00.06)
+
+Fra:342 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:342 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 342
+Time: 00:02.18 (Saving: 00:00.06)
+
+Fra:343 Mem:171.58M (Peak 210.40M) | Time:00:00.30 | Rendering 1 / 16 samples
+Fra:343 Mem:171.58M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 343
+Time: 00:02.17 (Saving: 00:00.05)
+
+Fra:344 Mem:171.58M (Peak 210.40M) | Time:00:00.30 | Rendering 1 / 16 samples
+Fra:344 Mem:171.58M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 344
+Time: 00:02.12 (Saving: 00:00.05)
+
+Fra:345 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:345 Mem:171.58M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 345
+Time: 00:02.19 (Saving: 00:00.07)
+
+Fra:346 Mem:171.58M (Peak 210.40M) | Time:00:00.38 | Rendering 1 / 16 samples
+Fra:346 Mem:171.58M (Peak 210.40M) | Time:00:02.08 | Rendering 16 / 16 samples
+Append frame 346
+Time: 00:02.28 (Saving: 00:00.07)
+
+Fra:347 Mem:171.58M (Peak 210.40M) | Time:00:00.37 | Rendering 1 / 16 samples
+Fra:347 Mem:171.58M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 347
+Time: 00:02.19 (Saving: 00:00.06)
+
+Fra:348 Mem:171.58M (Peak 210.40M) | Time:00:00.34 | Rendering 1 / 16 samples
+Fra:348 Mem:171.58M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 348
+Time: 00:02.18 (Saving: 00:00.06)
+
+Fra:349 Mem:171.58M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:349 Mem:171.58M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 349
+Time: 00:02.16 (Saving: 00:00.05)
+
+Fra:350 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:350 Mem:171.58M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 350
+Time: 00:02.18 (Saving: 00:00.07)
+
+Fra:351 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:351 Mem:171.58M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 351
+Time: 00:02.19 (Saving: 00:00.06)
+
+Fra:352 Mem:171.58M (Peak 210.40M) | Time:00:00.31 | Rendering 1 / 16 samples
+Fra:352 Mem:171.58M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 352
+Time: 00:02.16 (Saving: 00:00.06)
+
+Fra:353 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:353 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 353
+Time: 00:02.16 (Saving: 00:00.05)
+
+Fra:354 Mem:171.58M (Peak 210.40M) | Time:00:00.31 | Rendering 1 / 16 samples
+Fra:354 Mem:171.58M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 354
+Time: 00:02.20 (Saving: 00:00.07)
+
+Fra:355 Mem:171.58M (Peak 210.40M) | Time:00:00.44 | Rendering 1 / 16 samples
+Fra:355 Mem:171.58M (Peak 210.40M) | Time:00:02.13 | Rendering 16 / 16 samples
+Append frame 355
+Time: 00:02.31 (Saving: 00:00.06)
+
+Fra:356 Mem:171.58M (Peak 210.40M) | Time:00:00.34 | Rendering 1 / 16 samples
+Fra:356 Mem:171.58M (Peak 210.40M) | Time:00:02.03 | Rendering 16 / 16 samples
+Append frame 356
+Time: 00:02.21 (Saving: 00:00.06)
+
+Fra:357 Mem:171.58M (Peak 210.40M) | Time:00:00.35 | Rendering 1 / 16 samples
+Fra:357 Mem:171.58M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 357
+Time: 00:02.21 (Saving: 00:00.06)
+
+Fra:358 Mem:171.58M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:358 Mem:171.58M (Peak 210.40M) | Time:00:02.03 | Rendering 16 / 16 samples
+Append frame 358
+Time: 00:02.20 (Saving: 00:00.06)
+
+Fra:359 Mem:171.58M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:359 Mem:171.58M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 359
+Time: 00:02.20 (Saving: 00:00.06)
+
+Fra:360 Mem:171.58M (Peak 210.40M) | Time:00:00.34 | Rendering 1 / 16 samples
+Fra:360 Mem:171.58M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 360
+Time: 00:02.20 (Saving: 00:00.06)
+
+Fra:361 Mem:171.58M (Peak 210.40M) | Time:00:00.34 | Rendering 1 / 16 samples
+Fra:361 Mem:171.58M (Peak 210.40M) | Time:00:02.03 | Rendering 16 / 16 samples
+Append frame 361
+Time: 00:02.19 (Saving: 00:00.06)
+
+Fra:362 Mem:171.58M (Peak 210.40M) | Time:00:00.31 | Rendering 1 / 16 samples
+Fra:362 Mem:171.58M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 362
+Time: 00:02.17 (Saving: 00:00.05)
+
+Fra:363 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:363 Mem:171.58M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 363
+Time: 00:02.12 (Saving: 00:00.05)
+
+Fra:364 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:364 Mem:171.58M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 364
+Time: 00:02.13 (Saving: 00:00.05)
+
+Fra:365 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:365 Mem:171.58M (Peak 210.40M) | Time:00:01.93 | Rendering 16 / 16 samples
+Append frame 365
+Time: 00:02.07 (Saving: 00:00.05)
+
+Fra:366 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:366 Mem:171.58M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 366
+Time: 00:02.12 (Saving: 00:00.05)
+
+Fra:367 Mem:171.58M (Peak 210.40M) | Time:00:00.30 | Rendering 1 / 16 samples
+Fra:367 Mem:171.58M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 367
+Time: 00:02.15 (Saving: 00:00.05)
+
+Fra:368 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:368 Mem:171.58M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 368
+Time: 00:02.14 (Saving: 00:00.05)
+
+Fra:369 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:369 Mem:171.58M (Peak 210.40M) | Time:00:01.95 | Rendering 16 / 16 samples
+Append frame 369
+Time: 00:02.11 (Saving: 00:00.05)
+
+Fra:370 Mem:171.58M (Peak 210.40M) | Time:00:00.30 | Rendering 1 / 16 samples
+Fra:370 Mem:171.58M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 370
+Time: 00:02.16 (Saving: 00:00.06)
+
+Fra:371 Mem:171.58M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:371 Mem:171.58M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 371
+Time: 00:02.17 (Saving: 00:00.05)
+
+Fra:372 Mem:171.58M (Peak 210.40M) | Time:00:00.30 | Rendering 1 / 16 samples
+Fra:372 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 372
+Time: 00:02.15 (Saving: 00:00.05)
+
+Fra:373 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:373 Mem:171.58M (Peak 210.40M) | Time:00:01.94 | Rendering 16 / 16 samples
+Append frame 373
+Time: 00:02.09 (Saving: 00:00.05)
+
+Fra:374 Mem:171.58M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:374 Mem:171.58M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 374
+Time: 00:02.12 (Saving: 00:00.05)
+
+Fra:375 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:375 Mem:171.58M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 375
+Time: 00:02.13 (Saving: 00:00.05)
+
+Fra:376 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:376 Mem:171.58M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 376
+Time: 00:02.12 (Saving: 00:00.05)
+
+Fra:377 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:377 Mem:171.58M (Peak 210.40M) | Time:00:01.93 | Rendering 16 / 16 samples
+Append frame 377
+Time: 00:02.07 (Saving: 00:00.05)
+
+Fra:378 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:378 Mem:171.58M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 378
+Time: 00:02.13 (Saving: 00:00.05)
+
+Fra:379 Mem:171.58M (Peak 210.40M) | Time:00:00.30 | Rendering 1 / 16 samples
+Fra:379 Mem:171.58M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 379
+Time: 00:02.15 (Saving: 00:00.05)
+
+Fra:380 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:380 Mem:171.58M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 380
+Time: 00:02.14 (Saving: 00:00.06)
+
+Fra:381 Mem:171.58M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:381 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 381
+Time: 00:02.15 (Saving: 00:00.05)
+
+Fra:382 Mem:171.58M (Peak 210.40M) | Time:00:00.30 | Rendering 1 / 16 samples
+Fra:382 Mem:171.58M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 382
+Time: 00:02.15 (Saving: 00:00.05)
+
+Fra:383 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:383 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 383
+Time: 00:02.16 (Saving: 00:00.05)
+
+Fra:384 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:384 Mem:171.58M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 384
+Time: 00:02.15 (Saving: 00:00.05)
+
+Fra:385 Mem:171.58M (Peak 210.40M) | Time:00:00.30 | Rendering 1 / 16 samples
+Fra:385 Mem:171.58M (Peak 210.40M) | Time:00:01.96 | Rendering 16 / 16 samples
+Append frame 385
+Time: 00:02.11 (Saving: 00:00.05)
+
+Fra:386 Mem:171.58M (Peak 210.40M) | Time:00:00.30 | Rendering 1 / 16 samples
+Fra:386 Mem:171.58M (Peak 210.40M) | Time:00:01.96 | Rendering 16 / 16 samples
+Append frame 386
+Time: 00:02.11 (Saving: 00:00.05)
+
+Fra:387 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:387 Mem:171.58M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 387
+Time: 00:02.14 (Saving: 00:00.05)
+
+Fra:388 Mem:171.58M (Peak 210.40M) | Time:00:00.31 | Rendering 1 / 16 samples
+Fra:388 Mem:171.58M (Peak 210.40M) | Time:00:01.96 | Rendering 16 / 16 samples
+Append frame 388
+Time: 00:02.12 (Saving: 00:00.05)
+
+Fra:389 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:389 Mem:171.58M (Peak 210.40M) | Time:00:01.95 | Rendering 16 / 16 samples
+Append frame 389
+Time: 00:02.10 (Saving: 00:00.05)
+
+Fra:390 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:390 Mem:171.58M (Peak 210.40M) | Time:00:01.95 | Rendering 16 / 16 samples
+Append frame 390
+Time: 00:02.12 (Saving: 00:00.06)
+
+Fra:391 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:391 Mem:171.58M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 391
+Time: 00:02.13 (Saving: 00:00.06)
+
+Fra:392 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:392 Mem:171.58M (Peak 210.40M) | Time:00:01.94 | Rendering 16 / 16 samples
+Append frame 392
+Time: 00:02.10 (Saving: 00:00.05)
+
+Fra:393 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:393 Mem:171.58M (Peak 210.40M) | Time:00:01.95 | Rendering 16 / 16 samples
+Append frame 393
+Time: 00:02.10 (Saving: 00:00.05)
+
+Fra:394 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:394 Mem:171.58M (Peak 210.40M) | Time:00:02.03 | Rendering 16 / 16 samples
+Append frame 394
+Time: 00:02.18 (Saving: 00:00.05)
+
+Fra:395 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:395 Mem:171.58M (Peak 210.40M) | Time:00:01.95 | Rendering 16 / 16 samples
+Append frame 395
+Time: 00:02.12 (Saving: 00:00.06)
+
+Fra:396 Mem:171.58M (Peak 210.40M) | Time:00:00.31 | Rendering 1 / 16 samples
+Fra:396 Mem:171.58M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 396
+Time: 00:02.15 (Saving: 00:00.04)
+
+Fra:397 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:397 Mem:171.58M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 397
+Time: 00:02.12 (Saving: 00:00.05)
+
+Fra:398 Mem:171.58M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:398 Mem:171.58M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 398
+Time: 00:02.12 (Saving: 00:00.05)
+
+Fra:399 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:399 Mem:171.58M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 399
+Time: 00:02.15 (Saving: 00:00.06)
+
+Fra:400 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:400 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 400
+Time: 00:02.18 (Saving: 00:00.06)
+
+Fra:401 Mem:171.58M (Peak 210.40M) | Time:00:00.37 | Rendering 1 / 16 samples
+Fra:401 Mem:171.58M (Peak 210.40M) | Time:00:02.05 | Rendering 16 / 16 samples
+Append frame 401
+Time: 00:02.22 (Saving: 00:00.06)
+
+Fra:402 Mem:171.58M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:402 Mem:171.58M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 402
+Time: 00:02.19 (Saving: 00:00.06)
+
+Fra:403 Mem:171.58M (Peak 210.40M) | Time:00:00.34 | Rendering 1 / 16 samples
+Fra:403 Mem:171.58M (Peak 210.40M) | Time:00:02.04 | Rendering 16 / 16 samples
+Append frame 403
+Time: 00:02.20 (Saving: 00:00.05)
+
+Fra:404 Mem:171.58M (Peak 210.40M) | Time:00:00.31 | Rendering 1 / 16 samples
+Fra:404 Mem:171.58M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 404
+Time: 00:02.16 (Saving: 00:00.07)
+
+Fra:405 Mem:171.58M (Peak 210.40M) | Time:00:00.34 | Rendering 1 / 16 samples
+Fra:405 Mem:171.58M (Peak 210.40M) | Time:00:02.04 | Rendering 16 / 16 samples
+Append frame 405
+Time: 00:02.22 (Saving: 00:00.06)
+
+Fra:406 Mem:172.79M (Peak 210.40M) | Time:00:00.21 | Rendering 1 / 16 samples
+Fra:406 Mem:172.79M (Peak 210.40M) | Time:00:02.27 | Rendering 16 / 16 samples
+Append frame 406
+Time: 00:02.46 (Saving: 00:00.06)
+
+Fra:407 Mem:172.79M (Peak 210.40M) | Time:00:00.21 | Rendering 1 / 16 samples
+Fra:407 Mem:172.79M (Peak 210.40M) | Time:00:02.27 | Rendering 16 / 16 samples
+Append frame 407
+Time: 00:02.47 (Saving: 00:00.06)
+
+Fra:408 Mem:172.79M (Peak 210.40M) | Time:00:00.22 | Rendering 1 / 16 samples
+Fra:408 Mem:172.79M (Peak 210.40M) | Time:00:02.32 | Rendering 16 / 16 samples
+Append frame 408
+Time: 00:02.53 (Saving: 00:00.06)
+
+Fra:409 Mem:172.79M (Peak 210.40M) | Time:00:00.21 | Rendering 1 / 16 samples
+Fra:409 Mem:172.79M (Peak 210.40M) | Time:00:02.32 | Rendering 16 / 16 samples
+Append frame 409
+Time: 00:02.53 (Saving: 00:00.06)
+
+Fra:410 Mem:172.79M (Peak 210.40M) | Time:00:00.22 | Rendering 1 / 16 samples
+Fra:410 Mem:172.79M (Peak 210.40M) | Time:00:02.28 | Rendering 16 / 16 samples
+Append frame 410
+Time: 00:02.49 (Saving: 00:00.06)
+
+Fra:411 Mem:172.79M (Peak 210.40M) | Time:00:00.21 | Rendering 1 / 16 samples
+Fra:411 Mem:172.79M (Peak 210.40M) | Time:00:02.33 | Rendering 16 / 16 samples
+Append frame 411
+Time: 00:02.52 (Saving: 00:00.05)
+
+Fra:412 Mem:172.79M (Peak 210.40M) | Time:00:00.21 | Rendering 1 / 16 samples
+Fra:412 Mem:172.79M (Peak 210.40M) | Time:00:02.30 | Rendering 16 / 16 samples
+Append frame 412
+Time: 00:02.48 (Saving: 00:00.05)
+
+Fra:413 Mem:172.79M (Peak 210.40M) | Time:00:00.19 | Rendering 1 / 16 samples
+Fra:413 Mem:172.79M (Peak 210.40M) | Time:00:02.31 | Rendering 16 / 16 samples
+Append frame 413
+Time: 00:02.50 (Saving: 00:00.05)
+
+Fra:414 Mem:172.79M (Peak 210.40M) | Time:00:00.20 | Rendering 1 / 16 samples
+Fra:414 Mem:172.79M (Peak 210.40M) | Time:00:02.29 | Rendering 16 / 16 samples
+Append frame 414
+Time: 00:02.48 (Saving: 00:00.05)
+
+Fra:415 Mem:172.79M (Peak 210.40M) | Time:00:00.21 | Rendering 1 / 16 samples
+Fra:415 Mem:172.79M (Peak 210.40M) | Time:00:02.28 | Rendering 16 / 16 samples
+Append frame 415
+Time: 00:02.45 (Saving: 00:00.05)
+
+Fra:416 Mem:172.79M (Peak 210.40M) | Time:00:00.20 | Rendering 1 / 16 samples
+Fra:416 Mem:172.79M (Peak 210.40M) | Time:00:02.26 | Rendering 16 / 16 samples
+Append frame 416
+Time: 00:02.47 (Saving: 00:00.06)
+
+Fra:417 Mem:172.79M (Peak 210.40M) | Time:00:00.21 | Rendering 1 / 16 samples
+Fra:417 Mem:172.79M (Peak 210.40M) | Time:00:02.28 | Rendering 16 / 16 samples
+Append frame 417
+Time: 00:02.47 (Saving: 00:00.06)
+
+Fra:418 Mem:172.79M (Peak 210.40M) | Time:00:00.21 | Rendering 1 / 16 samples
+Fra:418 Mem:172.79M (Peak 210.40M) | Time:00:02.27 | Rendering 16 / 16 samples
+Append frame 418
+Time: 00:02.44 (Saving: 00:00.05)
+
+Fra:419 Mem:172.79M (Peak 210.40M) | Time:00:00.20 | Rendering 1 / 16 samples
+Fra:419 Mem:172.79M (Peak 210.40M) | Time:00:02.26 | Rendering 16 / 16 samples
+Append frame 419
+Time: 00:02.43 (Saving: 00:00.05)
+
+Fra:420 Mem:172.79M (Peak 210.40M) | Time:00:00.19 | Rendering 1 / 16 samples
+Fra:420 Mem:172.79M (Peak 210.40M) | Time:00:02.25 | Rendering 16 / 16 samples
+Append frame 420
+Time: 00:02.43 (Saving: 00:00.05)
+
+Fra:421 Mem:172.79M (Peak 210.40M) | Time:00:00.21 | Rendering 1 / 16 samples
+Fra:421 Mem:172.79M (Peak 210.40M) | Time:00:02.29 | Rendering 16 / 16 samples
+Append frame 421
+Time: 00:02.48 (Saving: 00:00.05)
+
+Fra:422 Mem:172.79M (Peak 210.40M) | Time:00:00.19 | Rendering 1 / 16 samples
+Fra:422 Mem:172.79M (Peak 210.40M) | Time:00:02.31 | Rendering 16 / 16 samples
+Append frame 422
+Time: 00:02.49 (Saving: 00:00.05)
+
+Fra:423 Mem:172.79M (Peak 210.40M) | Time:00:00.20 | Rendering 1 / 16 samples
+Fra:423 Mem:172.79M (Peak 210.40M) | Time:00:02.30 | Rendering 16 / 16 samples
+Append frame 423
+Time: 00:02.48 (Saving: 00:00.05)
+
+Fra:424 Mem:172.79M (Peak 210.40M) | Time:00:00.20 | Rendering 1 / 16 samples
+Fra:424 Mem:172.79M (Peak 210.40M) | Time:00:02.25 | Rendering 16 / 16 samples
+Append frame 424
+Time: 00:02.43 (Saving: 00:00.05)
+
+Fra:425 Mem:172.79M (Peak 210.40M) | Time:00:00.19 | Rendering 1 / 16 samples
+Fra:425 Mem:172.79M (Peak 210.40M) | Time:00:02.27 | Rendering 16 / 16 samples
+Append frame 425
+Time: 00:02.47 (Saving: 00:00.06)
+
+Fra:426 Mem:172.79M (Peak 210.40M) | Time:00:00.23 | Rendering 1 / 16 samples
+Fra:426 Mem:172.79M (Peak 210.40M) | Time:00:02.32 | Rendering 16 / 16 samples
+Append frame 426
+Time: 00:02.51 (Saving: 00:00.05)
+
+Fra:427 Mem:172.79M (Peak 210.40M) | Time:00:00.22 | Rendering 1 / 16 samples
+Fra:427 Mem:172.79M (Peak 210.40M) | Time:00:02.32 | Rendering 16 / 16 samples
+Append frame 427
+Time: 00:02.54 (Saving: 00:00.06)
+
+Fra:428 Mem:172.79M (Peak 210.40M) | Time:00:00.24 | Rendering 1 / 16 samples
+Fra:428 Mem:172.79M (Peak 210.40M) | Time:00:02.30 | Rendering 16 / 16 samples
+Append frame 428
+Time: 00:02.48 (Saving: 00:00.05)
+
+Fra:429 Mem:172.79M (Peak 210.40M) | Time:00:00.20 | Rendering 1 / 16 samples
+Fra:429 Mem:172.79M (Peak 210.40M) | Time:00:02.28 | Rendering 16 / 16 samples
+Append frame 429
+Time: 00:02.47 (Saving: 00:00.05)
+
+Fra:430 Mem:172.79M (Peak 210.40M) | Time:00:00.19 | Rendering 1 / 16 samples
+Fra:430 Mem:172.79M (Peak 210.40M) | Time:00:02.31 | Rendering 16 / 16 samples
+Append frame 430
+Time: 00:02.48 (Saving: 00:00.04)
+
+Fra:431 Mem:172.79M (Peak 210.40M) | Time:00:00.19 | Rendering 1 / 16 samples
+Fra:431 Mem:172.79M (Peak 210.40M) | Time:00:02.27 | Rendering 16 / 16 samples
+Append frame 431
+Time: 00:02.45 (Saving: 00:00.05)
+
+Fra:432 Mem:172.79M (Peak 210.40M) | Time:00:00.19 | Rendering 1 / 16 samples
+Fra:432 Mem:172.79M (Peak 210.40M) | Time:00:02.26 | Rendering 16 / 16 samples
+Append frame 432
+Time: 00:02.43 (Saving: 00:00.05)
+
+Fra:433 Mem:172.79M (Peak 210.40M) | Time:00:00.20 | Rendering 1 / 16 samples
+Fra:433 Mem:172.79M (Peak 210.40M) | Time:00:02.27 | Rendering 16 / 16 samples
+Append frame 433
+Time: 00:02.45 (Saving: 00:00.05)
+
+Fra:434 Mem:172.79M (Peak 210.40M) | Time:00:00.19 | Rendering 1 / 16 samples
+Fra:434 Mem:172.79M (Peak 210.40M) | Time:00:02.27 | Rendering 16 / 16 samples
+Append frame 434
+Time: 00:02.44 (Saving: 00:00.04)
+
+Fra:435 Mem:172.79M (Peak 210.40M) | Time:00:00.18 | Rendering 1 / 16 samples
+Fra:435 Mem:172.79M (Peak 210.40M) | Time:00:02.28 | Rendering 16 / 16 samples
+Append frame 435
+Time: 00:02.45 (Saving: 00:00.05)
+
+Fra:436 Mem:172.79M (Peak 210.40M) | Time:00:00.19 | Rendering 1 / 16 samples
+Fra:436 Mem:172.79M (Peak 210.40M) | Time:00:02.33 | Rendering 16 / 16 samples
+Append frame 436
+Time: 00:02.52 (Saving: 00:00.05)
+
+Fra:437 Mem:172.79M (Peak 210.40M) | Time:00:00.21 | Rendering 1 / 16 samples
+Fra:437 Mem:172.79M (Peak 210.40M) | Time:00:02.27 | Rendering 16 / 16 samples
+Append frame 437
+Time: 00:02.45 (Saving: 00:00.05)
+
+Fra:438 Mem:172.79M (Peak 210.40M) | Time:00:00.19 | Rendering 1 / 16 samples
+Fra:438 Mem:172.79M (Peak 210.40M) | Time:00:02.27 | Rendering 16 / 16 samples
+Append frame 438
+Time: 00:02.46 (Saving: 00:00.06)
+
+Fra:439 Mem:172.79M (Peak 210.40M) | Time:00:00.22 | Rendering 1 / 16 samples
+Fra:439 Mem:172.79M (Peak 210.40M) | Time:00:02.36 | Rendering 16 / 16 samples
+Append frame 439
+Time: 00:02.54 (Saving: 00:00.05)
+
+Fra:440 Mem:172.79M (Peak 210.40M) | Time:00:00.19 | Rendering 1 / 16 samples
+Fra:440 Mem:172.79M (Peak 210.40M) | Time:00:02.23 | Rendering 16 / 16 samples
+Append frame 440
+Time: 00:02.43 (Saving: 00:00.05)
+
+Fra:441 Mem:172.79M (Peak 210.40M) | Time:00:00.23 | Rendering 1 / 16 samples
+Fra:441 Mem:172.79M (Peak 210.40M) | Time:00:02.32 | Rendering 16 / 16 samples
+Append frame 441
+Time: 00:02.50 (Saving: 00:00.05)
+
+Fra:442 Mem:172.79M (Peak 210.40M) | Time:00:00.20 | Rendering 1 / 16 samples
+Fra:442 Mem:172.79M (Peak 210.40M) | Time:00:02.28 | Rendering 16 / 16 samples
+Append frame 442
+Time: 00:02.46 (Saving: 00:00.05)
+
+Fra:443 Mem:172.79M (Peak 210.40M) | Time:00:00.20 | Rendering 1 / 16 samples
+Fra:443 Mem:172.79M (Peak 210.40M) | Time:00:02.28 | Rendering 16 / 16 samples
+Append frame 443
+Time: 00:02.49 (Saving: 00:00.06)
+
+Fra:444 Mem:172.79M (Peak 210.40M) | Time:00:00.22 | Rendering 1 / 16 samples
+Fra:444 Mem:172.79M (Peak 210.40M) | Time:00:02.28 | Rendering 16 / 16 samples
+Append frame 444
+Time: 00:02.52 (Saving: 00:00.07)
+
+Fra:445 Mem:172.79M (Peak 210.40M) | Time:00:00.25 | Rendering 1 / 16 samples
+Fra:445 Mem:172.79M (Peak 210.40M) | Time:00:02.38 | Rendering 16 / 16 samples
+Append frame 445
+Time: 00:02.59 (Saving: 00:00.06)
+
+Fra:446 Mem:172.79M (Peak 210.40M) | Time:00:00.25 | Rendering 1 / 16 samples
+Fra:446 Mem:172.79M (Peak 210.40M) | Time:00:02.34 | Rendering 16 / 16 samples
+Append frame 446
+Time: 00:02.57 (Saving: 00:00.07)
+
+Fra:447 Mem:172.79M (Peak 210.40M) | Time:00:00.25 | Rendering 1 / 16 samples
+Fra:447 Mem:172.79M (Peak 210.40M) | Time:00:02.34 | Rendering 16 / 16 samples
+Append frame 447
+Time: 00:02.55 (Saving: 00:00.06)
+
+Fra:448 Mem:172.79M (Peak 210.40M) | Time:00:00.22 | Rendering 1 / 16 samples
+Fra:448 Mem:172.79M (Peak 210.40M) | Time:00:02.27 | Rendering 16 / 16 samples
+Append frame 448
+Time: 00:02.46 (Saving: 00:00.06)
+
+Fra:449 Mem:172.79M (Peak 210.40M) | Time:00:00.22 | Rendering 1 / 16 samples
+Fra:449 Mem:172.79M (Peak 210.40M) | Time:00:02.31 | Rendering 16 / 16 samples
+Append frame 449
+Time: 00:02.53 (Saving: 00:00.06)
+
+Fra:450 Mem:172.79M (Peak 210.40M) | Time:00:00.22 | Rendering 1 / 16 samples
+Fra:450 Mem:172.79M (Peak 210.40M) | Time:00:02.27 | Rendering 16 / 16 samples
+Append frame 450
+Time: 00:02.48 (Saving: 00:00.06)
+
+Fra:451 Mem:171.57M (Peak 210.40M) | Time:00:00.37 | Rendering 1 / 16 samples
+Fra:451 Mem:171.57M (Peak 210.40M) | Time:00:02.07 | Rendering 16 / 16 samples
+Append frame 451
+Time: 00:02.25 (Saving: 00:00.06)
+
+Fra:452 Mem:171.57M (Peak 210.40M) | Time:00:00.37 | Rendering 1 / 16 samples
+Fra:452 Mem:171.57M (Peak 210.40M) | Time:00:02.08 | Rendering 16 / 16 samples
+Append frame 452
+Time: 00:02.27 (Saving: 00:00.06)
+
+Fra:453 Mem:171.57M (Peak 210.40M) | Time:00:00.35 | Rendering 1 / 16 samples
+Fra:453 Mem:171.57M (Peak 210.40M) | Time:00:02.04 | Rendering 16 / 16 samples
+Append frame 453
+Time: 00:02.24 (Saving: 00:00.07)
+
+Fra:454 Mem:171.57M (Peak 210.40M) | Time:00:00.40 | Rendering 1 / 16 samples
+Fra:454 Mem:171.57M (Peak 210.40M) | Time:00:02.07 | Rendering 16 / 16 samples
+Append frame 454
+Time: 00:02.24 (Saving: 00:00.05)
+
+Fra:455 Mem:171.57M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:455 Mem:171.57M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 455
+Time: 00:02.20 (Saving: 00:00.06)
+
+Fra:456 Mem:171.57M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:456 Mem:171.57M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 456
+Time: 00:02.18 (Saving: 00:00.06)
+
+Fra:457 Mem:171.57M (Peak 210.40M) | Time:00:00.36 | Rendering 1 / 16 samples
+Fra:457 Mem:171.57M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 457
+Time: 00:02.18 (Saving: 00:00.05)
+
+Fra:458 Mem:171.57M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:458 Mem:171.57M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 458
+Time: 00:02.16 (Saving: 00:00.06)
+
+Fra:459 Mem:171.57M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:459 Mem:171.57M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 459
+Time: 00:02.26 (Saving: 00:00.09)
+
+Fra:460 Mem:171.57M (Peak 210.40M) | Time:00:00.73 | Rendering 1 / 16 samples
+Fra:460 Mem:171.57M (Peak 210.40M) | Time:00:02.42 | Rendering 16 / 16 samples
+Append frame 460
+Time: 00:02.58 (Saving: 00:00.06)
+
+Fra:461 Mem:171.57M (Peak 210.40M) | Time:00:00.31 | Rendering 1 / 16 samples
+Fra:461 Mem:171.57M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 461
+Time: 00:02.17 (Saving: 00:00.06)
+
+Fra:462 Mem:171.57M (Peak 210.40M) | Time:00:00.30 | Rendering 1 / 16 samples
+Fra:462 Mem:171.57M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 462
+Time: 00:02.13 (Saving: 00:00.05)
+
+Fra:463 Mem:171.57M (Peak 210.40M) | Time:00:00.30 | Rendering 1 / 16 samples
+Fra:463 Mem:171.57M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 463
+Time: 00:02.12 (Saving: 00:00.05)
+
+Fra:464 Mem:171.57M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:464 Mem:171.57M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 464
+Time: 00:02.24 (Saving: 00:00.07)
+
+Fra:465 Mem:171.57M (Peak 210.40M) | Time:00:00.43 | Rendering 1 / 16 samples
+Fra:465 Mem:171.57M (Peak 210.40M) | Time:00:02.10 | Rendering 16 / 16 samples
+Append frame 465
+Time: 00:02.28 (Saving: 00:00.06)
+
+Fra:466 Mem:171.57M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:466 Mem:171.57M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 466
+Time: 00:02.18 (Saving: 00:00.05)
+
+Fra:467 Mem:171.57M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:467 Mem:171.57M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 467
+Time: 00:02.21 (Saving: 00:00.07)
+
+Fra:468 Mem:171.57M (Peak 210.40M) | Time:00:00.36 | Rendering 1 / 16 samples
+Fra:468 Mem:171.57M (Peak 210.40M) | Time:00:02.05 | Rendering 16 / 16 samples
+Append frame 468
+Time: 00:02.24 (Saving: 00:00.07)
+
+Fra:469 Mem:171.57M (Peak 210.40M) | Time:00:00.36 | Rendering 1 / 16 samples
+Fra:469 Mem:171.57M (Peak 210.40M) | Time:00:02.05 | Rendering 16 / 16 samples
+Append frame 469
+Time: 00:02.22 (Saving: 00:00.06)
+
+Fra:470 Mem:171.57M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:470 Mem:171.57M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 470
+Time: 00:02.21 (Saving: 00:00.06)
+
+Fra:471 Mem:171.57M (Peak 210.40M) | Time:00:00.38 | Rendering 1 / 16 samples
+Fra:471 Mem:171.57M (Peak 210.40M) | Time:00:02.05 | Rendering 16 / 16 samples
+Append frame 471
+Time: 00:02.23 (Saving: 00:00.06)
+
+Fra:472 Mem:171.57M (Peak 210.40M) | Time:00:00.31 | Rendering 1 / 16 samples
+Fra:472 Mem:171.57M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 472
+Time: 00:02.19 (Saving: 00:00.07)
+
+Fra:473 Mem:171.57M (Peak 210.40M) | Time:00:00.37 | Rendering 1 / 16 samples
+Fra:473 Mem:171.57M (Peak 210.40M) | Time:00:02.05 | Rendering 16 / 16 samples
+Append frame 473
+Time: 00:02.24 (Saving: 00:00.06)
+
+Fra:474 Mem:171.57M (Peak 210.40M) | Time:00:00.35 | Rendering 1 / 16 samples
+Fra:474 Mem:171.57M (Peak 210.40M) | Time:00:02.06 | Rendering 16 / 16 samples
+Append frame 474
+Time: 00:02.27 (Saving: 00:00.07)
+
+Fra:475 Mem:171.57M (Peak 210.40M) | Time:00:00.38 | Rendering 1 / 16 samples
+Fra:475 Mem:171.57M (Peak 210.40M) | Time:00:02.07 | Rendering 16 / 16 samples
+Append frame 475
+Time: 00:02.26 (Saving: 00:00.06)
+
+Fra:476 Mem:171.57M (Peak 210.40M) | Time:00:00.36 | Rendering 1 / 16 samples
+Fra:476 Mem:171.57M (Peak 210.40M) | Time:00:02.04 | Rendering 16 / 16 samples
+Append frame 476
+Time: 00:02.22 (Saving: 00:00.06)
+
+Fra:477 Mem:171.57M (Peak 210.40M) | Time:00:00.34 | Rendering 1 / 16 samples
+Fra:477 Mem:171.57M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 477
+Time: 00:02.18 (Saving: 00:00.05)
+
+Fra:478 Mem:171.57M (Peak 210.40M) | Time:00:00.31 | Rendering 1 / 16 samples
+Fra:478 Mem:171.57M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 478
+Time: 00:02.22 (Saving: 00:00.08)
+
+Fra:479 Mem:171.57M (Peak 210.40M) | Time:00:00.49 | Rendering 1 / 16 samples
+Fra:479 Mem:171.57M (Peak 210.40M) | Time:00:02.23 | Rendering 16 / 16 samples
+Append frame 479
+Time: 00:02.47 (Saving: 00:00.09)
+
+Fra:480 Mem:171.57M (Peak 210.40M) | Time:00:00.48 | Rendering 1 / 16 samples
+Fra:480 Mem:171.57M (Peak 210.40M) | Time:00:02.19 | Rendering 16 / 16 samples
+Append frame 480
+Time: 00:02.40 (Saving: 00:00.07)
+
+Fra:481 Mem:171.57M (Peak 210.40M) | Time:00:00.39 | Rendering 1 / 16 samples
+Fra:481 Mem:171.57M (Peak 210.40M) | Time:00:02.07 | Rendering 16 / 16 samples
+Append frame 481
+Time: 00:02.31 (Saving: 00:00.10)
+
+Fra:482 Mem:171.57M (Peak 210.40M) | Time:00:00.47 | Rendering 1 / 16 samples
+Fra:482 Mem:171.57M (Peak 210.40M) | Time:00:02.18 | Rendering 16 / 16 samples
+Append frame 482
+Time: 00:02.39 (Saving: 00:00.07)
+
+Fra:483 Mem:171.57M (Peak 210.40M) | Time:00:00.41 | Rendering 1 / 16 samples
+Fra:483 Mem:171.57M (Peak 210.40M) | Time:00:02.10 | Rendering 16 / 16 samples
+Append frame 483
+Time: 00:02.30 (Saving: 00:00.07)
+
+Fra:484 Mem:171.57M (Peak 210.40M) | Time:00:00.42 | Rendering 1 / 16 samples
+Fra:484 Mem:171.57M (Peak 210.40M) | Time:00:02.10 | Rendering 16 / 16 samples
+Append frame 484
+Time: 00:02.32 (Saving: 00:00.08)
+
+Fra:485 Mem:171.57M (Peak 210.40M) | Time:00:00.41 | Rendering 1 / 16 samples
+Fra:485 Mem:171.57M (Peak 210.40M) | Time:00:02.11 | Rendering 16 / 16 samples
+Append frame 485
+Time: 00:02.36 (Saving: 00:00.09)
+
+Fra:486 Mem:171.57M (Peak 210.40M) | Time:00:00.47 | Rendering 1 / 16 samples
+Fra:486 Mem:171.57M (Peak 210.40M) | Time:00:02.15 | Rendering 16 / 16 samples
+Append frame 486
+Time: 00:02.36 (Saving: 00:00.07)
+
+Fra:487 Mem:171.57M (Peak 210.40M) | Time:00:00.42 | Rendering 1 / 16 samples
+Fra:487 Mem:171.57M (Peak 210.40M) | Time:00:02.08 | Rendering 16 / 16 samples
+Append frame 487
+Time: 00:02.30 (Saving: 00:00.07)
+
+Fra:488 Mem:171.57M (Peak 210.40M) | Time:00:00.40 | Rendering 1 / 16 samples
+Fra:488 Mem:171.57M (Peak 210.40M) | Time:00:02.07 | Rendering 16 / 16 samples
+Append frame 488
+Time: 00:02.26 (Saving: 00:00.07)
+
+Fra:489 Mem:171.57M (Peak 210.40M) | Time:00:00.39 | Rendering 1 / 16 samples
+Fra:489 Mem:171.57M (Peak 210.40M) | Time:00:02.09 | Rendering 16 / 16 samples
+Append frame 489
+Time: 00:02.32 (Saving: 00:00.06)
+
+Fra:490 Mem:171.57M (Peak 210.40M) | Time:00:00.40 | Rendering 1 / 16 samples
+Fra:490 Mem:171.57M (Peak 210.40M) | Time:00:02.07 | Rendering 16 / 16 samples
+Append frame 490
+Time: 00:02.30 (Saving: 00:00.07)
+
+Fra:491 Mem:171.57M (Peak 210.40M) | Time:00:00.46 | Rendering 1 / 16 samples
+Fra:491 Mem:171.57M (Peak 210.40M) | Time:00:02.15 | Rendering 16 / 16 samples
+Append frame 491
+Time: 00:02.37 (Saving: 00:00.07)
+
+Fra:492 Mem:171.57M (Peak 210.40M) | Time:00:00.44 | Rendering 1 / 16 samples
+Fra:492 Mem:171.57M (Peak 210.40M) | Time:00:02.21 | Rendering 16 / 16 samples
+Append frame 492
+Time: 00:02.45 (Saving: 00:00.09)
+
+Fra:493 Mem:171.57M (Peak 210.40M) | Time:00:00.45 | Rendering 1 / 16 samples
+Fra:493 Mem:171.57M (Peak 210.40M) | Time:00:02.13 | Rendering 16 / 16 samples
+Append frame 493
+Time: 00:02.36 (Saving: 00:00.08)
+
+Fra:494 Mem:171.57M (Peak 210.40M) | Time:00:00.44 | Rendering 1 / 16 samples
+Fra:494 Mem:171.57M (Peak 210.40M) | Time:00:02.15 | Rendering 16 / 16 samples
+Append frame 494
+Time: 00:02.43 (Saving: 00:00.11)
+
+Fra:495 Mem:171.57M (Peak 210.40M) | Time:00:00.68 | Rendering 1 / 16 samples
+Fra:495 Mem:171.57M (Peak 210.40M) | Time:00:02.39 | Rendering 16 / 16 samples
+Append frame 495
+Time: 00:02.62 (Saving: 00:00.08)
+
+Fra:496 Mem:171.57M (Peak 210.40M) | Time:00:00.43 | Rendering 1 / 16 samples
+Fra:496 Mem:171.57M (Peak 210.40M) | Time:00:02.14 | Rendering 16 / 16 samples
+Append frame 496
+Time: 00:02.40 (Saving: 00:00.10)
+
+Fra:497 Mem:171.57M (Peak 210.40M) | Time:00:00.44 | Rendering 1 / 16 samples
+Fra:497 Mem:171.57M (Peak 210.40M) | Time:00:02.12 | Rendering 16 / 16 samples
+Append frame 497
+Time: 00:02.35 (Saving: 00:00.07)
+
+Fra:498 Mem:171.57M (Peak 210.40M) | Time:00:00.40 | Rendering 1 / 16 samples
+Fra:498 Mem:171.57M (Peak 210.40M) | Time:00:02.09 | Rendering 16 / 16 samples
+Append frame 498
+Time: 00:02.31 (Saving: 00:00.08)
+
+Fra:499 Mem:171.57M (Peak 210.40M) | Time:00:00.53 | Rendering 1 / 16 samples
+Fra:499 Mem:171.57M (Peak 210.40M) | Time:00:02.25 | Rendering 16 / 16 samples
+Append frame 499
+Time: 00:02.48 (Saving: 00:00.08)
+
+Fra:500 Mem:171.57M (Peak 210.40M) | Time:00:00.43 | Rendering 1 / 16 samples
+Fra:500 Mem:171.57M (Peak 210.40M) | Time:00:02.12 | Rendering 16 / 16 samples
+Append frame 500
+Time: 00:02.37 (Saving: 00:00.09)
+
+Fra:501 Mem:171.57M (Peak 210.40M) | Time:00:00.53 | Rendering 1 / 16 samples
+Fra:501 Mem:171.57M (Peak 210.40M) | Time:00:02.22 | Rendering 16 / 16 samples
+Append frame 501
+Time: 00:02.45 (Saving: 00:00.08)
+
+Fra:502 Mem:171.57M (Peak 210.40M) | Time:00:00.50 | Rendering 1 / 16 samples
+Fra:502 Mem:171.57M (Peak 210.40M) | Time:00:02.18 | Rendering 16 / 16 samples
+Append frame 502
+Time: 00:02.45 (Saving: 00:00.10)
+
+Fra:503 Mem:171.57M (Peak 210.40M) | Time:00:00.52 | Rendering 1 / 16 samples
+Fra:503 Mem:171.57M (Peak 210.40M) | Time:00:02.22 | Rendering 16 / 16 samples
+Append frame 503
+Time: 00:02.47 (Saving: 00:00.08)
+
+Fra:504 Mem:171.57M (Peak 210.40M) | Time:00:00.56 | Rendering 1 / 16 samples
+Fra:504 Mem:171.57M (Peak 210.40M) | Time:00:02.25 | Rendering 16 / 16 samples
+Append frame 504
+Time: 00:02.49 (Saving: 00:00.09)
+
+Fra:505 Mem:171.57M (Peak 210.40M) | Time:00:00.52 | Rendering 1 / 16 samples
+Fra:505 Mem:171.57M (Peak 210.40M) | Time:00:02.25 | Rendering 16 / 16 samples
+Append frame 505
+Time: 00:02.63 (Saving: 00:00.11)
+
+Fra:506 Mem:171.57M (Peak 210.40M) | Time:00:00.53 | Rendering 1 / 16 samples
+Fra:506 Mem:171.57M (Peak 210.40M) | Time:00:02.23 | Rendering 16 / 16 samples
+Append frame 506
+Time: 00:02.49 (Saving: 00:00.09)
+
+Fra:507 Mem:171.57M (Peak 210.40M) | Time:00:00.50 | Rendering 1 / 16 samples
+Fra:507 Mem:171.57M (Peak 210.40M) | Time:00:02.22 | Rendering 16 / 16 samples
+Append frame 507
+Time: 00:02.47 (Saving: 00:00.10)
+
+Fra:508 Mem:171.57M (Peak 210.40M) | Time:00:00.53 | Rendering 1 / 16 samples
+Fra:508 Mem:171.57M (Peak 210.40M) | Time:00:02.21 | Rendering 16 / 16 samples
+Append frame 508
+Time: 00:02.42 (Saving: 00:00.07)
+
+Fra:509 Mem:171.57M (Peak 210.40M) | Time:00:00.42 | Rendering 1 / 16 samples
+Fra:509 Mem:171.57M (Peak 210.40M) | Time:00:02.13 | Rendering 16 / 16 samples
+Append frame 509
+Time: 00:02.35 (Saving: 00:00.08)
+
+Fra:510 Mem:171.57M (Peak 210.40M) | Time:00:00.43 | Rendering 1 / 16 samples
+Fra:510 Mem:171.57M (Peak 210.40M) | Time:00:02.13 | Rendering 16 / 16 samples
+Append frame 510
+Time: 00:02.32 (Saving: 00:00.07)
+
+Fra:511 Mem:171.57M (Peak 210.40M) | Time:00:00.42 | Rendering 1 / 16 samples
+Fra:511 Mem:171.57M (Peak 210.40M) | Time:00:02.15 | Rendering 16 / 16 samples
+Append frame 511
+Time: 00:02.38 (Saving: 00:00.08)
+
+Fra:512 Mem:171.57M (Peak 210.40M) | Time:00:00.59 | Rendering 1 / 16 samples
+Fra:512 Mem:171.57M (Peak 210.40M) | Time:00:02.38 | Rendering 16 / 16 samples
+Append frame 512
+Time: 00:02.65 (Saving: 00:00.09)
+
+Fra:513 Mem:171.57M (Peak 210.40M) | Time:00:00.44 | Rendering 1 / 16 samples
+Fra:513 Mem:171.57M (Peak 210.40M) | Time:00:02.15 | Rendering 16 / 16 samples
+Append frame 513
+Time: 00:02.39 (Saving: 00:00.08)
+
+Fra:514 Mem:171.57M (Peak 210.40M) | Time:00:00.54 | Rendering 1 / 16 samples
+Fra:514 Mem:171.57M (Peak 210.40M) | Time:00:02.25 | Rendering 16 / 16 samples
+Append frame 514
+Time: 00:02.47 (Saving: 00:00.08)
+
+Fra:515 Mem:171.58M (Peak 210.40M) | Time:00:00.48 | Rendering 1 / 16 samples
+Fra:515 Mem:171.58M (Peak 210.40M) | Time:00:02.17 | Rendering 16 / 16 samples
+Append frame 515
+Time: 00:02.41 (Saving: 00:00.08)
+
+Fra:516 Mem:171.58M (Peak 210.40M) | Time:00:00.48 | Rendering 1 / 16 samples
+Fra:516 Mem:171.58M (Peak 210.40M) | Time:00:02.17 | Rendering 16 / 16 samples
+Append frame 516
+Time: 00:02.40 (Saving: 00:00.07)
+
+Fra:517 Mem:171.58M (Peak 210.40M) | Time:00:00.43 | Rendering 1 / 16 samples
+Fra:517 Mem:171.58M (Peak 210.40M) | Time:00:02.13 | Rendering 16 / 16 samples
+Append frame 517
+Time: 00:02.35 (Saving: 00:00.08)
+
+Fra:518 Mem:171.58M (Peak 210.40M) | Time:00:00.43 | Rendering 1 / 16 samples
+Fra:518 Mem:171.58M (Peak 210.40M) | Time:00:02.11 | Rendering 16 / 16 samples
+Append frame 518
+Time: 00:02.30 (Saving: 00:00.06)
+
+Fra:519 Mem:171.58M (Peak 210.40M) | Time:00:00.39 | Rendering 1 / 16 samples
+Fra:519 Mem:171.58M (Peak 210.40M) | Time:00:02.12 | Rendering 16 / 16 samples
+Append frame 519
+Time: 00:02.35 (Saving: 00:00.07)
+
+Fra:520 Mem:171.58M (Peak 210.40M) | Time:00:00.40 | Rendering 1 / 16 samples
+Fra:520 Mem:171.58M (Peak 210.40M) | Time:00:02.11 | Rendering 16 / 16 samples
+Append frame 520
+Time: 00:02.33 (Saving: 00:00.08)
+
+Fra:521 Mem:171.58M (Peak 210.40M) | Time:00:00.45 | Rendering 1 / 16 samples
+Fra:521 Mem:171.58M (Peak 210.40M) | Time:00:02.18 | Rendering 16 / 16 samples
+Append frame 521
+Time: 00:02.43 (Saving: 00:00.08)
+
+Fra:522 Mem:171.58M (Peak 210.40M) | Time:00:00.43 | Rendering 1 / 16 samples
+Fra:522 Mem:171.58M (Peak 210.40M) | Time:00:02.09 | Rendering 16 / 16 samples
+Append frame 522
+Time: 00:02.28 (Saving: 00:00.07)
+
+Fra:523 Mem:171.58M (Peak 210.40M) | Time:00:00.39 | Rendering 1 / 16 samples
+Fra:523 Mem:171.58M (Peak 210.40M) | Time:00:02.09 | Rendering 16 / 16 samples
+Append frame 523
+Time: 00:02.32 (Saving: 00:00.08)
+
+Fra:524 Mem:171.58M (Peak 210.40M) | Time:00:00.43 | Rendering 1 / 16 samples
+Fra:524 Mem:171.58M (Peak 210.40M) | Time:00:02.12 | Rendering 16 / 16 samples
+Append frame 524
+Time: 00:02.31 (Saving: 00:00.06)
+
+Fra:525 Mem:171.58M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:525 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 525
+Time: 00:02.18 (Saving: 00:00.06)
+
+Fra:526 Mem:171.58M (Peak 210.40M) | Time:00:00.35 | Rendering 1 / 16 samples
+Fra:526 Mem:171.58M (Peak 210.40M) | Time:00:02.07 | Rendering 16 / 16 samples
+Append frame 526
+Time: 00:02.31 (Saving: 00:00.08)
+
+Fra:527 Mem:171.58M (Peak 210.40M) | Time:00:00.51 | Rendering 1 / 16 samples
+Fra:527 Mem:171.58M (Peak 210.40M) | Time:00:02.24 | Rendering 16 / 16 samples
+Append frame 527
+Time: 00:02.41 (Saving: 00:00.05)
+
+Fra:528 Mem:171.58M (Peak 210.40M) | Time:00:00.34 | Rendering 1 / 16 samples
+Fra:528 Mem:171.58M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 528
+Time: 00:02.18 (Saving: 00:00.06)
+
+Fra:529 Mem:171.58M (Peak 210.40M) | Time:00:00.34 | Rendering 1 / 16 samples
+Fra:529 Mem:171.58M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 529
+Time: 00:02.21 (Saving: 00:00.07)
+
+Fra:530 Mem:171.58M (Peak 210.40M) | Time:00:00.40 | Rendering 1 / 16 samples
+Fra:530 Mem:171.58M (Peak 210.40M) | Time:00:02.12 | Rendering 16 / 16 samples
+Append frame 530
+Time: 00:02.36 (Saving: 00:00.08)
+
+Fra:531 Mem:171.58M (Peak 210.40M) | Time:00:00.47 | Rendering 1 / 16 samples
+Fra:531 Mem:171.58M (Peak 210.40M) | Time:00:02.17 | Rendering 16 / 16 samples
+Append frame 531
+Time: 00:02.39 (Saving: 00:00.07)
+
+Fra:532 Mem:171.58M (Peak 210.40M) | Time:00:00.41 | Rendering 1 / 16 samples
+Fra:532 Mem:171.58M (Peak 210.40M) | Time:00:02.15 | Rendering 16 / 16 samples
+Append frame 532
+Time: 00:02.34 (Saving: 00:00.07)
+
+Fra:533 Mem:171.58M (Peak 210.40M) | Time:00:00.37 | Rendering 1 / 16 samples
+Fra:533 Mem:171.58M (Peak 210.40M) | Time:00:02.09 | Rendering 16 / 16 samples
+Append frame 533
+Time: 00:02.31 (Saving: 00:00.07)
+
+Fra:534 Mem:171.58M (Peak 210.40M) | Time:00:00.39 | Rendering 1 / 16 samples
+Fra:534 Mem:171.58M (Peak 210.40M) | Time:00:02.07 | Rendering 16 / 16 samples
+Append frame 534
+Time: 00:02.25 (Saving: 00:00.06)
+
+Fra:535 Mem:171.58M (Peak 210.40M) | Time:00:00.37 | Rendering 1 / 16 samples
+Fra:535 Mem:171.58M (Peak 210.40M) | Time:00:02.09 | Rendering 16 / 16 samples
+Append frame 535
+Time: 00:02.29 (Saving: 00:00.07)
+
+Fra:536 Mem:171.58M (Peak 210.40M) | Time:00:00.39 | Rendering 1 / 16 samples
+Fra:536 Mem:171.58M (Peak 210.40M) | Time:00:02.07 | Rendering 16 / 16 samples
+Append frame 536
+Time: 00:02.28 (Saving: 00:00.07)
+
+Fra:537 Mem:171.58M (Peak 210.40M) | Time:00:00.46 | Rendering 1 / 16 samples
+Fra:537 Mem:171.58M (Peak 210.40M) | Time:00:02.24 | Rendering 16 / 16 samples
+Append frame 537
+Time: 00:02.44 (Saving: 00:00.07)
+
+Fra:538 Mem:171.58M (Peak 210.40M) | Time:00:00.38 | Rendering 1 / 16 samples
+Fra:538 Mem:171.58M (Peak 210.40M) | Time:00:02.12 | Rendering 16 / 16 samples
+Append frame 538
+Time: 00:02.31 (Saving: 00:00.06)
+
+Fra:539 Mem:171.58M (Peak 210.40M) | Time:00:00.37 | Rendering 1 / 16 samples
+Fra:539 Mem:171.58M (Peak 210.40M) | Time:00:02.03 | Rendering 16 / 16 samples
+Append frame 539
+Time: 00:02.23 (Saving: 00:00.07)
+
+Fra:540 Mem:171.58M (Peak 210.40M) | Time:00:00.37 | Rendering 1 / 16 samples
+Fra:540 Mem:171.58M (Peak 210.40M) | Time:00:02.07 | Rendering 16 / 16 samples
+Append frame 540
+Time: 00:02.27 (Saving: 00:00.06)
+
+Fra:541 Mem:171.58M (Peak 210.40M) | Time:00:00.38 | Rendering 1 / 16 samples
+Fra:541 Mem:171.58M (Peak 210.40M) | Time:00:02.04 | Rendering 16 / 16 samples
+Append frame 541
+Time: 00:02.23 (Saving: 00:00.06)
+
+Fra:542 Mem:171.58M (Peak 210.40M) | Time:00:00.39 | Rendering 1 / 16 samples
+Fra:542 Mem:171.58M (Peak 210.40M) | Time:00:02.06 | Rendering 16 / 16 samples
+Append frame 542
+Time: 00:02.27 (Saving: 00:00.07)
+
+Fra:543 Mem:171.58M (Peak 210.40M) | Time:00:00.46 | Rendering 1 / 16 samples
+Fra:543 Mem:171.58M (Peak 210.40M) | Time:00:02.18 | Rendering 16 / 16 samples
+Append frame 543
+Time: 00:02.37 (Saving: 00:00.07)
+
+Fra:544 Mem:171.58M (Peak 210.40M) | Time:00:00.40 | Rendering 1 / 16 samples
+Fra:544 Mem:171.58M (Peak 210.40M) | Time:00:02.09 | Rendering 16 / 16 samples
+Append frame 544
+Time: 00:02.28 (Saving: 00:00.06)
+
+Fra:545 Mem:171.58M (Peak 210.40M) | Time:00:00.35 | Rendering 1 / 16 samples
+Fra:545 Mem:171.58M (Peak 210.40M) | Time:00:02.06 | Rendering 16 / 16 samples
+Append frame 545
+Time: 00:02.24 (Saving: 00:00.06)
+
+Fra:546 Mem:171.58M (Peak 210.40M) | Time:00:00.36 | Rendering 1 / 16 samples
+Fra:546 Mem:171.58M (Peak 210.40M) | Time:00:02.05 | Rendering 16 / 16 samples
+Append frame 546
+Time: 00:02.24 (Saving: 00:00.06)
+
+Fra:547 Mem:171.58M (Peak 210.40M) | Time:00:00.37 | Rendering 1 / 16 samples
+Fra:547 Mem:171.58M (Peak 210.40M) | Time:00:02.07 | Rendering 16 / 16 samples
+Append frame 547
+Time: 00:02.26 (Saving: 00:00.06)
+
+Fra:548 Mem:171.58M (Peak 210.40M) | Time:00:00.37 | Rendering 1 / 16 samples
+Fra:548 Mem:171.58M (Peak 210.40M) | Time:00:02.10 | Rendering 16 / 16 samples
+Append frame 548
+Time: 00:02.32 (Saving: 00:00.07)
+
+Fra:549 Mem:171.58M (Peak 210.40M) | Time:00:00.38 | Rendering 1 / 16 samples
+Fra:549 Mem:171.58M (Peak 210.40M) | Time:00:02.08 | Rendering 16 / 16 samples
+Append frame 549
+Time: 00:02.28 (Saving: 00:00.07)
+
+Fra:550 Mem:171.58M (Peak 210.40M) | Time:00:00.39 | Rendering 1 / 16 samples
+Fra:550 Mem:171.58M (Peak 210.40M) | Time:00:02.07 | Rendering 16 / 16 samples
+Append frame 550
+Time: 00:02.26 (Saving: 00:00.07)
+
+Fra:551 Mem:171.58M (Peak 210.40M) | Time:00:00.35 | Rendering 1 / 16 samples
+Fra:551 Mem:171.58M (Peak 210.40M) | Time:00:02.04 | Rendering 16 / 16 samples
+Append frame 551
+Time: 00:02.23 (Saving: 00:00.07)
+
+Fra:552 Mem:171.58M (Peak 210.40M) | Time:00:00.38 | Rendering 1 / 16 samples
+Fra:552 Mem:171.58M (Peak 210.40M) | Time:00:02.07 | Rendering 16 / 16 samples
+Append frame 552
+Time: 00:02.25 (Saving: 00:00.06)
+
+Fra:553 Mem:171.58M (Peak 210.40M) | Time:00:00.35 | Rendering 1 / 16 samples
+Fra:553 Mem:171.58M (Peak 210.40M) | Time:00:02.07 | Rendering 16 / 16 samples
+Append frame 553
+Time: 00:02.26 (Saving: 00:00.06)
+
+Fra:554 Mem:171.58M (Peak 210.40M) | Time:00:00.34 | Rendering 1 / 16 samples
+Fra:554 Mem:171.58M (Peak 210.40M) | Time:00:02.09 | Rendering 16 / 16 samples
+Append frame 554
+Time: 00:02.27 (Saving: 00:00.06)
+
+Fra:555 Mem:171.58M (Peak 210.40M) | Time:00:00.34 | Rendering 1 / 16 samples
+Fra:555 Mem:171.58M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 555
+Time: 00:02.19 (Saving: 00:00.06)
+
+Fra:556 Mem:171.58M (Peak 210.40M) | Time:00:00.34 | Rendering 1 / 16 samples
+Fra:556 Mem:171.58M (Peak 210.40M) | Time:00:02.04 | Rendering 16 / 16 samples
+Append frame 556
+Time: 00:02.20 (Saving: 00:00.05)
+
+Fra:557 Mem:171.58M (Peak 210.40M) | Time:00:00.31 | Rendering 1 / 16 samples
+Fra:557 Mem:171.58M (Peak 210.40M) | Time:00:02.04 | Rendering 16 / 16 samples
+Append frame 557
+Time: 00:02.23 (Saving: 00:00.06)
+
+Fra:558 Mem:171.58M (Peak 210.40M) | Time:00:00.34 | Rendering 1 / 16 samples
+Fra:558 Mem:171.58M (Peak 210.40M) | Time:00:02.06 | Rendering 16 / 16 samples
+Append frame 558
+Time: 00:02.23 (Saving: 00:00.05)
+
+Fra:559 Mem:171.58M (Peak 210.40M) | Time:00:00.31 | Rendering 1 / 16 samples
+Fra:559 Mem:171.58M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 559
+Time: 00:02.15 (Saving: 00:00.05)
+
+Fra:560 Mem:171.58M (Peak 210.40M) | Time:00:00.31 | Rendering 1 / 16 samples
+Fra:560 Mem:171.58M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 560
+Time: 00:02.15 (Saving: 00:00.05)
+
+Fra:561 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:561 Mem:171.58M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 561
+Time: 00:02.16 (Saving: 00:00.04)
+
+Fra:562 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:562 Mem:171.58M (Peak 210.40M) | Time:00:01.94 | Rendering 16 / 16 samples
+Append frame 562
+Time: 00:02.09 (Saving: 00:00.05)
+
+Fra:563 Mem:171.58M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:563 Mem:171.58M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 563
+Time: 00:02.13 (Saving: 00:00.05)
+
+Fra:564 Mem:171.58M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:564 Mem:171.58M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 564
+Time: 00:02.13 (Saving: 00:00.05)
+
+Fra:565 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:565 Mem:171.58M (Peak 210.40M) | Time:00:01.96 | Rendering 16 / 16 samples
+Append frame 565
+Time: 00:02.11 (Saving: 00:00.04)
+
+Fra:566 Mem:171.58M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:566 Mem:171.58M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 566
+Time: 00:02.12 (Saving: 00:00.05)
+
+Fra:567 Mem:171.58M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:567 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 567
+Time: 00:02.17 (Saving: 00:00.05)
+
+Fra:568 Mem:171.58M (Peak 210.40M) | Time:00:00.30 | Rendering 1 / 16 samples
+Fra:568 Mem:171.58M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 568
+Time: 00:02.12 (Saving: 00:00.05)
+
+Fra:569 Mem:171.58M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:569 Mem:171.58M (Peak 210.40M) | Time:00:01.95 | Rendering 16 / 16 samples
+Append frame 569
+Time: 00:02.09 (Saving: 00:00.04)
+
+Fra:570 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:570 Mem:171.58M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 570
+Time: 00:02.13 (Saving: 00:00.05)
+
+Fra:571 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:571 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 571
+Time: 00:02.15 (Saving: 00:00.05)
+
+Fra:572 Mem:171.58M (Peak 210.40M) | Time:00:00.30 | Rendering 1 / 16 samples
+Fra:572 Mem:171.58M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 572
+Time: 00:02.17 (Saving: 00:00.05)
+
+Fra:573 Mem:171.58M (Peak 210.40M) | Time:00:00.30 | Rendering 1 / 16 samples
+Fra:573 Mem:171.58M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 573
+Time: 00:02.17 (Saving: 00:00.05)
+
+Fra:574 Mem:171.58M (Peak 210.40M) | Time:00:00.30 | Rendering 1 / 16 samples
+Fra:574 Mem:171.58M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 574
+Time: 00:02.14 (Saving: 00:00.05)
+
+Fra:575 Mem:171.58M (Peak 210.40M) | Time:00:00.30 | Rendering 1 / 16 samples
+Fra:575 Mem:171.58M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 575
+Time: 00:02.13 (Saving: 00:00.05)
+
+Fra:576 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:576 Mem:171.58M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 576
+Time: 00:02.16 (Saving: 00:00.05)
+
+Fra:577 Mem:171.58M (Peak 210.40M) | Time:00:00.30 | Rendering 1 / 16 samples
+Fra:577 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 577
+Time: 00:02.17 (Saving: 00:00.05)
+
+Fra:578 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:578 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 578
+Time: 00:02.15 (Saving: 00:00.05)
+
+Fra:579 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:579 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 579
+Time: 00:02.15 (Saving: 00:00.05)
+
+Fra:580 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:580 Mem:171.58M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 580
+Time: 00:02.13 (Saving: 00:00.04)
+
+Fra:581 Mem:171.58M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:581 Mem:171.58M (Peak 210.40M) | Time:00:01.96 | Rendering 16 / 16 samples
+Append frame 581
+Time: 00:02.11 (Saving: 00:00.04)
+
+Fra:582 Mem:171.58M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:582 Mem:171.58M (Peak 210.40M) | Time:00:01.95 | Rendering 16 / 16 samples
+Append frame 582
+Time: 00:02.11 (Saving: 00:00.05)
+
+Fra:583 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:583 Mem:171.58M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 583
+Time: 00:02.16 (Saving: 00:00.05)
+
+Fra:584 Mem:171.58M (Peak 210.40M) | Time:00:00.30 | Rendering 1 / 16 samples
+Fra:584 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 584
+Time: 00:02.18 (Saving: 00:00.06)
+
+Fra:585 Mem:171.58M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:585 Mem:171.58M (Peak 210.40M) | Time:00:02.06 | Rendering 16 / 16 samples
+Append frame 585
+Time: 00:02.26 (Saving: 00:00.07)
+
+Fra:586 Mem:171.58M (Peak 210.40M) | Time:00:00.38 | Rendering 1 / 16 samples
+Fra:586 Mem:171.58M (Peak 210.40M) | Time:00:02.10 | Rendering 16 / 16 samples
+Append frame 586
+Time: 00:02.27 (Saving: 00:00.06)
+
+Fra:587 Mem:171.58M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:587 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 587
+Time: 00:02.17 (Saving: 00:00.06)
+
+Fra:588 Mem:171.58M (Peak 210.40M) | Time:00:00.35 | Rendering 1 / 16 samples
+Fra:588 Mem:171.58M (Peak 210.40M) | Time:00:02.06 | Rendering 16 / 16 samples
+Append frame 588
+Time: 00:02.22 (Saving: 00:00.05)
+
+Fra:589 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:589 Mem:171.58M (Peak 210.40M) | Time:00:02.04 | Rendering 16 / 16 samples
+Append frame 589
+Time: 00:02.21 (Saving: 00:00.05)
+
+Fra:590 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:590 Mem:171.58M (Peak 210.40M) | Time:00:02.04 | Rendering 16 / 16 samples
+Append frame 590
+Time: 00:02.20 (Saving: 00:00.05)
+
+Fra:591 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:591 Mem:171.58M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 591
+Time: 00:02.17 (Saving: 00:00.06)
+
+Fra:592 Mem:171.58M (Peak 210.40M) | Time:00:00.35 | Rendering 1 / 16 samples
+Fra:592 Mem:171.58M (Peak 210.40M) | Time:00:02.06 | Rendering 16 / 16 samples
+Append frame 592
+Time: 00:02.23 (Saving: 00:00.06)
+
+Fra:593 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:593 Mem:171.58M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 593
+Time: 00:02.15 (Saving: 00:00.05)
+
+Fra:594 Mem:171.58M (Peak 210.40M) | Time:00:00.31 | Rendering 1 / 16 samples
+Fra:594 Mem:171.58M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 594
+Time: 00:02.19 (Saving: 00:00.06)
+
+Fra:595 Mem:171.58M (Peak 210.40M) | Time:00:00.35 | Rendering 1 / 16 samples
+Fra:595 Mem:171.58M (Peak 210.40M) | Time:00:02.03 | Rendering 16 / 16 samples
+Append frame 595
+Time: 00:02.21 (Saving: 00:00.06)
+
+Fra:596 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:596 Mem:171.58M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 596
+Time: 00:02.20 (Saving: 00:00.06)
+
+Fra:597 Mem:171.58M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:597 Mem:171.58M (Peak 210.40M) | Time:00:02.05 | Rendering 16 / 16 samples
+Append frame 597
+Time: 00:02.25 (Saving: 00:00.06)
+
+Fra:598 Mem:171.58M (Peak 210.40M) | Time:00:00.37 | Rendering 1 / 16 samples
+Fra:598 Mem:171.58M (Peak 210.40M) | Time:00:02.04 | Rendering 16 / 16 samples
+Append frame 598
+Time: 00:02.22 (Saving: 00:00.06)
+
+Fra:599 Mem:171.58M (Peak 210.40M) | Time:00:00.31 | Rendering 1 / 16 samples
+Fra:599 Mem:171.58M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 599
+Time: 00:02.20 (Saving: 00:00.06)
+
+Fra:600 Mem:171.58M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:600 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 600
+Time: 00:02.16 (Saving: 00:00.05)
+
+Fra:601 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:601 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 601
+Time: 00:02.15 (Saving: 00:00.05)
+
+Fra:602 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:602 Mem:171.58M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 602
+Time: 00:02.17 (Saving: 00:00.06)
+
+Fra:603 Mem:171.58M (Peak 210.40M) | Time:00:00.37 | Rendering 1 / 16 samples
+Fra:603 Mem:171.58M (Peak 210.40M) | Time:00:02.09 | Rendering 16 / 16 samples
+Append frame 603
+Time: 00:02.23 (Saving: 00:00.04)
+
+Fra:604 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:604 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 604
+Time: 00:02.15 (Saving: 00:00.05)
+
+Fra:605 Mem:171.58M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:605 Mem:171.58M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 605
+Time: 00:02.11 (Saving: 00:00.04)
+
+Fra:606 Mem:171.58M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:606 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 606
+Time: 00:02.15 (Saving: 00:00.05)
+
+Fra:607 Mem:171.58M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:607 Mem:171.58M (Peak 210.40M) | Time:00:01.96 | Rendering 16 / 16 samples
+Append frame 607
+Time: 00:02.13 (Saving: 00:00.05)
+
+Fra:608 Mem:171.58M (Peak 210.40M) | Time:00:00.30 | Rendering 1 / 16 samples
+Fra:608 Mem:171.58M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 608
+Time: 00:02.14 (Saving: 00:00.05)
+
+Fra:609 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:609 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 609
+Time: 00:02.15 (Saving: 00:00.05)
+
+Fra:610 Mem:171.58M (Peak 210.40M) | Time:00:00.30 | Rendering 1 / 16 samples
+Fra:610 Mem:171.58M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 610
+Time: 00:02.13 (Saving: 00:00.05)
+
+Fra:611 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:611 Mem:171.58M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 611
+Time: 00:02.13 (Saving: 00:00.05)
+
+Fra:612 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:612 Mem:171.58M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 612
+Time: 00:02.16 (Saving: 00:00.06)
+
+Fra:613 Mem:171.58M (Peak 210.40M) | Time:00:00.35 | Rendering 1 / 16 samples
+Fra:613 Mem:171.58M (Peak 210.40M) | Time:00:02.05 | Rendering 16 / 16 samples
+Append frame 613
+Time: 00:02.23 (Saving: 00:00.06)
+
+Fra:614 Mem:171.58M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:614 Mem:171.58M (Peak 210.40M) | Time:00:02.04 | Rendering 16 / 16 samples
+Append frame 614
+Time: 00:02.22 (Saving: 00:00.06)
+
+Fra:615 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:615 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 615
+Time: 00:02.18 (Saving: 00:00.05)
+
+Fra:616 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:616 Mem:171.58M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 616
+Time: 00:02.18 (Saving: 00:00.06)
+
+Fra:617 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:617 Mem:171.58M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 617
+Time: 00:02.18 (Saving: 00:00.06)
+
+Fra:618 Mem:171.58M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:618 Mem:171.58M (Peak 210.40M) | Time:00:02.06 | Rendering 16 / 16 samples
+Append frame 618
+Time: 00:02.22 (Saving: 00:00.05)
+
+Fra:619 Mem:171.58M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:619 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 619
+Time: 00:02.17 (Saving: 00:00.05)
+
+Fra:620 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:620 Mem:171.58M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 620
+Time: 00:02.18 (Saving: 00:00.05)
+
+Fra:621 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:621 Mem:171.58M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 621
+Time: 00:02.17 (Saving: 00:00.05)
+
+Fra:622 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:622 Mem:171.58M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 622
+Time: 00:02.15 (Saving: 00:00.05)
+
+Fra:623 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:623 Mem:171.58M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 623
+Time: 00:02.18 (Saving: 00:00.05)
+
+Fra:624 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:624 Mem:171.58M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 624
+Time: 00:02.17 (Saving: 00:00.05)
+
+Fra:625 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:625 Mem:171.58M (Peak 210.40M) | Time:00:01.94 | Rendering 16 / 16 samples
+Append frame 625
+Time: 00:02.10 (Saving: 00:00.05)
+
+Fra:626 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:626 Mem:171.58M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 626
+Time: 00:02.13 (Saving: 00:00.05)
+
+Fra:627 Mem:171.58M (Peak 210.40M) | Time:00:00.31 | Rendering 1 / 16 samples
+Fra:627 Mem:171.58M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 627
+Time: 00:02.18 (Saving: 00:00.05)
+
+Fra:628 Mem:171.58M (Peak 210.40M) | Time:00:00.30 | Rendering 1 / 16 samples
+Fra:628 Mem:171.58M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 628
+Time: 00:02.14 (Saving: 00:00.05)
+
+Fra:629 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:629 Mem:171.58M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 629
+Time: 00:02.12 (Saving: 00:00.05)
+
+Fra:630 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:630 Mem:171.58M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 630
+Time: 00:02.14 (Saving: 00:00.05)
+
+Fra:631 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:631 Mem:171.58M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 631
+Time: 00:02.14 (Saving: 00:00.05)
+
+Fra:632 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:632 Mem:171.58M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 632
+Time: 00:02.20 (Saving: 00:00.06)
+
+Fra:633 Mem:171.58M (Peak 210.40M) | Time:00:00.37 | Rendering 1 / 16 samples
+Fra:633 Mem:171.58M (Peak 210.40M) | Time:00:02.06 | Rendering 16 / 16 samples
+Append frame 633
+Time: 00:02.28 (Saving: 00:00.07)
+
+Fra:634 Mem:171.58M (Peak 210.40M) | Time:00:00.43 | Rendering 1 / 16 samples
+Fra:634 Mem:171.58M (Peak 210.40M) | Time:00:02.11 | Rendering 16 / 16 samples
+Append frame 634
+Time: 00:02.29 (Saving: 00:00.06)
+
+Fra:635 Mem:171.58M (Peak 210.40M) | Time:00:00.34 | Rendering 1 / 16 samples
+Fra:635 Mem:171.58M (Peak 210.40M) | Time:00:02.05 | Rendering 16 / 16 samples
+Append frame 635
+Time: 00:02.22 (Saving: 00:00.06)
+
+Fra:636 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:636 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 636
+Time: 00:02.18 (Saving: 00:00.06)
+
+Fra:637 Mem:171.58M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:637 Mem:171.58M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 637
+Time: 00:02.22 (Saving: 00:00.07)
+
+Fra:638 Mem:171.58M (Peak 210.40M) | Time:00:00.36 | Rendering 1 / 16 samples
+Fra:638 Mem:171.58M (Peak 210.40M) | Time:00:02.06 | Rendering 16 / 16 samples
+Append frame 638
+Time: 00:02.24 (Saving: 00:00.06)
+
+Fra:639 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:639 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 639
+Time: 00:02.19 (Saving: 00:00.06)
+
+Fra:640 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:640 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 640
+Time: 00:02.17 (Saving: 00:00.06)
+
+Fra:641 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:641 Mem:171.58M (Peak 210.40M) | Time:00:02.03 | Rendering 16 / 16 samples
+Append frame 641
+Time: 00:02.20 (Saving: 00:00.06)
+
+Fra:642 Mem:171.58M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:642 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 642
+Time: 00:02.18 (Saving: 00:00.07)
+
+Fra:643 Mem:171.58M (Peak 210.40M) | Time:00:00.37 | Rendering 1 / 16 samples
+Fra:643 Mem:171.58M (Peak 210.40M) | Time:00:02.05 | Rendering 16 / 16 samples
+Append frame 643
+Time: 00:02.22 (Saving: 00:00.06)
+
+Fra:644 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:644 Mem:171.58M (Peak 210.40M) | Time:00:02.03 | Rendering 16 / 16 samples
+Append frame 644
+Time: 00:02.21 (Saving: 00:00.06)
+
+Fra:645 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:645 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 645
+Time: 00:02.18 (Saving: 00:00.06)
+
+Fra:646 Mem:171.58M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:646 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 646
+Time: 00:02.18 (Saving: 00:00.06)
+
+Fra:647 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:647 Mem:171.58M (Peak 210.40M) | Time:00:02.04 | Rendering 16 / 16 samples
+Append frame 647
+Time: 00:02.21 (Saving: 00:00.06)
+
+Fra:648 Mem:171.58M (Peak 210.40M) | Time:00:00.35 | Rendering 1 / 16 samples
+Fra:648 Mem:171.58M (Peak 210.40M) | Time:00:02.04 | Rendering 16 / 16 samples
+Append frame 648
+Time: 00:02.21 (Saving: 00:00.06)
+
+Fra:649 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:649 Mem:171.58M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 649
+Time: 00:02.16 (Saving: 00:00.05)
+
+Fra:650 Mem:171.58M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:650 Mem:171.58M (Peak 210.40M) | Time:00:01.96 | Rendering 16 / 16 samples
+Append frame 650
+Time: 00:02.12 (Saving: 00:00.06)
+
+Fra:651 Mem:171.58M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:651 Mem:171.58M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 651
+Time: 00:02.15 (Saving: 00:00.05)
+
+Fra:652 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:652 Mem:171.58M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 652
+Time: 00:02.17 (Saving: 00:00.05)
+
+Fra:653 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:653 Mem:171.58M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 653
+Time: 00:02.17 (Saving: 00:00.05)
+
+Fra:654 Mem:171.58M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:654 Mem:171.58M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 654
+Time: 00:02.11 (Saving: 00:00.04)
+
+Fra:655 Mem:171.58M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:655 Mem:171.58M (Peak 210.40M) | Time:00:01.95 | Rendering 16 / 16 samples
+Append frame 655
+Time: 00:02.09 (Saving: 00:00.04)
+
+Fra:656 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:656 Mem:171.58M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 656
+Time: 00:02.14 (Saving: 00:00.06)
+
+Fra:657 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:657 Mem:171.58M (Peak 210.40M) | Time:00:01.96 | Rendering 16 / 16 samples
+Append frame 657
+Time: 00:02.11 (Saving: 00:00.05)
+
+Fra:658 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:658 Mem:171.58M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 658
+Time: 00:02.16 (Saving: 00:00.05)
+
+Fra:659 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:659 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 659
+Time: 00:02.16 (Saving: 00:00.05)
+
+Fra:660 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:660 Mem:171.58M (Peak 210.40M) | Time:00:01.96 | Rendering 16 / 16 samples
+Append frame 660
+Time: 00:02.11 (Saving: 00:00.05)
+
+Fra:661 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:661 Mem:171.58M (Peak 210.40M) | Time:00:01.96 | Rendering 16 / 16 samples
+Append frame 661
+Time: 00:02.11 (Saving: 00:00.05)
+
+Fra:662 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:662 Mem:171.58M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 662
+Time: 00:02.14 (Saving: 00:00.05)
+
+Fra:663 Mem:171.58M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:663 Mem:171.58M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 663
+Time: 00:02.15 (Saving: 00:00.05)
+
+Fra:664 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:664 Mem:171.58M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 664
+Time: 00:02.16 (Saving: 00:00.05)
+
+Fra:665 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:665 Mem:171.58M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 665
+Time: 00:02.12 (Saving: 00:00.05)
+
+Fra:666 Mem:171.58M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:666 Mem:171.58M (Peak 210.40M) | Time:00:01.94 | Rendering 16 / 16 samples
+Append frame 666
+Time: 00:02.09 (Saving: 00:00.05)
+
+Fra:667 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:667 Mem:171.58M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 667
+Time: 00:02.17 (Saving: 00:00.05)
+
+Fra:668 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:668 Mem:171.58M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 668
+Time: 00:02.13 (Saving: 00:00.06)
+
+Fra:669 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:669 Mem:171.58M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 669
+Time: 00:02.13 (Saving: 00:00.05)
+
+Fra:670 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:670 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 670
+Time: 00:02.15 (Saving: 00:00.05)
+
+Fra:671 Mem:171.58M (Peak 210.40M) | Time:00:00.30 | Rendering 1 / 16 samples
+Fra:671 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 671
+Time: 00:02.16 (Saving: 00:00.05)
+
+Fra:672 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:672 Mem:171.58M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 672
+Time: 00:02.13 (Saving: 00:00.05)
+
+Fra:673 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:673 Mem:171.58M (Peak 210.40M) | Time:00:01.96 | Rendering 16 / 16 samples
+Append frame 673
+Time: 00:02.12 (Saving: 00:00.05)
+
+Fra:674 Mem:171.58M (Peak 210.40M) | Time:00:00.30 | Rendering 1 / 16 samples
+Fra:674 Mem:171.58M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 674
+Time: 00:02.13 (Saving: 00:00.05)
+
+Fra:675 Mem:171.58M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:675 Mem:171.58M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 675
+Time: 00:02.13 (Saving: 00:00.05)
+
+Fra:676 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:676 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 676
+Time: 00:02.14 (Saving: 00:00.05)
+
+Fra:677 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:677 Mem:171.58M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 677
+Time: 00:02.11 (Saving: 00:00.05)
+
+Fra:678 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:678 Mem:171.58M (Peak 210.40M) | Time:00:01.93 | Rendering 16 / 16 samples
+Append frame 678
+Time: 00:02.08 (Saving: 00:00.05)
+
+Fra:679 Mem:171.58M (Peak 210.40M) | Time:00:00.31 | Rendering 1 / 16 samples
+Fra:679 Mem:171.58M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 679
+Time: 00:02.17 (Saving: 00:00.05)
+
+Fra:680 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:680 Mem:171.58M (Peak 210.40M) | Time:00:01.96 | Rendering 16 / 16 samples
+Append frame 680
+Time: 00:02.11 (Saving: 00:00.05)
+
+Fra:681 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:681 Mem:171.58M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 681
+Time: 00:02.14 (Saving: 00:00.05)
+
+Fra:682 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:682 Mem:171.58M (Peak 210.40M) | Time:00:01.96 | Rendering 16 / 16 samples
+Append frame 682
+Time: 00:02.14 (Saving: 00:00.06)
+
+Fra:683 Mem:171.58M (Peak 210.40M) | Time:00:00.35 | Rendering 1 / 16 samples
+Fra:683 Mem:171.58M (Peak 210.40M) | Time:00:02.03 | Rendering 16 / 16 samples
+Append frame 683
+Time: 00:02.21 (Saving: 00:00.06)
+
+Fra:684 Mem:171.58M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:684 Mem:171.58M (Peak 210.40M) | Time:00:02.04 | Rendering 16 / 16 samples
+Append frame 684
+Time: 00:02.26 (Saving: 00:00.07)
+
+Fra:685 Mem:171.58M (Peak 210.40M) | Time:00:00.39 | Rendering 1 / 16 samples
+Fra:685 Mem:171.58M (Peak 210.40M) | Time:00:02.06 | Rendering 16 / 16 samples
+Append frame 685
+Time: 00:02.23 (Saving: 00:00.05)
+
+Fra:686 Mem:171.58M (Peak 210.40M) | Time:00:00.35 | Rendering 1 / 16 samples
+Fra:686 Mem:171.58M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 686
+Time: 00:02.19 (Saving: 00:00.05)
+
+Fra:687 Mem:171.58M (Peak 210.40M) | Time:00:00.34 | Rendering 1 / 16 samples
+Fra:687 Mem:171.58M (Peak 210.40M) | Time:00:02.04 | Rendering 16 / 16 samples
+Append frame 687
+Time: 00:02.21 (Saving: 00:00.06)
+
+Fra:688 Mem:171.58M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:688 Mem:171.58M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 688
+Time: 00:02.19 (Saving: 00:00.06)
+
+Fra:689 Mem:171.58M (Peak 210.40M) | Time:00:00.31 | Rendering 1 / 16 samples
+Fra:689 Mem:171.58M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 689
+Time: 00:02.18 (Saving: 00:00.07)
+
+Fra:690 Mem:171.58M (Peak 210.40M) | Time:00:00.37 | Rendering 1 / 16 samples
+Fra:690 Mem:171.58M (Peak 210.40M) | Time:00:02.05 | Rendering 16 / 16 samples
+Append frame 690
+Time: 00:02.22 (Saving: 00:00.06)
+
+Fra:691 Mem:171.58M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:691 Mem:171.58M (Peak 210.40M) | Time:00:02.06 | Rendering 16 / 16 samples
+Append frame 691
+Time: 00:02.24 (Saving: 00:00.06)
+
+Fra:692 Mem:171.58M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:692 Mem:171.58M (Peak 210.40M) | Time:00:02.03 | Rendering 16 / 16 samples
+Append frame 692
+Time: 00:02.21 (Saving: 00:00.06)
+
+Fra:693 Mem:171.58M (Peak 210.40M) | Time:00:00.35 | Rendering 1 / 16 samples
+Fra:693 Mem:171.58M (Peak 210.40M) | Time:00:02.05 | Rendering 16 / 16 samples
+Append frame 693
+Time: 00:02.21 (Saving: 00:00.06)
+
+Fra:694 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:694 Mem:171.58M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 694
+Time: 00:02.19 (Saving: 00:00.06)
+
+Fra:695 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:695 Mem:171.58M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 695
+Time: 00:02.19 (Saving: 00:00.06)
+
+Fra:696 Mem:171.58M (Peak 210.40M) | Time:00:00.31 | Rendering 1 / 16 samples
+Fra:696 Mem:171.58M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 696
+Time: 00:02.17 (Saving: 00:00.05)
+
+Fra:697 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:697 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 697
+Time: 00:02.17 (Saving: 00:00.05)
+
+Fra:698 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:698 Mem:171.58M (Peak 210.40M) | Time:00:02.05 | Rendering 16 / 16 samples
+Append frame 698
+Time: 00:02.21 (Saving: 00:00.05)
+
+Fra:699 Mem:171.58M (Peak 210.40M) | Time:00:00.30 | Rendering 1 / 16 samples
+Fra:699 Mem:171.58M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 699
+Time: 00:02.12 (Saving: 00:00.05)
+
+Fra:700 Mem:171.58M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:700 Mem:171.58M (Peak 210.40M) | Time:00:01.96 | Rendering 16 / 16 samples
+Append frame 700
+Time: 00:02.10 (Saving: 00:00.04)
+
+Fra:701 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:701 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 701
+Time: 00:02.14 (Saving: 00:00.05)
+
+Fra:702 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:702 Mem:171.58M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 702
+Time: 00:02.12 (Saving: 00:00.04)
+
+Fra:703 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:703 Mem:171.58M (Peak 210.40M) | Time:00:01.95 | Rendering 16 / 16 samples
+Append frame 703
+Time: 00:02.09 (Saving: 00:00.05)
+
+Fra:704 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:704 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 704
+Time: 00:02.15 (Saving: 00:00.05)
+
+Fra:705 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:705 Mem:171.58M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 705
+Time: 00:02.14 (Saving: 00:00.05)
+
+Fra:706 Mem:171.58M (Peak 210.40M) | Time:00:00.30 | Rendering 1 / 16 samples
+Fra:706 Mem:171.58M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 706
+Time: 00:02.14 (Saving: 00:00.05)
+
+Fra:707 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:707 Mem:171.58M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 707
+Time: 00:02.13 (Saving: 00:00.05)
+
+Fra:708 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:708 Mem:171.58M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 708
+Time: 00:02.14 (Saving: 00:00.05)
+
+Fra:709 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:709 Mem:171.58M (Peak 210.40M) | Time:00:02.03 | Rendering 16 / 16 samples
+Append frame 709
+Time: 00:02.20 (Saving: 00:00.05)
+
+Fra:710 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:710 Mem:171.58M (Peak 210.40M) | Time:00:01.96 | Rendering 16 / 16 samples
+Append frame 710
+Time: 00:02.11 (Saving: 00:00.05)
+
+Fra:711 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:711 Mem:171.58M (Peak 210.40M) | Time:00:01.95 | Rendering 16 / 16 samples
+Append frame 711
+Time: 00:02.10 (Saving: 00:00.05)
+
+Fra:712 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:712 Mem:171.58M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 712
+Time: 00:02.14 (Saving: 00:00.05)
+
+Fra:713 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:713 Mem:171.58M (Peak 210.40M) | Time:00:01.96 | Rendering 16 / 16 samples
+Append frame 713
+Time: 00:02.11 (Saving: 00:00.04)
+
+Fra:714 Mem:171.58M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:714 Mem:171.58M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 714
+Time: 00:02.13 (Saving: 00:00.04)
+
+Fra:715 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:715 Mem:171.58M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 715
+Time: 00:02.13 (Saving: 00:00.04)
+
+Fra:716 Mem:171.58M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:716 Mem:171.58M (Peak 210.40M) | Time:00:01.95 | Rendering 16 / 16 samples
+Append frame 716
+Time: 00:02.12 (Saving: 00:00.05)
+
+Fra:717 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:717 Mem:171.58M (Peak 210.40M) | Time:00:01.96 | Rendering 16 / 16 samples
+Append frame 717
+Time: 00:02.12 (Saving: 00:00.05)
+
+Fra:718 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:718 Mem:171.58M (Peak 210.40M) | Time:00:01.96 | Rendering 16 / 16 samples
+Append frame 718
+Time: 00:02.12 (Saving: 00:00.05)
+
+Fra:719 Mem:171.58M (Peak 210.40M) | Time:00:00.31 | Rendering 1 / 16 samples
+Fra:719 Mem:171.58M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 719
+Time: 00:02.19 (Saving: 00:00.05)
+
+Fra:720 Mem:171.58M (Peak 210.40M) | Time:00:00.30 | Rendering 1 / 16 samples
+Fra:720 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 720
+Time: 00:02.16 (Saving: 00:00.05)
+
+Fra:721 Mem:171.58M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:721 Mem:171.58M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 721
+Time: 00:02.13 (Saving: 00:00.05)
+
+Fra:722 Mem:171.58M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:722 Mem:171.58M (Peak 210.40M) | Time:00:01.96 | Rendering 16 / 16 samples
+Append frame 722
+Time: 00:02.12 (Saving: 00:00.05)
+
+Fra:723 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:723 Mem:171.58M (Peak 210.40M) | Time:00:01.95 | Rendering 16 / 16 samples
+Append frame 723
+Time: 00:02.10 (Saving: 00:00.04)
+
+Fra:724 Mem:171.58M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:724 Mem:171.58M (Peak 210.40M) | Time:00:01.95 | Rendering 16 / 16 samples
+Append frame 724
+Time: 00:02.14 (Saving: 00:00.06)
+
+Fra:725 Mem:171.58M (Peak 210.40M) | Time:00:00.35 | Rendering 1 / 16 samples
+Fra:725 Mem:171.58M (Peak 210.40M) | Time:00:02.06 | Rendering 16 / 16 samples
+Append frame 725
+Time: 00:02.20 (Saving: 00:00.05)
+
+Fra:726 Mem:171.58M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:726 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 726
+Time: 00:02.16 (Saving: 00:00.05)
+
+Fra:727 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:727 Mem:171.58M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 727
+Time: 00:02.14 (Saving: 00:00.05)
+
+Fra:728 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:728 Mem:171.58M (Peak 210.40M) | Time:00:01.96 | Rendering 16 / 16 samples
+Append frame 728
+Time: 00:02.11 (Saving: 00:00.05)
+
+Fra:729 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:729 Mem:171.58M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 729
+Time: 00:02.15 (Saving: 00:00.05)
+
+Fra:730 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:730 Mem:171.58M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 730
+Time: 00:02.18 (Saving: 00:00.07)
+
+Fra:731 Mem:171.58M (Peak 210.40M) | Time:00:00.37 | Rendering 1 / 16 samples
+Fra:731 Mem:171.58M (Peak 210.40M) | Time:00:02.05 | Rendering 16 / 16 samples
+Append frame 731
+Time: 00:02.22 (Saving: 00:00.06)
+
+Fra:732 Mem:171.58M (Peak 210.40M) | Time:00:00.34 | Rendering 1 / 16 samples
+Fra:732 Mem:171.58M (Peak 210.40M) | Time:00:02.05 | Rendering 16 / 16 samples
+Append frame 732
+Time: 00:02.23 (Saving: 00:00.06)
+
+Fra:733 Mem:171.58M (Peak 210.40M) | Time:00:00.35 | Rendering 1 / 16 samples
+Fra:733 Mem:171.58M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 733
+Time: 00:02.19 (Saving: 00:00.05)
+
+Fra:734 Mem:171.58M (Peak 210.40M) | Time:00:00.31 | Rendering 1 / 16 samples
+Fra:734 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 734
+Time: 00:02.16 (Saving: 00:00.05)
+
+Fra:735 Mem:171.58M (Peak 210.40M) | Time:00:00.30 | Rendering 1 / 16 samples
+Fra:735 Mem:171.58M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 735
+Time: 00:02.17 (Saving: 00:00.05)
+
+Fra:736 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:736 Mem:171.58M (Peak 210.40M) | Time:00:02.07 | Rendering 16 / 16 samples
+Append frame 736
+Time: 00:02.23 (Saving: 00:00.06)
+
+Fra:737 Mem:171.58M (Peak 210.40M) | Time:00:00.31 | Rendering 1 / 16 samples
+Fra:737 Mem:171.58M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 737
+Time: 00:02.14 (Saving: 00:00.05)
+
+Fra:738 Mem:171.58M (Peak 210.40M) | Time:00:00.31 | Rendering 1 / 16 samples
+Fra:738 Mem:171.58M (Peak 210.40M) | Time:00:02.03 | Rendering 16 / 16 samples
+Append frame 738
+Time: 00:02.19 (Saving: 00:00.05)
+
+Fra:739 Mem:171.58M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:739 Mem:171.58M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 739
+Time: 00:02.19 (Saving: 00:00.06)
+
+Fra:740 Mem:171.58M (Peak 210.40M) | Time:00:00.37 | Rendering 1 / 16 samples
+Fra:740 Mem:171.58M (Peak 210.40M) | Time:00:02.05 | Rendering 16 / 16 samples
+Append frame 740
+Time: 00:02.22 (Saving: 00:00.06)
+
+Fra:741 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:741 Mem:171.58M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 741
+Time: 00:02.14 (Saving: 00:00.05)
+
+Fra:742 Mem:171.58M (Peak 210.40M) | Time:00:00.31 | Rendering 1 / 16 samples
+Fra:742 Mem:171.58M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 742
+Time: 00:02.14 (Saving: 00:00.05)
+
+Fra:743 Mem:171.58M (Peak 210.40M) | Time:00:00.30 | Rendering 1 / 16 samples
+Fra:743 Mem:171.58M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 743
+Time: 00:02.14 (Saving: 00:00.05)
+
+Fra:744 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:744 Mem:171.58M (Peak 210.40M) | Time:00:02.03 | Rendering 16 / 16 samples
+Append frame 744
+Time: 00:02.20 (Saving: 00:00.05)
+
+Fra:745 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:745 Mem:171.58M (Peak 210.40M) | Time:00:02.06 | Rendering 16 / 16 samples
+Append frame 745
+Time: 00:02.21 (Saving: 00:00.05)
+
+Fra:746 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:746 Mem:171.58M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 746
+Time: 00:02.15 (Saving: 00:00.04)
+
+Fra:747 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:747 Mem:171.58M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 747
+Time: 00:02.12 (Saving: 00:00.05)
+
+Fra:748 Mem:171.58M (Peak 210.40M) | Time:00:00.30 | Rendering 1 / 16 samples
+Fra:748 Mem:171.58M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 748
+Time: 00:02.13 (Saving: 00:00.05)
+
+Fra:749 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:749 Mem:171.58M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 749
+Time: 00:02.12 (Saving: 00:00.05)
+
+Fra:750 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:750 Mem:171.58M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 750
+Time: 00:02.13 (Saving: 00:00.05)
+
+Fra:751 Mem:171.58M (Peak 210.40M) | Time:00:00.30 | Rendering 1 / 16 samples
+Fra:751 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 751
+Time: 00:02.15 (Saving: 00:00.06)
+
+Fra:752 Mem:171.58M (Peak 210.40M) | Time:00:00.30 | Rendering 1 / 16 samples
+Fra:752 Mem:171.58M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 752
+Time: 00:02.18 (Saving: 00:00.05)
+
+Fra:753 Mem:171.58M (Peak 210.40M) | Time:00:00.30 | Rendering 1 / 16 samples
+Fra:753 Mem:171.58M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 753
+Time: 00:02.14 (Saving: 00:00.05)
+
+Fra:754 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:754 Mem:171.58M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 754
+Time: 00:02.12 (Saving: 00:00.05)
+
+Fra:755 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:755 Mem:171.58M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 755
+Time: 00:02.12 (Saving: 00:00.05)
+
+Fra:756 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:756 Mem:171.58M (Peak 210.40M) | Time:00:01.96 | Rendering 16 / 16 samples
+Append frame 756
+Time: 00:02.11 (Saving: 00:00.05)
+
+Fra:757 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:757 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 757
+Time: 00:02.17 (Saving: 00:00.05)
+
+Fra:758 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:758 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 758
+Time: 00:02.15 (Saving: 00:00.05)
+
+Fra:759 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:759 Mem:171.58M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 759
+Time: 00:02.15 (Saving: 00:00.05)
+
+Fra:760 Mem:171.58M (Peak 210.40M) | Time:00:00.30 | Rendering 1 / 16 samples
+Fra:760 Mem:171.58M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 760
+Time: 00:02.12 (Saving: 00:00.05)
+
+Fra:761 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:761 Mem:171.58M (Peak 210.40M) | Time:00:01.96 | Rendering 16 / 16 samples
+Append frame 761
+Time: 00:02.11 (Saving: 00:00.05)
+
+Fra:762 Mem:171.58M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:762 Mem:171.58M (Peak 210.40M) | Time:00:02.01 | Rendering 16 / 16 samples
+Append frame 762
+Time: 00:02.16 (Saving: 00:00.04)
+
+Fra:763 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:763 Mem:171.58M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 763
+Time: 00:02.13 (Saving: 00:00.05)
+
+Fra:764 Mem:171.58M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:764 Mem:171.58M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 764
+Time: 00:02.11 (Saving: 00:00.04)
+
+Fra:765 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:765 Mem:171.58M (Peak 210.40M) | Time:00:01.94 | Rendering 16 / 16 samples
+Append frame 765
+Time: 00:02.09 (Saving: 00:00.05)
+
+Fra:766 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:766 Mem:171.58M (Peak 210.40M) | Time:00:02.03 | Rendering 16 / 16 samples
+Append frame 766
+Time: 00:02.19 (Saving: 00:00.05)
+
+Fra:767 Mem:171.58M (Peak 210.40M) | Time:00:00.30 | Rendering 1 / 16 samples
+Fra:767 Mem:171.58M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 767
+Time: 00:02.13 (Saving: 00:00.05)
+
+Fra:768 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:768 Mem:171.58M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 768
+Time: 00:02.13 (Saving: 00:00.05)
+
+Fra:769 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:769 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 769
+Time: 00:02.16 (Saving: 00:00.05)
+
+Fra:770 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:770 Mem:171.58M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 770
+Time: 00:02.17 (Saving: 00:00.05)
+
+Fra:771 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:771 Mem:171.58M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 771
+Time: 00:02.15 (Saving: 00:00.06)
+
+Fra:772 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:772 Mem:171.58M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 772
+Time: 00:02.15 (Saving: 00:00.05)
+
+Fra:773 Mem:171.58M (Peak 210.40M) | Time:00:00.30 | Rendering 1 / 16 samples
+Fra:773 Mem:171.58M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 773
+Time: 00:02.14 (Saving: 00:00.05)
+
+Fra:774 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:774 Mem:171.58M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 774
+Time: 00:02.12 (Saving: 00:00.05)
+
+Fra:775 Mem:171.58M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:775 Mem:171.58M (Peak 210.40M) | Time:00:01.95 | Rendering 16 / 16 samples
+Append frame 775
+Time: 00:02.11 (Saving: 00:00.05)
+
+Fra:776 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:776 Mem:171.58M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 776
+Time: 00:02.14 (Saving: 00:00.04)
+
+Fra:777 Mem:171.58M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:777 Mem:171.58M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 777
+Time: 00:02.13 (Saving: 00:00.05)
+
+Fra:778 Mem:171.58M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:778 Mem:171.58M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 778
+Time: 00:02.12 (Saving: 00:00.04)
+
+Fra:779 Mem:171.58M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:779 Mem:171.58M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 779
+Time: 00:02.14 (Saving: 00:00.05)
+
+Fra:780 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:780 Mem:171.58M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 780
+Time: 00:02.14 (Saving: 00:00.05)
+
+Fra:781 Mem:171.58M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:781 Mem:171.58M (Peak 210.40M) | Time:00:01.96 | Rendering 16 / 16 samples
+Append frame 781
+Time: 00:02.11 (Saving: 00:00.05)
+
+Fra:782 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:782 Mem:171.58M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 782
+Time: 00:02.16 (Saving: 00:00.06)
+
+Fra:783 Mem:171.58M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:783 Mem:171.58M (Peak 210.40M) | Time:00:02.04 | Rendering 16 / 16 samples
+Append frame 783
+Time: 00:02.22 (Saving: 00:00.06)
+
+Fra:784 Mem:171.58M (Peak 210.40M) | Time:00:00.34 | Rendering 1 / 16 samples
+Fra:784 Mem:171.58M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 784
+Time: 00:02.18 (Saving: 00:00.06)
+
+Fra:785 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:785 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 785
+Time: 00:02.18 (Saving: 00:00.05)
+
+Fra:786 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:786 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 786
+Time: 00:02.16 (Saving: 00:00.05)
+
+Fra:787 Mem:171.58M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:787 Mem:171.58M (Peak 210.40M) | Time:00:02.03 | Rendering 16 / 16 samples
+Append frame 787
+Time: 00:02.20 (Saving: 00:00.06)
+
+Fra:788 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:788 Mem:171.58M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 788
+Time: 00:02.20 (Saving: 00:00.06)
+
+Fra:789 Mem:171.58M (Peak 210.40M) | Time:00:00.33 | Rendering 1 / 16 samples
+Fra:789 Mem:171.58M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 789
+Time: 00:02.20 (Saving: 00:00.07)
+
+Fra:790 Mem:171.58M (Peak 210.40M) | Time:00:00.36 | Rendering 1 / 16 samples
+Fra:790 Mem:171.58M (Peak 210.40M) | Time:00:02.04 | Rendering 16 / 16 samples
+Append frame 790
+Time: 00:02.22 (Saving: 00:00.06)
+
+Fra:791 Mem:171.58M (Peak 210.40M) | Time:00:00.30 | Rendering 1 / 16 samples
+Fra:791 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 791
+Time: 00:02.17 (Saving: 00:00.06)
+
+Fra:792 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:792 Mem:171.58M (Peak 210.40M) | Time:00:02.03 | Rendering 16 / 16 samples
+Append frame 792
+Time: 00:02.20 (Saving: 00:00.05)
+
+Fra:793 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:793 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 793
+Time: 00:02.17 (Saving: 00:00.06)
+
+Fra:794 Mem:171.58M (Peak 210.40M) | Time:00:00.32 | Rendering 1 / 16 samples
+Fra:794 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 794
+Time: 00:02.18 (Saving: 00:00.06)
+
+Fra:795 Mem:171.58M (Peak 210.40M) | Time:00:00.31 | Rendering 1 / 16 samples
+Fra:795 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 795
+Time: 00:02.17 (Saving: 00:00.05)
+
+Fra:796 Mem:171.58M (Peak 210.40M) | Time:00:00.31 | Rendering 1 / 16 samples
+Fra:796 Mem:171.58M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 796
+Time: 00:02.18 (Saving: 00:00.05)
+
+Fra:797 Mem:171.58M (Peak 210.40M) | Time:00:00.31 | Rendering 1 / 16 samples
+Fra:797 Mem:171.58M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 797
+Time: 00:02.14 (Saving: 00:00.05)
+
+Fra:798 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:798 Mem:171.58M (Peak 210.40M) | Time:00:01.96 | Rendering 16 / 16 samples
+Append frame 798
+Time: 00:02.11 (Saving: 00:00.05)
+
+Fra:799 Mem:171.58M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:799 Mem:171.58M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 799
+Time: 00:02.14 (Saving: 00:00.05)
+
+Fra:800 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:800 Mem:171.58M (Peak 210.40M) | Time:00:02.00 | Rendering 16 / 16 samples
+Append frame 800
+Time: 00:02.15 (Saving: 00:00.04)
+
+Fra:801 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:801 Mem:171.58M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 801
+Time: 00:02.13 (Saving: 00:00.05)
+
+Fra:802 Mem:171.58M (Peak 210.40M) | Time:00:00.27 | Rendering 1 / 16 samples
+Fra:802 Mem:171.58M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 802
+Time: 00:02.12 (Saving: 00:00.05)
+
+Fra:803 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:803 Mem:171.58M (Peak 210.40M) | Time:00:01.99 | Rendering 16 / 16 samples
+Append frame 803
+Time: 00:02.13 (Saving: 00:00.05)
+
+Fra:804 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:804 Mem:171.58M (Peak 210.40M) | Time:00:01.96 | Rendering 16 / 16 samples
+Append frame 804
+Time: 00:02.12 (Saving: 00:00.05)
+
+Fra:805 Mem:171.58M (Peak 210.40M) | Time:00:00.30 | Rendering 1 / 16 samples
+Fra:805 Mem:171.58M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 805
+Time: 00:02.13 (Saving: 00:00.05)
+
+Fra:806 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:806 Mem:171.58M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 806
+Time: 00:02.13 (Saving: 00:00.06)
+
+Fra:807 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:807 Mem:171.58M (Peak 210.40M) | Time:00:01.95 | Rendering 16 / 16 samples
+Append frame 807
+Time: 00:02.11 (Saving: 00:00.05)
+
+Fra:808 Mem:171.58M (Peak 210.40M) | Time:00:00.28 | Rendering 1 / 16 samples
+Fra:808 Mem:171.58M (Peak 210.40M) | Time:00:01.98 | Rendering 16 / 16 samples
+Append frame 808
+Time: 00:02.12 (Saving: 00:00.05)
+
+Fra:809 Mem:171.58M (Peak 210.40M) | Time:00:00.29 | Rendering 1 / 16 samples
+Fra:809 Mem:171.58M (Peak 210.40M) | Time:00:01.97 | Rendering 16 / 16 samples
+Append frame 809
+Time: 00:02.12 (Saving: 00:00.05)
+
+Fra:810 Mem:171.58M (Peak 210.40M) | Time:00:00.30 | Rendering 1 / 16 samples
+Fra:810 Mem:171.58M (Peak 210.40M) | Time:00:02.02 | Rendering 16 / 16 samples
+Append frame 810
+Time: 00:02.19 (Saving: 00:00.05)
+
+[tracer_blender] rendered 810 frames in 1827 s (2.25 s/frame) -> D:/OneDrive/work/Org/Forman/3DParts/tesla_valve/tesla_valve_flow_re400.mp4
+
+Blender quit
+11:50:25 blender exit 0 after 1829 s

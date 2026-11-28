@@ -1,0 +1,8 @@
+device: NVIDIA GeForce RTX 4090 cooperative launch: True
+mode: cooperative, 512 blocks
+Poiseuille W=20: dp/expected 1.0038, mean u/U 1.0019, peak/mean 1.4948, 30 us/step on 4800 nodes
+valve w=20: 35200 nodes, 35 us/step = 998 M node-updates/s, finite True, u_max 0.0208
+valve w=30: 79251 nodes, 63 us/step = 1255 M node-updates/s, finite True, u_max 0.0208
+valve w=40: 140771 nodes, 94 us/step = 1494 M node-updates/s, finite True, u_max 0.0208
+baseline Re 200 w=20 on GPU: Di 1.0101 Di_valve 1.0152, steps 100000/100000, converged True/True, 7 s for both directions
+SMOKE PASS

@@ -1,0 +1,46 @@
+{
+ "fps": 30,
+ "frames": 360,
+ "n_pool": 5000,
+ "rate_per_frame": 12.0,
+ "cross_s": 8.0,
+ "radius_mm": 0.3,
+ "substeps": 6,
+ "plate_mm": [
+  73.39443055459819,
+  27.972014366633477,
+  6.0
+ ],
+ "directions": {
+  "forward": {
+   "file": "runs/movie_r2_0004\\frames_forward.npz",
+   "seeded": 4320,
+   "exited": 1385,
+   "removed_stuck": 0,
+   "refused_steps": 0,
+   "slid_steps": 337669,
+   "pool_full_skips": 0,
+   "max_alive": 2936,
+   "scale_mm_per_s_per_lattice_u": 183.48607638649545,
+   "mean_speed_mm_s": 9.174303819324773,
+   "seconds": 5.8,
+   "positions_recorded": 663119,
+   "outside_channel_polygon": 0
+  },
+  "reverse": {
+   "file": "runs/movie_r2_0004\\frames_reverse.npz",
+   "seeded": 4320,
+   "exited": 1501,
+   "removed_stuck": 0,
+   "refused_steps": 0,
+   "slid_steps": 281278,
+   "pool_full_skips": 0,
+   "max_alive": 2823,
+   "scale_mm_per_s_per_lattice_u": 183.48607638649545,
+   "mean_speed_mm_s": 9.174303819324773,
+   "seconds": 5.3,
+   "positions_recorded": 653292,
+   "outside_channel_polygon": 0
+  }
+ }
+}

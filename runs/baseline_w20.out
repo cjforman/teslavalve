@@ -1,0 +1,55 @@
+params: {"n_stages": 4, "channel_w_mm": 3.0, "loop_angle_deg": 45.0, "arc_radius_mm": 4.5, "leg_mm": 6.0, "stage_pitch_mm": 24.0, "alternate": true, "wall_mm": 1.6, "channel_depth_mm": 4.0, "floor_mm": 2.0, "rim_mm": 7.0, "lead_mm": 12.0, "port_d_mm": 4.2, "port_well_d_mm": 6.0, "bolt_hole_d_mm": 3.1, "bolt_pitch_max_mm": 45.0, "quad_segs": 12}
+lattice 1125 x 182 cells, 39200 fluid, h 0.1500 mm
+Re 100.0 forward: U 0.0222, tau 0.5133, 39200 fluid cells
+  step 10000: dp -1.8185e-03
+  step 20000: dp 1.3799e-03
+  step 30000: dp 2.5625e-03
+  step 40000: dp 2.8909e-03
+  step 50000: dp 2.9545e-03
+  step 60000: dp 2.9574e-03
+  step 70000: dp 2.9514e-03
+  step 80000: dp 2.9469e-03
+  step 90000: dp 2.9447e-03
+  forward: dp 2.9433e-03 after 98000 steps in 95 s, converged, mass balance 0.9999, u_max 0.034
+Re 100.0 reverse: U 0.0222, tau 0.5133, 39200 fluid cells
+  step 10000: dp -1.6463e-03
+  step 20000: dp 1.3444e-03
+  step 30000: dp 2.5024e-03
+  step 40000: dp 2.8421e-03
+  step 50000: dp 2.9289e-03
+  step 60000: dp 2.9477e-03
+  step 70000: dp 2.9516e-03
+  step 80000: dp 2.9524e-03
+  step 90000: dp 2.9524e-03
+  reverse: dp 2.9519e-03 after 96000 steps in 77 s, converged, mass balance 0.9999, u_max 0.034
+Re 100.0: Di 1.0029  Di_valve 1.0057
+Re 200.0 forward: U 0.0314, tau 0.5094, 39200 fluid cells
+  step 10000: dp -3.3372e-03
+  step 20000: dp 9.2703e-04
+  step 30000: dp 2.4841e-03
+  step 40000: dp 2.9462e-03
+  step 50000: dp 3.0664e-03
+  step 60000: dp 3.0952e-03
+  step 70000: dp 3.0912e-03
+  step 80000: dp 3.0837e-03
+  step 90000: dp 3.0800e-03
+  step 100000: dp 3.0782e-03
+  forward: dp 3.0777e-03 after 103000 steps in 75 s, converged, mass balance 1.0001, u_max 0.048
+Re 200.0 reverse: U 0.0314, tau 0.5094, 39200 fluid cells
+  step 10000: dp -2.9637e-03
+  step 20000: dp 8.6360e-04
+  step 30000: dp 2.3949e-03
+  step 40000: dp 2.8709e-03
+  step 50000: dp 3.0306e-03
+  step 60000: dp 3.0902e-03
+  step 70000: dp 3.1025e-03
+  step 80000: dp 3.1044e-03
+  step 90000: dp 3.1036e-03
+  step 100000: dp 3.1030e-03
+  step 110000: dp 3.1030e-03
+  reverse: dp 3.1033e-03 after 111000 steps in 78 s, converged, mass balance 1.0000, u_max 0.048
+Re 200.0: Di 1.0083  Di_valve 1.0155
+Re      Di      Di_valve  fwd_conv rev_conv  steps(f/r)   s(f/r)
+100    1.0029  1.0057    True     True     98000/96000  95/77
+200    1.0083  1.0155    True     True     103000/111000  75/78
+total 327.7 s; results in baseline_w20

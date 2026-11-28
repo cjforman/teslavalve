@@ -1,0 +1,32 @@
+{
+ "movie": "D:/OneDrive/work/Org/Forman/3DParts\\tesla_valve\\tesla_valve_flow.mp4",
+ "render_seconds": 2248.4,
+ "command": [
+  "C:\\Program Files\\Blender Foundation\\Blender 4.3\\blender.exe",
+  "-b",
+  "--factory-startup",
+  "-P",
+  "D:\\Source\\TeslaValve\\tools\\tracer_blender.py",
+  "--",
+  "--stl",
+  "D:/OneDrive/work/Org/Forman/3DParts\\tesla_valve\\tesla_valve.stl",
+  "--lid",
+  "D:/OneDrive/work/Org/Forman/3DParts\\tesla_valve\\tesla_valve_lid.stl",
+  "--forward",
+  "D:\\Source\\TeslaValve\\runs\\movie\\frames_forward.npz",
+  "--reverse",
+  "D:\\Source\\TeslaValve\\runs\\movie\\frames_reverse.npz",
+  "--fields",
+  "D:\\Source\\TeslaValve\\runs\\movie\\fields.json",
+  "--out",
+  "D:/OneDrive/work/Org/Forman/3DParts\\tesla_valve\\tesla_valve_flow.mp4",
+  "--png-dir",
+  "D:\\Source\\TeslaValve\\runs\\movie",
+  "--title-frames",
+  "45",
+  "--samples",
+  "16",
+  "--resolution",
+  "1920x1080"
+ ]
+}

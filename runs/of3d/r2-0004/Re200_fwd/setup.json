@@ -1,0 +1,13 @@
+{
+ "Re": 200.0,
+ "direction": "fwd",
+ "inlet": "end_a",
+ "outlet": "end_b",
+ "u_mean": 0.09409783125043109,
+ "nu": 1e-06,
+ "inlet_faces": 240,
+ "profile_mean_check": 0.07167115756317899,
+ "duct_gradient": 0.37479472889014775,
+ "iterations": 2500,
+ "np": 10
+}

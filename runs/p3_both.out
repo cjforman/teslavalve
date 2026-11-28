@@ -1,0 +1,20 @@
+params: {"n_stages": 4, "channel_w_mm": 3.0, "loop_angle_deg": 45.0, "arc_radius_mm": 4.5, "leg_mm": 6.0, "stage_pitch_mm": 24.0, "alternate": true, "wall_mm": 1.6, "channel_depth_mm": 4.0, "floor_mm": 2.0, "rim_mm": 7.0, "lead_mm": 12.0, "port_d_mm": 4.2, "port_well_d_mm": 6.0, "bolt_hole_d_mm": 3.1, "bolt_pitch_max_mm": 45.0, "quad_segs": 12, "throat_w_mm": 2.0, "offset_mm": 2.0}
+lattice 925 x 182 cells, 36104 fluid, h 0.1500 mm
+Re 200.0 forward: U 0.0347, tau 0.5104, 36104 fluid cells
+  step 20000: dp 3.7657e-03 (spread in block 1.4e+00)
+  step 40000: dp 2.9522e-03 (spread in block 2.5e-01)
+  step 60000: dp 2.9123e-03 (spread in block 7.5e-03)
+  step 80000: dp 2.9130e-03 (spread in block 4.8e-04)
+  step 100000: dp 2.9129e-03 (spread in block 2.5e-05)
+  forward: dp 2.9129e-03 after 100000 steps in 137 s, converged (spread 2.5e-05), mass balance 1.0000, u_max 0.052
+Re 200.0 reverse: U 0.0347, tau 0.5104, 36104 fluid cells
+  step 20000: dp 3.6631e-03 (spread in block 1.4e+00)
+  step 40000: dp 2.9001e-03 (spread in block 2.8e-01)
+  step 60000: dp 2.8840e-03 (spread in block 1.9e-02)
+  step 80000: dp 2.8863e-03 (spread in block 1.3e-03)
+  step 100000: dp 2.8861e-03 (spread in block 1.1e-04)
+  reverse: dp 2.8861e-03 after 100000 steps in 146 s, converged (spread 1.1e-04), mass balance 1.0000, u_max 0.052
+Re 200.0: Di 0.9908  Di_valve 0.9859
+Re      Di      Di_valve  fwd_conv rev_conv  steps(f/r)   s(f/r)
+200    0.9908  0.9859    True     True     100000/100000  137/146
+total 283.6 s; results in runs/p3_both

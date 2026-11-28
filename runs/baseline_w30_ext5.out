@@ -1,0 +1,44 @@
+params: {"n_stages": 4, "channel_w_mm": 3.0, "loop_angle_deg": 45.0, "arc_radius_mm": 4.5, "leg_mm": 6.0, "stage_pitch_mm": 24.0, "alternate": true, "wall_mm": 1.6, "channel_depth_mm": 4.0, "floor_mm": 2.0, "rim_mm": 7.0, "lead_mm": 12.0, "port_d_mm": 4.2, "port_well_d_mm": 6.0, "bolt_hole_d_mm": 3.1, "bolt_pitch_max_mm": 45.0, "quad_segs": 12}
+lattice 1387 x 272 cells, 79255 fluid, h 0.1000 mm
+Re 200.0 forward: U 0.0347, tau 0.5156, 79255 fluid cells
+  step 20000: dp 4.6534e-03 (spread in block 1.9e+00)
+  step 40000: dp 3.2620e-03 (spread in block 6.4e-01)
+  step 60000: dp 2.9648e-03 (spread in block 1.3e-01)
+  step 80000: dp 2.9987e-03 (spread in block 2.8e-02)
+  step 100000: dp 2.9912e-03 (spread in block 5.7e-03)
+  step 120000: dp 2.9922e-03 (spread in block 1.5e-03)
+  step 140000: dp 2.9921e-03 (spread in block 4.0e-04)
+  forward: dp 2.9921e-03 after 140000 steps in 430 s, converged (spread 4.0e-04), mass balance 1.0000, u_max 0.052
+Re 200.0 reverse: U 0.0347, tau 0.5156, 79255 fluid cells
+  step 20000: dp 4.6752e-03 (spread in block 1.9e+00)
+  step 40000: dp 3.2977e-03 (spread in block 6.3e-01)
+  step 60000: dp 3.0060e-03 (spread in block 9.2e-02)
+  step 80000: dp 3.0240e-03 (spread in block 2.0e-02)
+  step 100000: dp 3.0168e-03 (spread in block 3.6e-03)
+  step 120000: dp 3.0175e-03 (spread in block 7.8e-04)
+  step 140000: dp 3.0174e-03 (spread in block 1.4e-04)
+  reverse: dp 3.0174e-03 after 140000 steps in 467 s, converged (spread 1.4e-04), mass balance 1.0000, u_max 0.052
+Re 200.0: Di 1.0085  Di_valve 1.0127
+Re 300.0 forward: U 0.0425, tau 0.5127, 79255 fluid cells
+  step 20000: dp 5.4466e-03 (spread in block 1.9e+00)
+  step 40000: dp 3.3716e-03 (spread in block 7.3e-01)
+  step 60000: dp 3.0205e-03 (spread in block 1.8e-01)
+  step 80000: dp 3.0597e-03 (spread in block 4.8e-02)
+  step 100000: dp 3.0514e-03 (spread in block 1.9e-02)
+  step 120000: dp 3.0523e-03 (spread in block 1.0e-02)
+  step 140000: dp 3.0523e-03 (spread in block 5.4e-03)
+  forward: dp 3.0523e-03 after 140000 steps in 419 s, converged (spread 5.4e-03), mass balance 1.0000, u_max 0.064
+Re 300.0 reverse: U 0.0425, tau 0.5127, 79255 fluid cells
+  step 20000: dp 5.4760e-03 (spread in block 1.9e+00)
+  step 40000: dp 3.4559e-03 (spread in block 7.5e-01)
+  step 60000: dp 3.0564e-03 (spread in block 1.3e-01)
+  step 80000: dp 3.0763e-03 (spread in block 4.3e-02)
+  step 100000: dp 3.0698e-03 (spread in block 1.2e-02)
+  step 120000: dp 3.0708e-03 (spread in block 4.1e-03)
+  step 140000: dp 3.0707e-03 (spread in block 1.6e-03)
+  reverse: dp 3.0707e-03 after 140000 steps in 377 s, converged (spread 1.6e-03), mass balance 1.0000, u_max 0.064
+Re 300.0: Di 1.0060  Di_valve 1.0090
+Re      Di      Di_valve  fwd_conv rev_conv  steps(f/r)   s(f/r)
+200    1.0085  1.0127    True     True     140000/140000  430/467
+300    1.0060  1.0090    True     True     140000/140000  419/377
+total 1695.8 s; results in runs/baseline_w30_ext5
